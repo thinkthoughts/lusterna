@@ -1,0 +1,23 @@
+theorem RltCert.refuted_closed : ¬∀ (v : state.Vault) (assets : U64),
+    NoAssetsWithoutShares v →
+      operations.Vault.add_rewards v assets ⦃ (res, v') =>
+        match res with
+        | core.result.Result.Ok a => NoAssetsWithoutShares v'
+        | core.result.Result.Err a => True ⦄fail :=
+have hk := Nonempty.intro { key := Solanalib.Runtime.Pubkey.zero };
+RltCert.refuted hk.some
+'RltCert.reachable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Str.Insts.CoreFmtDisplay.fmt,
+ alloc.string.ToString.Blanket.to_string,
+ error.VaultError.Insts.CoreFmtDisplay.fmt]
+'RltCert.refuted_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Str.Insts.CoreFmtDisplay.fmt,
+ alloc.string.ToString.Blanket.to_string,
+ error.VaultError.Insts.CoreFmtDisplay.fmt]
+'RltCert.str_fmt_inhabited' depends on axioms: [propext, Quot.sound]
+'RltCert.to_string_inhabited' depends on axioms: [propext, Quot.sound]
+'RltCert.error_fmt_inhabited' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,6 @@
+Submodule 'deps/aeneas' (https://github.com/AeneasVerif/aeneas.git) registered for path 'deps/aeneas'
+Submodule 'deps/solanalib' (https://github.com/solana-foundation/leanprover-solanalib) registered for path 'deps/solanalib'
+Cloning into '/home/claude/sealed/work/baseline/deps/aeneas'...
+Cloning into '/home/claude/sealed/work/baseline/deps/solanalib'...
+Submodule path 'deps/aeneas': checked out '7d2dc3990a5947c7769da8ef5e16c028fc49b592'
+Submodule path 'deps/solanalib': checked out '8f3f5c6dcf4de6e175fecaefe6d589bdeb0b047e'

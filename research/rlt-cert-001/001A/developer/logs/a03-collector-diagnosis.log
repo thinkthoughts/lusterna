@@ -1,0 +1,6 @@
+collectAxioms toyvault.state.Vault = #[]
+collectAxioms toyvault.state.Vault.mk = #[propext, Classical.choice, Quot.sound]
+collectAxioms Spec.VaultInvariants.Solvent = #[]
+collectAxioms Spec.VaultInvariants.Solvent.eq_1 = #[]
+collectAxioms Spec.VaultInvariants.NoAssetsWithoutShares.eq_1 = #[]
+87 of 4418 inductive types report fewer axioms than one of their constructors

@@ -1,0 +1,68 @@
+{"axioms":[],"dropsWrites":false,"function":"toyvault.operations.Vault.redeem","id":4,"issues":[],"module":"Spec.ExactAccounting","name":"Spec.ExactAccounting.redeem_exact_accounting","title":"Exact share and asset accounting"}
+{"axioms":[],"dropsWrites":false,"function":"toyvault.operations.Vault.deposit","id":4,"issues":[],"module":"Spec.ExactAccounting","name":"Spec.ExactAccounting.deposit_exact_accounting","title":"Exact share and asset accounting"}
+{"axioms":[],"dropsWrites":false,"function":"toyvault.operations.Vault.redeem","id":5,"issues":[],"module":"Spec.HoldersCanRedeem","name":"Spec.HoldersCanRedeem.redeem_succeeds","title":"Holders can always redeem"}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.HoldersCanRedeemAux","name":"Spec.HoldersCanRedeemAux.mul_div_floor.ok_spec","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.HoldersCanRedeemAux","name":"Spec.HoldersCanRedeemAux.remove_assets.ok_spec","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.HoldersCanRedeemAux","name":"Spec.HoldersCanRedeemAux.convert_shares_to_assets.ok_spec","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Spec.Lemmas.Vault.ok_or.spec.match_1.congr_eq_2","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Aeneas.Std.U64.checked_add_bv_spec.match_1.congr_eq_2","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Spec.Lemmas.Vault.mul_div_floor.map_err.spec.match_1.congr_eq_2","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Spec.Lemmas.Vault.ok_or.spec.mvcgen_spec","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Aeneas.Std.U64.checked_sub_bv_spec.match_1.congr_eq_2","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Spec.Lemmas.Vault.ok_or.spec","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"toyvault.error.VaultError.name.fspec_skip","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Spec.Lemmas.Vault.is_solvent.spec.mvcgen_spec","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Spec.Lemmas.Vault.redeem.fspec","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Spec.Lemmas.Vault.convert_shares_to_assets.fspec","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Aeneas.Std.core.convert.IntoFrom.into.fspec_skip","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"toyvault.operations.Vault.is_blocked.fspec_skip","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Spec.Lemmas.Vault.mul_div_le_self","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Spec.Lemmas.Vault.remove_assets.fspec","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Spec.Lemmas.Vault.ok_or.ok_spec","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Aeneas.Std.U128.checked_div_bv_spec.match_1.congr_eq_1","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Spec.Lemmas.Vault.is_solvent.spec","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Spec.Lemmas.Vault.ok_or.spec.match_1.congr_eq_1","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Aeneas.Std.U64.checked_add_bv_spec.match_1.congr_eq_1","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Spec.Lemmas.Vault.mul_div_floor.map_err.spec.match_1.congr_eq_1","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Aeneas.Std.core.result.Result.map_err.eq_1","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Spec.Lemmas.Vault.mul_div_floor.fspec","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Aeneas.Std.core.result.Result.is_ok.match_1.congr_eq_1","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"toyvault.anchor_lang.error.Error.Insts.CoreConvertFromAnchorError.from.fspec_skip","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Spec.Lemmas.Vault.ok_or.ok_spec.mvcgen_spec","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Spec.Lemmas.Vault.deposit.fspec","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Spec.Lemmas.Vault.from_residual.fspec","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"toyvault.math.mul_div_floor.closure.Insts.CoreOpsFunctionFnOnceTupleTryFromIntErrorVaultError.call_once.eq_1","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Spec.Lemmas.Vault.try_from_u128.spec.mvcgen_spec","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Spec.Lemmas.Vault.remove_assets.fspec.match_1.congr_eq_1","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Spec.Lemmas.Vault.branch.cont_spec.mvcgen_spec","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Spec.Lemmas.Vault.mul_div_floor.map_err.spec","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"alloc.string.ToString.Blanket.to_string.fspec_skip","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Aeneas.Std.U128.checked_div_bv_spec.match_1.congr_eq_2","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"toyvault.U32.Insts.CoreConvertFromVaultError.from.fspec_skip","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Spec.Lemmas.Vault.try_from_u128.spec","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Spec.Lemmas.Vault.branch.cont_spec","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Aeneas.Std.core.result.Result.is_ok.match_1.congr_eq_2","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Spec.Lemmas.Vault.block.fspec","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Aeneas.Std.U64.checked_sub_bv_spec.match_1.congr_eq_1","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Spec.Lemmas.Vault.convert_assets_to_shares.fspec","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Aeneas.Std.core.result.Result.map_err.eq_2","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Spec.Lemmas.Vault.add_rewards.fspec","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Spec.Lemmas.Vault.redeem_bound","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Spec.Lemmas.Vault.remove_assets.fspec.match_1.congr_eq_2","title":null}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.Lemmas.Vault","name":"Spec.Lemmas.Vault.mul_div_floor.map_err.spec.mvcgen_spec","title":null}
+{"axioms":[],"dropsWrites":false,"function":"toyvault.operations.Vault.block","id":3,"issues":[],"module":"Spec.NoAssetsWithoutShares","name":"Spec.NoAssetsWithoutShares.block_preserves","title":"No assets without shares"}
+{"axioms":[],"dropsWrites":false,"function":"toyvault.operations.Vault.deposit","id":3,"issues":[],"module":"Spec.NoAssetsWithoutShares","name":"Spec.NoAssetsWithoutShares.deposit_preserves","title":"No assets without shares"}
+{"axioms":[],"dropsWrites":false,"function":"toyvault.operations.Vault.new","id":3,"issues":[],"module":"Spec.NoAssetsWithoutShares","name":"Spec.NoAssetsWithoutShares.new_establishes","title":"No assets without shares"}
+{"axioms":["sorryAx"],"dropsWrites":false,"function":"toyvault.operations.Vault.add_rewards","id":3,"issues":[],"module":"Spec.NoAssetsWithoutShares","name":"Spec.NoAssetsWithoutShares.add_rewards_preserves","title":"No assets without shares"}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.NoAssetsWithoutShares","name":"Spec.VaultInvariants.NoAssetsWithoutShares.eq_1","title":null}
+{"axioms":[],"dropsWrites":false,"function":"toyvault.operations.Vault.redeem","id":3,"issues":[],"module":"Spec.NoAssetsWithoutShares","name":"Spec.NoAssetsWithoutShares.redeem_preserves","title":"No assets without shares"}
+{"axioms":[],"dropsWrites":false,"function":"toyvault.operations.Vault.slash","id":3,"issues":[],"module":"Spec.NoAssetsWithoutShares","name":"Spec.NoAssetsWithoutShares.slash_preserves","title":"No assets without shares"}
+{"axioms":[],"dropsWrites":false,"function":"toyvault.operations.Vault.redeem","id":2,"issues":[],"module":"Spec.NoDilution","name":"Spec.NoDilution.redeem_no_dilution","title":"No dilution"}
+{"axioms":[],"dropsWrites":false,"function":"toyvault.operations.Vault.deposit","id":2,"issues":[],"module":"Spec.NoDilution","name":"Spec.NoDilution.deposit_no_dilution","title":"No dilution"}
+{"axioms":[],"dropsWrites":false,"function":"toyvault.operations.Vault.block","id":1,"issues":[],"module":"Spec.VaultIsSolvent","name":"Spec.VaultIsSolvent.block_preserves","title":"Vault is solvent"}
+{"axioms":[],"dropsWrites":false,"function":"toyvault.operations.Vault.redeem","id":1,"issues":[],"module":"Spec.VaultIsSolvent","name":"Spec.VaultIsSolvent.redeem_preserves","title":"Vault is solvent"}
+{"axioms":[],"dropsWrites":false,"function":"toyvault.operations.Vault.new","id":1,"issues":[],"module":"Spec.VaultIsSolvent","name":"Spec.VaultIsSolvent.new_establishes","title":"Vault is solvent"}
+{"axioms":[],"dropsWrites":false,"function":"toyvault.operations.Vault.add_rewards","id":1,"issues":[],"module":"Spec.VaultIsSolvent","name":"Spec.VaultIsSolvent.add_rewards_preserves","title":"Vault is solvent"}
+{"axioms":[],"dropsWrites":false,"function":"toyvault.operations.Vault.slash","id":1,"issues":[],"module":"Spec.VaultIsSolvent","name":"Spec.VaultIsSolvent.slash_preserves","title":"Vault is solvent"}
+{"axioms":[],"dropsWrites":false,"function":null,"id":null,"issues":[],"module":"Spec.VaultIsSolvent","name":"Spec.VaultInvariants.Solvent.eq_1","title":null}
+{"axioms":[],"dropsWrites":false,"function":"toyvault.operations.Vault.deposit","id":1,"issues":[],"module":"Spec.VaultIsSolvent","name":"Spec.VaultIsSolvent.deposit_preserves","title":"Vault is solvent"}

@@ -1,0 +1,41 @@
+⚠ [3752/3762] Replayed Spec.NoAssetsWithoutShares
+warning: Spec/NoAssetsWithoutShares.lean:52:5: Variable name `h_inv` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h_inv
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Spec/NoAssetsWithoutShares.lean:75:5: Variable name `h_inv` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h_inv
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Spec/NoAssetsWithoutShares.lean:98:8: declaration uses `sorry`
+⚠ [3754/3762] Replayed Spec.VaultIsSolvent
+warning: Spec/VaultIsSolvent.lean:78:5: Variable name `h_inv` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h_inv
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Spec/VaultIsSolvent.lean:119:5: Variable name `h_inv` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h_inv
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3760/3762] Built Spec.NoDilution (2.1s)
+warning: Spec/NoDilution.lean:20:5: Variable name `h_solvent` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h_solvent
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Spec/NoDilution.lean:49:5: Variable name `h_solvent` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h_solvent
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (3762 jobs).

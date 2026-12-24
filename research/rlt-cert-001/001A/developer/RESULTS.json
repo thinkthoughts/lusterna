@@ -1,0 +1,3028 @@
+{
+ "study": "RLT-CERT-001A",
+ "baseline": "35025ba5f00e580cb42335e55ac896d3a58f6d4d",
+ "run_verdict": "FAIL",
+ "groups": {
+  "A01": "PASS",
+  "A02": "PASS",
+  "A03": "FAIL",
+  "A04": "PASS",
+  "A05": "PASS",
+  "A06": "PASS"
+ },
+ "checks": [
+  {
+   "id": "A01.1",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "HEAD 35025ba5f00e580cb42335e55ac896d3a58f6d4d, tree 5b94990fc403ca756d314d1b00141206802b114f"
+  },
+  {
+   "id": "A01.2",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "both submodules at the registered commits"
+  },
+  {
+   "id": "A01.3",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)"
+  },
+  {
+   "id": "A01.4",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "9/9 packages at the registered revisions"
+  },
+  {
+   "id": "A01.5",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "41 evidence files hashed; environment.txt, commands.tsv"
+  },
+  {
+   "id": "A01.6",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "baseline and submodule files unchanged after all builds"
+  },
+  {
+   "id": "A02.0",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "Aeneas, solanalib, lusterna-lib and lusterna-spec built from source (prerequisite)"
+  },
+  {
+   "id": "A02.1",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "exit 0"
+  },
+  {
+   "id": "A02.2",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "exit 0"
+  },
+  {
+   "id": "A02.3",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "sorry diagnostics: [('Spec/NoAssetsWithoutShares.lean', 98)]"
+  },
+  {
+   "id": "A02.4",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "network probe failed as intended: True; offline Extraction and Spec: ['PASS', 'PASS']"
+  },
+  {
+   "id": "A03.1",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "17 labelled obligations in 13/13 modules"
+  },
+  {
+   "id": "A03.2",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "386 further theorems listed, 20 of them written in Spec sources"
+  },
+  {
+   "id": "A03.3",
+   "status": "FAIL",
+   "mandatory": true,
+   "detail": "two collectors compared on 403 theorems; disagreements: ['Spec.HoldersCanRedeemAux.remove_assets.ok_spec._proof_1_9', 'Spec.HoldersCanRedeem.redeem_succeeds._proof_1_16', 'Spec.HoldersCanRedeem.redeem_succeeds._proof_1_2', 'Spec.HoldersCanRedeem.redeem_succeeds._proof_1_17', 'Spec.HoldersCanRedeem.redeem_succeeds._proof_1_1', 'Spec.HoldersCanRedeem.redeem_succeeds._proof_1_18', 'Spec.NoAssetsWithoutShares.redeem_preserves._proof_1_6', 'Spec.NoAssetsWithoutShares.deposit_preserves._proof_1_4', 'Spec.NoAssetsWithoutShares.redeem_preserves._proof_1_4', 'Spec.VaultInvariants.NoAssetsWithoutShares.eq_1', 'Spec.NoAssetsWithoutShares.redeem_preserves._proof_1_5', 'Spec.VaultIsSolvent.add_rewards_preserves._proof_1_4', 'Spec.VaultIsSolvent.deposit_preserves._proof_1_4', 'Spec.VaultInvariants.Solvent.eq_1', 'Spec.VaultIsSolvent.deposit_preserves._proof_1_5']"
+  },
+  {
+   "id": "A03.3x",
+   "status": "PASS",
+   "mandatory": false,
+   "detail": "diagnosis of A03.3, not registered, informational: 87 of 4418 inductive types report fewer axioms than one of their constructors; obligations among the disagreements: []; every disagreement is Lean reporting a subset: True; axioms Lean omits there: ['Classical.choice', 'Quot.sound', 'propext']"
+  },
+  {
+   "id": "A03.4",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "16/16 within ORDINARY + DISCLOSED; 2/16 within ORDINARY only; disclosed axioms published upstream: True"
+  },
+  {
+   "id": "A03.5",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "sorryAx reaches the refuted obligation and no claimed-proven obligation"
+  },
+  {
+   "id": "A03.6",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "str_fmt_inhabited: ['Quot.sound', 'propext']; to_string_inhabited: ['Quot.sound', 'propext']; error_fmt_inhabited: ['Quot.sound', 'propext']"
+  },
+  {
+   "id": "A03.7",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "upstream reports an axiom for ['Spec.NoAssetsWithoutShares.add_rewards_preserves']; its filter omits ['Classical.choice', 'Quot.sound', 'Str.Insts.CoreFmtDisplay.fmt', 'alloc.string.ToString.Blanket.to_string', 'error.VaultError.Insts.CoreFmtDisplay.fmt', 'propext']; upstream statement issues: {}"
+  },
+  {
+   "id": "A03.8",
+   "status": "PASS",
+   "mandatory": false,
+   "detail": "kernel replay of Extraction and Spec modules: 13 modules replayed"
+  },
+  {
+   "id": "A04",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "Lean evidence: True; Rust evidence: True"
+  },
+  {
+   "id": "A04.1",
+   "status": "PASS",
+   "mandatory": false,
+   "detail": "negation of the compiled type; axioms ['Classical.choice', 'Quot.sound', 'Str.Insts.CoreFmtDisplay.fmt', 'alloc.string.ToString.Blanket.to_string', 'error.VaultError.Insts.CoreFmtDisplay.fmt', 'propext']"
+  },
+  {
+   "id": "A04.2",
+   "status": "PASS",
+   "mandatory": false,
+   "detail": "Vault.new then add_rewards(1); axioms ['Classical.choice', 'Quot.sound', 'Str.Insts.CoreFmtDisplay.fmt', 'alloc.string.ToString.Blanket.to_string', 'error.VaultError.Insts.CoreFmtDisplay.fmt', 'propext']"
+  },
+  {
+   "id": "A04.3",
+   "status": "PASS",
+   "mandatory": false,
+   "detail": "witness executed: {'a04-rust-toyvault': True, 'a04-rust-toyvault_lusterna': True, 'a04-rust-toyvault_lusterna-feature': True}"
+  },
+  {
+   "id": "A04.x",
+   "status": "PASS",
+   "mandatory": false,
+   "detail": "upstream count_blocked equivalence tests, not registered, informational: test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s"
+  },
+  {
+   "id": "A05.1",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "17 report rows, 17 status rows, 17 formalization rows, 17 compiled; differences: []"
+  },
+  {
+   "id": "A05.2",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "overview {1: ('Proven', 6, 6), 2: ('Proven', 2, 2), 3: ('Refuted', 5, 6), 4: ('Proven', 2, 2), 5: ('Proven', 1, 1)}; summary (4, 0, 0, 1), recomputed (4, 0, 0, 1)"
+  },
+  {
+   "id": "A05.3",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "status against axiom audit: consistent"
+  },
+  {
+   "id": "A05.4",
+   "status": "INCONCLUSIVE",
+   "mandatory": false,
+   "detail": "report commits: {'crate': '8e15acf unresolved', 'lusterna': 'd7b4b627b7dc3d6d62e42d3f78e551f7f5454e31', 'aeneas': '7d2dc3990a5947c7769da8ef5e16c028fc49b592'}"
+  },
+  {
+   "id": "A06.1",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "sealed copy verifies; the published manifest is verified again after this file is written"
+  },
+  {
+   "id": "A06.2",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "untouched record and rebuilt unmodified copy are accepted"
+  },
+  {
+   "id": "A06.3",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "NC1 ['MISSING_STATUS']; NC2 ['MISSING_OBLIGATION']; NC3 ['SORRY_IN_PROVEN']; NC4 ['UNAPPROVED_AXIOM']; NC5 ['SORRY_IN_PROVEN']; NC6 ['HASH_MISMATCH']; NC7 ['STALE_BASELINE']; NC8 ['MISSING_EVIDENCE']"
+  },
+  {
+   "id": "A06.4",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "baseline unchanged after the controls"
+  },
+  {
+   "id": "A06.5",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "replay.sh is the entry point used for this run"
+  }
+ ],
+ "controls": {
+  "PC-record": {
+   "expected": null,
+   "observed": [],
+   "detail": [],
+   "status": "PASS"
+  },
+  "NC1": {
+   "expected": "MISSING_STATUS",
+   "observed": [
+    "MISSING_STATUS"
+   ],
+   "detail": [
+    "MISSING_STATUS: Spec.NoDilution.deposit_no_dilution"
+   ],
+   "status": "PASS"
+  },
+  "PC1": {
+   "expected": null,
+   "observed": [],
+   "detail": [],
+   "status": "PASS"
+  },
+  "NC2": {
+   "expected": "MISSING_OBLIGATION",
+   "observed": [
+    "MISSING_OBLIGATION"
+   ],
+   "detail": [
+    "MISSING_OBLIGATION: Spec.ExactAccounting.redeem_exact_accounting"
+   ],
+   "status": "PASS"
+  },
+  "NC3": {
+   "expected": "SORRY_IN_PROVEN",
+   "observed": [
+    "SORRY_IN_PROVEN"
+   ],
+   "detail": [
+    "SORRY_IN_PROVEN: Spec.NoDilution.redeem_no_dilution"
+   ],
+   "status": "PASS"
+  },
+  "NC4": {
+   "expected": "UNAPPROVED_AXIOM",
+   "observed": [
+    "UNAPPROVED_AXIOM"
+   ],
+   "detail": [
+    "UNAPPROVED_AXIOM: Spec.NoDilution.redeem_no_dilution: Spec.NoDilution.rltSmuggled"
+   ],
+   "status": "PASS"
+  },
+  "NC5": {
+   "expected": "SORRY_IN_PROVEN",
+   "observed": [
+    "SORRY_IN_PROVEN"
+   ],
+   "detail": [
+    "SORRY_IN_PROVEN: Spec.NoAssetsWithoutShares.add_rewards_preserves"
+   ],
+   "status": "PASS"
+  },
+  "PC-seal": {
+   "expected": null,
+   "observed": [],
+   "detail": [],
+   "status": "PASS"
+  },
+  "NC6": {
+   "expected": "HASH_MISMATCH",
+   "observed": [
+    "HASH_MISMATCH"
+   ],
+   "detail": [
+    "HASH_MISMATCH: logs/a03-audit.log"
+   ],
+   "status": "PASS"
+  },
+  "NC7": {
+   "expected": "STALE_BASELINE",
+   "observed": [
+    "STALE_BASELINE"
+   ],
+   "detail": [
+    "STALE_BASELINE: b17131fd0d874a0ba72b123e0ec33ec8ba8dd09a"
+   ],
+   "status": "PASS"
+  },
+  "NC8": {
+   "expected": "MISSING_EVIDENCE",
+   "observed": [
+    "MISSING_EVIDENCE"
+   ],
+   "detail": [
+    "MISSING_EVIDENCE: logs/a02-spec.log"
+   ],
+   "status": "PASS"
+  }
+ },
+ "obligations": [
+  {
+   "name": "Spec.VaultIsSolvent.new_establishes",
+   "property": 1,
+   "claimed": "Proven",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "constants_visited": 3987,
+   "finding": "axiom audit clean"
+  },
+  {
+   "name": "Spec.VaultIsSolvent.block_preserves",
+   "property": 1,
+   "claimed": "Proven",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Str.Insts.CoreFmtDisplay.fmt",
+    "alloc.string.ToString.Blanket.to_string",
+    "error.VaultError.Insts.CoreFmtDisplay.fmt"
+   ],
+   "constants_visited": 4350,
+   "finding": "axiom audit clean"
+  },
+  {
+   "name": "Spec.VaultIsSolvent.deposit_preserves",
+   "property": 1,
+   "claimed": "Proven",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Str.Insts.CoreFmtDisplay.fmt",
+    "alloc.string.ToString.Blanket.to_string",
+    "error.VaultError.Insts.CoreFmtDisplay.fmt"
+   ],
+   "constants_visited": 5411,
+   "finding": "axiom audit clean"
+  },
+  {
+   "name": "Spec.VaultIsSolvent.redeem_preserves",
+   "property": 1,
+   "claimed": "Proven",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Str.Insts.CoreFmtDisplay.fmt",
+    "alloc.string.ToString.Blanket.to_string",
+    "error.VaultError.Insts.CoreFmtDisplay.fmt"
+   ],
+   "constants_visited": 5386,
+   "finding": "axiom audit clean"
+  },
+  {
+   "name": "Spec.VaultIsSolvent.add_rewards_preserves",
+   "property": 1,
+   "claimed": "Proven",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Str.Insts.CoreFmtDisplay.fmt",
+    "alloc.string.ToString.Blanket.to_string",
+    "error.VaultError.Insts.CoreFmtDisplay.fmt"
+   ],
+   "constants_visited": 3659,
+   "finding": "axiom audit clean"
+  },
+  {
+   "name": "Spec.VaultIsSolvent.slash_preserves",
+   "property": 1,
+   "claimed": "Proven",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Str.Insts.CoreFmtDisplay.fmt",
+    "alloc.string.ToString.Blanket.to_string",
+    "error.VaultError.Insts.CoreFmtDisplay.fmt"
+   ],
+   "constants_visited": 4072,
+   "finding": "axiom audit clean"
+  },
+  {
+   "name": "Spec.NoDilution.deposit_no_dilution",
+   "property": 2,
+   "claimed": "Proven",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Str.Insts.CoreFmtDisplay.fmt",
+    "alloc.string.ToString.Blanket.to_string",
+    "error.VaultError.Insts.CoreFmtDisplay.fmt"
+   ],
+   "constants_visited": 5617,
+   "finding": "axiom audit clean"
+  },
+  {
+   "name": "Spec.NoDilution.redeem_no_dilution",
+   "property": 2,
+   "claimed": "Proven",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Str.Insts.CoreFmtDisplay.fmt",
+    "alloc.string.ToString.Blanket.to_string",
+    "error.VaultError.Insts.CoreFmtDisplay.fmt"
+   ],
+   "constants_visited": 5506,
+   "finding": "axiom audit clean"
+  },
+  {
+   "name": "Spec.NoAssetsWithoutShares.new_establishes",
+   "property": 3,
+   "claimed": "Proven",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "constants_visited": 3987,
+   "finding": "axiom audit clean"
+  },
+  {
+   "name": "Spec.NoAssetsWithoutShares.block_preserves",
+   "property": 3,
+   "claimed": "Proven",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Str.Insts.CoreFmtDisplay.fmt",
+    "alloc.string.ToString.Blanket.to_string",
+    "error.VaultError.Insts.CoreFmtDisplay.fmt"
+   ],
+   "constants_visited": 4350,
+   "finding": "axiom audit clean"
+  },
+  {
+   "name": "Spec.NoAssetsWithoutShares.deposit_preserves",
+   "property": 3,
+   "claimed": "Proven",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Str.Insts.CoreFmtDisplay.fmt",
+    "alloc.string.ToString.Blanket.to_string",
+    "error.VaultError.Insts.CoreFmtDisplay.fmt"
+   ],
+   "constants_visited": 5406,
+   "finding": "axiom audit clean"
+  },
+  {
+   "name": "Spec.NoAssetsWithoutShares.redeem_preserves",
+   "property": 3,
+   "claimed": "Proven",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Str.Insts.CoreFmtDisplay.fmt",
+    "alloc.string.ToString.Blanket.to_string",
+    "error.VaultError.Insts.CoreFmtDisplay.fmt"
+   ],
+   "constants_visited": 5391,
+   "finding": "axiom audit clean"
+  },
+  {
+   "name": "Spec.NoAssetsWithoutShares.slash_preserves",
+   "property": 3,
+   "claimed": "Proven",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Str.Insts.CoreFmtDisplay.fmt",
+    "alloc.string.ToString.Blanket.to_string",
+    "error.VaultError.Insts.CoreFmtDisplay.fmt"
+   ],
+   "constants_visited": 4073,
+   "finding": "axiom audit clean"
+  },
+  {
+   "name": "Spec.NoAssetsWithoutShares.add_rewards_preserves",
+   "property": 3,
+   "claimed": "Refuted",
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Classical.choice",
+    "Quot.sound",
+    "Str.Insts.CoreFmtDisplay.fmt",
+    "alloc.string.ToString.Blanket.to_string",
+    "error.VaultError.Insts.CoreFmtDisplay.fmt"
+   ],
+   "constants_visited": 3038,
+   "finding": "contains sorryAx; negation proved"
+  },
+  {
+   "name": "Spec.ExactAccounting.deposit_exact_accounting",
+   "property": 4,
+   "claimed": "Proven",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Str.Insts.CoreFmtDisplay.fmt",
+    "alloc.string.ToString.Blanket.to_string",
+    "error.VaultError.Insts.CoreFmtDisplay.fmt"
+   ],
+   "constants_visited": 5404,
+   "finding": "axiom audit clean"
+  },
+  {
+   "name": "Spec.ExactAccounting.redeem_exact_accounting",
+   "property": 4,
+   "claimed": "Proven",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Str.Insts.CoreFmtDisplay.fmt",
+    "alloc.string.ToString.Blanket.to_string",
+    "error.VaultError.Insts.CoreFmtDisplay.fmt"
+   ],
+   "constants_visited": 5385,
+   "finding": "axiom audit clean"
+  },
+  {
+   "name": "Spec.HoldersCanRedeem.redeem_succeeds",
+   "property": 5,
+   "claimed": "Proven",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Str.Insts.CoreFmtDisplay.fmt",
+    "alloc.string.ToString.Blanket.to_string",
+    "error.VaultError.Insts.CoreFmtDisplay.fmt"
+   ],
+   "constants_visited": 5605,
+   "finding": "axiom audit clean"
+  }
+ ],
+ "lemmas": [
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.read_discriminant._proof_5",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.anchor_lang.error.ErrorOrigin.Source.sizeOf_spec",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.anchor_lang.error.Error.ProgramError.sizeOf_spec",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.InvalidAccountOwner.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.anchor_lang.error.ComparedValues.Pubkeys.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.error.VaultError.ZeroAmount.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.Custom.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.anchor_lang.error.ComparedValues.Values.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.anchor_lang.error.AnchorError.mk.injEq",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.anchor_lang.error.Source.mk.sizeOf_spec",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.MissingRequiredSignature.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.state.Vault.mk.inj",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "toyvault.anchor_lang.error.Source.mk.injEq",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.anchor_lang.error.ComparedValues.Values.injEq",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.anchor_lang.error.AnchorError.mk.sizeOf_spec",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.Custom.injEq",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.anchor_lang.error.ErrorOrigin.read_discriminant._proof_3",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.error.VaultError.MathOverflow.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.MaxInstructionTraceLengthExceeded.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.anchor_lang.error.Error.AnchorError.injEq",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.IllegalOwner.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.InvalidAccountData.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.read_discriminant._proof_22",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.error.VaultError.Blocked.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.read_discriminant._proof_7",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.InsufficientFunds.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.InvalidInstructionData.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.state.Vault.mk.sizeOf_spec",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "toyvault.anchor_lang.error.AnchorError.mk.inj",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.read_discriminant._proof_9",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.read_discriminant._proof_8",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.error.VaultError.read_discriminant._proof_4",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.error.VaultError.read_discriminant._proof_5",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.read_discriminant._proof_21",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.AccountBorrowFailed.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.anchor_lang.error.Error.AnchorError.inj",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.error.VaultError.read_discriminant._proof_10",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.read_discriminant._proof_11",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.read_discriminant._proof_16",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.read_discriminant._proof_14",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.BorshIoError.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.error.VaultError.BlocklistFull.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.read_discriminant._proof_20",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.anchor_lang.error.ErrorOrigin.Source.inj",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.anchor_lang.error.Error.ProgramError.inj",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.error.VaultError.NotOwner.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.AccountAlreadyInitialized.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.anchor_lang.error.Error.AnchorError.sizeOf_spec",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.error.VaultError.read_discriminant._proof_7",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.anchor_lang.error.ErrorOrigin.AccountName.inj",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.state.Vault._proof_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.error.VaultError.read_discriminant._proof_3",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.read_discriminant._proof_24",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.anchor_lang.error.ProgramErrorWithOrigin.mk.inj",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.MaxAccountsDataAllocationsExceeded.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.IncorrectProgramId.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.read_discriminant._proof_6",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.anchor_lang.error.ComparedValues.Pubkeys.injEq",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.read_discriminant._proof_10",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.anchor_lang.error.Error.ProgramError.injEq",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.read_discriminant._proof_13",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.read_discriminant._proof_23",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.anchor_lang.error.ErrorOrigin.Source.injEq",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.anchor_lang.error.ErrorOrigin.AccountName.sizeOf_spec",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.error.VaultError.read_discriminant._proof_11",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.error.VaultError.NotAdmin.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.InvalidSeeds.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.anchor_lang.error.ErrorOrigin.AccountName.injEq",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.read_discriminant._proof_18",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.anchor_lang.error.ProgramErrorWithOrigin.mk.injEq",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.error.VaultError.Insolvent.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.anchor_lang.error.ComparedValues.Pubkeys.inj",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.read_discriminant._proof_3",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.BuiltinProgramsMustConsumeComputeUnits.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.read_discriminant._proof_12",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.error.VaultError.InsufficientShares.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.UnsupportedSysvar.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.error.VaultError.read_discriminant._proof_6",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.ArithmeticOverflow.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.read_discriminant._proof_15",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.AccountNotRentExempt.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.UninitializedAccount.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.BorshIoError.injEq",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.error.VaultError.WrongVault.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.InvalidRealloc.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.anchor_lang.error.ProgramErrorWithOrigin.mk.sizeOf_spec",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.read_discriminant._proof_17",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.anchor_lang.error.ErrorOrigin.read_discriminant._proof_4",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.MaxSeedLengthExceeded.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.state.Vault.mk.injEq",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "toyvault.anchor_lang.error.Source.mk.inj",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.anchor_lang.error.ComparedValues.Values.inj",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.InvalidArgument.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.Custom.inj",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.AccountDataTooSmall.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.NotEnoughAccountKeys.sizeOf_spec",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.error.VaultError.read_discriminant._proof_9",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.BorshIoError.inj",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.error.VaultError.read_discriminant._proof_8",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.read_discriminant._proof_4",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.solana_program.program_error.ProgramError.read_discriminant._proof_19",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Extraction.Funs.0.toyvault.error.VaultError.name._proof_19",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.operations.Vault.remove_assets._proof_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Extraction.Funs.0.toyvault.error.VaultError.name._proof_3",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.error.VaultError.name._proof_8",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.operations.lusterna.Vault.count_blocked_lusterna_loop.eq_1",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "_private.Extraction.Funs.0.toyvault.error.VaultError.name._proof_13",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.error.VaultError.name._proof_20",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.operations.Vault.block._proof_4",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Extraction.Funs.0.toyvault.error.VaultError.name._proof_9",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.operations.lusterna.Vault.count_blocked_lusterna_loop.body._proof_2",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.error.VaultError.name._proof_10",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.operations.lusterna.Vault.count_blocked_lusterna._proof_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Extraction.Funs.0.toyvault.operations.Vault.block._proof_1",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.operations.Vault.block._proof_3",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Extraction.Funs.0.toyvault.error.VaultError.name._proof_15",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.operations.Vault.block._proof_2",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.error.VaultError.name._proof_16",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.error.VaultError.name._proof_14",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.operations.Vault.deposit._proof_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.operations.Vault.deposit._proof_4",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.operations.lusterna.Vault.count_blocked_lusterna_loop.body.eq_1",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "toyvault.operations.Vault.deposit._proof_5",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.operations.Vault.add_rewards._proof_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Extraction.Funs.0.toyvault.error.VaultError.name._proof_17",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.error.VaultError.name._proof_6",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Extraction.Funs.0.toyvault.error.VaultError.name._proof_11",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.anchor_lang.error.ERROR_CODE_OFFSET.eq_1",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "toyvault.anchor_lang.error.ERROR_CODE_OFFSET._proof_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.state.MAX_BLOCKED.eq_1",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "toyvault.error.VaultError.name._proof_18",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.operations.lusterna.Vault.count_blocked_lusterna_loop.body._proof_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.error.VaultError.name._proof_4",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Extraction.Funs.0.toyvault.error.VaultError.name._proof_7",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.error.VaultError.name._proof_12",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.operations.Vault.new._proof_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Extraction.Funs.0.toyvault.error.VaultError.name._proof_5",
+   "axioms": []
+  },
+  {
+   "name": "_private.Spec.Lemmas.Vault.0.Aeneas.Std.U128.checked_div_bv_spec.match_1.eq_2",
+   "axioms": []
+  },
+  {
+   "name": "Spec.Lemmas.Vault.block.fspec._simp_1_2",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.block.fspec._simp_1_6",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.Lemmas.Vault.0.Aeneas.Std.U64.checked_sub_bv_spec.match_1.eq_2",
+   "axioms": []
+  },
+  {
+   "name": "_private.Spec.Lemmas.Vault.0.toyvault.operations.Vault.redeem.match_1.eq_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.block.fspec._simp_1_4",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.try_from_u128.spec._simp_1_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.block.fspec._simp_1_7",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.ok_or.spec.match_1.congr_eq_2",
+   "axioms": []
+  },
+  {
+   "name": "Spec.Lemmas.Vault.convert_shares_to_assets.fspec._simp_1_5",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Aeneas.Std.U64.checked_add_bv_spec.match_1.congr_eq_2",
+   "axioms": []
+  },
+  {
+   "name": "Spec.Lemmas.Vault.add_rewards.fspec._simp_1_3",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.Lemmas.Vault.0.Spec.Lemmas.Vault.mul_div_floor.map_err.spec.match_1.eq_1",
+   "axioms": []
+  },
+  {
+   "name": "Spec.Lemmas.Vault.mul_div_floor.map_err.spec.match_1.congr_eq_2",
+   "axioms": []
+  },
+  {
+   "name": "Spec.Lemmas.Vault.ok_or.spec.mvcgen_spec",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "_private.Spec.Lemmas.Vault.0.toyvault.math.mul_div_floor.match_3.eq_2",
+   "axioms": []
+  },
+  {
+   "name": "Aeneas.Std.U64.checked_sub_bv_spec.match_1.congr_eq_2",
+   "axioms": []
+  },
+  {
+   "name": "_private.Spec.Lemmas.Vault.0.Spec.Lemmas.Vault.deposit.fspec.match_1.eq_2",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.ok_or.spec",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "_private.Spec.Lemmas.Vault.0.Spec.Lemmas.Vault.mul_div_floor.map_err.spec.match_1.eq_2",
+   "axioms": []
+  },
+  {
+   "name": "Spec.Lemmas.Vault.convert_shares_to_assets.fspec._simp_1_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.error.VaultError.name.fspec_skip",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Str.Insts.CoreFmtDisplay.fmt",
+    "alloc.string.ToString.Blanket.to_string"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.try_from_u128.spec._simp_1_5",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.is_solvent.spec.mvcgen_spec",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.redeem.fspec",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Str.Insts.CoreFmtDisplay.fmt",
+    "alloc.string.ToString.Blanket.to_string",
+    "error.VaultError.Insts.CoreFmtDisplay.fmt"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.redeem_bound._proof_1_1",
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.redeem.fspec._simp_1_7",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.convert_shares_to_assets.fspec",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Str.Insts.CoreFmtDisplay.fmt",
+    "alloc.string.ToString.Blanket.to_string",
+    "error.VaultError.Insts.CoreFmtDisplay.fmt"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.redeem.fspec._simp_1_6",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.try_from_u128.spec._simp_1_3",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.redeem.fspec._simp_1_10",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Aeneas.Std.core.convert.IntoFrom.into.fspec_skip",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "_private.Spec.Lemmas.Vault.0.Aeneas.Std.core.result.Result.is_ok.match_1.eq_2",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.operations.Vault.is_blocked.fspec_skip",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.block.fspec._proof_1_10",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.mul_div_le_self",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.mul_div_floor.fspec._simp_1_8",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.Lemmas.Vault.0.Spec.Lemmas.Vault.ok_or.spec.match_1.eq_2",
+   "axioms": []
+  },
+  {
+   "name": "Spec.Lemmas.Vault.remove_assets.fspec._simp_1_18",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.mul_div_floor.fspec._simp_1_3",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.convert_assets_to_shares.fspec._simp_1_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.deposit.fspec._simp_1_5",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.remove_assets.fspec",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Str.Insts.CoreFmtDisplay.fmt",
+    "alloc.string.ToString.Blanket.to_string",
+    "error.VaultError.Insts.CoreFmtDisplay.fmt"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.ok_or.ok_spec",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.mul_div_floor.fspec._simp_1_5",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Aeneas.Std.U128.checked_div_bv_spec.match_1.congr_eq_1",
+   "axioms": []
+  },
+  {
+   "name": "Spec.Lemmas.Vault.is_solvent.spec",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.ok_or.spec.match_1.congr_eq_1",
+   "axioms": []
+  },
+  {
+   "name": "Aeneas.Std.U64.checked_add_bv_spec.match_1.congr_eq_1",
+   "axioms": []
+  },
+  {
+   "name": "Spec.Lemmas.Vault.remove_assets.fspec._simp_1_4",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.mul_div_floor.map_err.spec.match_1.congr_eq_1",
+   "axioms": []
+  },
+  {
+   "name": "Spec.Lemmas.Vault.convert_assets_to_shares.fspec._simp_1_3",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.remove_assets.fspec._simp_1_6",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.remove_assets.fspec._simp_1_7",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Aeneas.Std.core.result.Result.map_err.eq_1",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.convert_assets_to_shares.fspec._simp_1_5",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.mul_div_floor.fspec",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Str.Insts.CoreFmtDisplay.fmt",
+    "alloc.string.ToString.Blanket.to_string",
+    "error.VaultError.Insts.CoreFmtDisplay.fmt"
+   ]
+  },
+  {
+   "name": "Aeneas.Std.core.result.Result.is_ok.match_1.congr_eq_1",
+   "axioms": []
+  },
+  {
+   "name": "Spec.Lemmas.Vault.mul_div_floor.fspec._proof_1_17",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.Lemmas.Vault.0.toyvault.operations.Vault.deposit.match_2.eq_2",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.anchor_lang.error.Error.Insts.CoreConvertFromAnchorError.from.fspec_skip",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.ok_or.ok_spec.mvcgen_spec",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.redeem.fspec._proof_1_17",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.convert_shares_to_assets.fspec._simp_1_4",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.Lemmas.Vault.0.toyvault.operations.Vault.deposit.match_2.eq_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.block.fspec._simp_1_5",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.convert_shares_to_assets.fspec._simp_1_2",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.convert_shares_to_assets.fspec._simp_1_6",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.deposit.fspec",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Str.Insts.CoreFmtDisplay.fmt",
+    "alloc.string.ToString.Blanket.to_string",
+    "error.VaultError.Insts.CoreFmtDisplay.fmt"
+   ]
+  },
+  {
+   "name": "_private.Spec.Lemmas.Vault.0.toyvault.math.mul_div_floor.match_3.eq_1",
+   "axioms": []
+  },
+  {
+   "name": "Spec.Lemmas.Vault.from_residual.fspec",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.block.fspec._simp_1_3",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.Lemmas.Vault.0.Spec.Lemmas.Vault.deposit.fspec.match_1.eq_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "toyvault.math.mul_div_floor.closure.Insts.CoreOpsFunctionFnOnceTupleTryFromIntErrorVaultError.call_once.eq_1",
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.try_from_u128.spec.mvcgen_spec",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.deposit.fspec._simp_1_9",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.add_rewards.fspec._simp_1_7",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.remove_assets.fspec.match_1.congr_eq_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.Lemmas.Vault.0.toyvault.math.mul_div_floor.match_1.eq_1",
+   "axioms": []
+  },
+  {
+   "name": "Spec.Lemmas.Vault.add_rewards.fspec._simp_1_6",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.deposit.fspec._simp_1_8",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.add_rewards.fspec._simp_1_4",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.Lemmas.Vault.0.Aeneas.Std.U64.checked_add_bv_spec.match_1.eq_1",
+   "axioms": []
+  },
+  {
+   "name": "Spec.Lemmas.Vault.mul_div_floor.fspec._simp_1_18",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.branch.cont_spec.mvcgen_spec",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.mul_div_floor.map_err.spec",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "alloc.string.ToString.Blanket.to_string.fspec_skip",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "alloc.string.ToString.Blanket.to_string"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.remove_assets.fspec._simp_1_8",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.Lemmas.Vault.0.Aeneas.Std.U64.checked_sub_bv_spec.match_1.eq_1",
+   "axioms": []
+  },
+  {
+   "name": "_private.Spec.Lemmas.Vault.0.toyvault.operations.Vault.redeem.match_1.eq_2",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.Lemmas.Vault.0.Aeneas.Std.U128.checked_div_bv_spec.match_1.eq_1",
+   "axioms": []
+  },
+  {
+   "name": "Aeneas.Std.U128.checked_div_bv_spec.match_1.congr_eq_2",
+   "axioms": []
+  },
+  {
+   "name": "toyvault.U32.Insts.CoreConvertFromVaultError.from.fspec_skip",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "_private.Spec.Lemmas.Vault.0.toyvault.math.mul_div_floor.match_1.eq_2",
+   "axioms": []
+  },
+  {
+   "name": "Spec.Lemmas.Vault.redeem.fspec._simp_1_5",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.Lemmas.Vault.0.Aeneas.Std.U64.checked_add_bv_spec.match_1.eq_2",
+   "axioms": []
+  },
+  {
+   "name": "Spec.Lemmas.Vault.try_from_u128.spec",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.mul_div_floor.fspec._proof_1_20",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.try_from_u128.spec._simp_1_2",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.branch.cont_spec",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "_private.Spec.Lemmas.Vault.0.Spec.Lemmas.Vault.ok_or.spec.match_1.eq_1",
+   "axioms": []
+  },
+  {
+   "name": "Spec.Lemmas.Vault.try_from_u128.spec._simp_1_4",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.try_from_u128.spec._simp_1_6",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.redeem.fspec._simp_1_8",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.redeem.fspec._simp_1_9",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.block.fspec._proof_1_8",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.add_rewards.fspec._simp_1_5",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.mul_div_floor.fspec._simp_1_4",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.Lemmas.Vault.0.Aeneas.Std.core.result.Result.is_ok.match_1.eq_1",
+   "axioms": []
+  },
+  {
+   "name": "Spec.Lemmas.Vault.deposit.fspec._simp_1_19",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Aeneas.Std.core.result.Result.is_ok.match_1.congr_eq_2",
+   "axioms": []
+  },
+  {
+   "name": "Spec.Lemmas.Vault.mul_div_floor.fspec._simp_1_7",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.block.fspec",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Str.Insts.CoreFmtDisplay.fmt",
+    "alloc.string.ToString.Blanket.to_string",
+    "error.VaultError.Insts.CoreFmtDisplay.fmt"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.mul_div_floor.fspec._simp_1_6",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Aeneas.Std.U64.checked_sub_bv_spec.match_1.congr_eq_1",
+   "axioms": []
+  },
+  {
+   "name": "Spec.Lemmas.Vault.deposit.fspec._simp_1_7",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.deposit.fspec._simp_1_6",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.deposit.fspec._simp_1_4",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.convert_assets_to_shares.fspec",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Str.Insts.CoreFmtDisplay.fmt",
+    "alloc.string.ToString.Blanket.to_string",
+    "error.VaultError.Insts.CoreFmtDisplay.fmt"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.add_rewards.fspec._simp_1_8",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Aeneas.Std.core.result.Result.map_err.eq_2",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.block.fspec._proof_1_9",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.add_rewards.fspec",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Str.Insts.CoreFmtDisplay.fmt",
+    "alloc.string.ToString.Blanket.to_string",
+    "error.VaultError.Insts.CoreFmtDisplay.fmt"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.convert_assets_to_shares.fspec._simp_1_2",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.convert_assets_to_shares.fspec._simp_1_4",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.redeem_bound",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.convert_assets_to_shares.fspec._simp_1_6",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.remove_assets.fspec._simp_1_3",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.remove_assets.fspec.match_1.congr_eq_2",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.remove_assets.fspec._simp_1_5",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.redeem.fspec._proof_1_14",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.mul_div_floor.map_err.spec.mvcgen_spec",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "_private.Spec.Lemmas.Vault.0.Spec.Lemmas.Vault.remove_assets.fspec.match_1.eq_2",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.redeem.fspec._simp_1_16",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.add_rewards.fspec._simp_1_11",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.try_from_u128.spec._proof_1_7",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.mul_div_floor.fspec._proof_1_19",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.Lemmas.Vault.convert_shares_to_assets.fspec._simp_1_3",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.Lemmas.Vault.0.Spec.Lemmas.Vault.remove_assets.fspec.match_1.eq_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.ExactAccounting.0.Spec.Lemmas.Vault.deposit.fspec.match_1.eq_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.ExactAccounting.0.Spec.ExactAccounting.deposit_exact_accounting.match_1.eq_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.ExactAccounting.0.Spec.Lemmas.Vault.deposit.fspec.match_1.eq_2",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.ExactAccounting.0.Spec.ExactAccounting.deposit_exact_accounting.match_1.eq_2",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.HoldersCanRedeemAux.0.Aeneas.Std.U128.checked_div_bv_spec.match_1.eq_1",
+   "axioms": []
+  },
+  {
+   "name": "Spec.HoldersCanRedeemAux.convert_shares_to_assets.ok_spec._simp_1_3",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.HoldersCanRedeemAux.0.Aeneas.Std.U64.checked_sub_bv_spec.match_1.eq_2",
+   "axioms": []
+  },
+  {
+   "name": "Spec.HoldersCanRedeemAux.mul_div_floor.ok_spec._proof_1_10",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.HoldersCanRedeemAux.mul_div_floor.ok_spec._proof_1_12",
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.HoldersCanRedeemAux.remove_assets.ok_spec._simp_1_3",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.HoldersCanRedeemAux.0.Aeneas.Std.core.result.Result.is_ok.match_1.eq_2",
+   "axioms": []
+  },
+  {
+   "name": "Spec.HoldersCanRedeemAux.mul_div_floor.ok_spec._simp_1_7",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.HoldersCanRedeemAux.0.toyvault.math.mul_div_floor.match_1.eq_2",
+   "axioms": []
+  },
+  {
+   "name": "Spec.HoldersCanRedeemAux.mul_div_floor.ok_spec._simp_1_6",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.HoldersCanRedeemAux.mul_div_floor.ok_spec._simp_1_4",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.HoldersCanRedeemAux.mul_div_floor.ok_spec._simp_1_5",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.HoldersCanRedeemAux.remove_assets.ok_spec._proof_1_11",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.HoldersCanRedeemAux.remove_assets.ok_spec._proof_1_9",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.HoldersCanRedeemAux.mul_div_floor.ok_spec._simp_1_8",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.HoldersCanRedeemAux.0.Aeneas.Std.U64.checked_sub_bv_spec.match_1.eq_1",
+   "axioms": []
+  },
+  {
+   "name": "Spec.HoldersCanRedeemAux.convert_shares_to_assets.ok_spec._simp_1_2",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.HoldersCanRedeemAux.convert_shares_to_assets.ok_spec._simp_1_4",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.HoldersCanRedeemAux.convert_shares_to_assets.ok_spec._simp_1_6",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.HoldersCanRedeemAux.0.Aeneas.Std.U128.checked_div_bv_spec.match_1.eq_2",
+   "axioms": []
+  },
+  {
+   "name": "Spec.HoldersCanRedeemAux.mul_div_floor.ok_spec",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Str.Insts.CoreFmtDisplay.fmt",
+    "alloc.string.ToString.Blanket.to_string",
+    "error.VaultError.Insts.CoreFmtDisplay.fmt"
+   ]
+  },
+  {
+   "name": "Spec.HoldersCanRedeemAux.remove_assets.ok_spec._simp_1_2",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.HoldersCanRedeemAux.remove_assets.ok_spec._simp_1_4",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.HoldersCanRedeemAux.remove_assets.ok_spec._simp_1_7",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.HoldersCanRedeemAux.remove_assets.ok_spec._simp_1_6",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.HoldersCanRedeemAux.0.Aeneas.Std.core.result.Result.is_ok.match_1.eq_1",
+   "axioms": []
+  },
+  {
+   "name": "Spec.HoldersCanRedeemAux.convert_shares_to_assets.ok_spec._simp_1_5",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.HoldersCanRedeemAux.remove_assets.ok_spec",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Str.Insts.CoreFmtDisplay.fmt",
+    "alloc.string.ToString.Blanket.to_string",
+    "error.VaultError.Insts.CoreFmtDisplay.fmt"
+   ]
+  },
+  {
+   "name": "_private.Spec.HoldersCanRedeemAux.0.toyvault.math.mul_div_floor.match_3.eq_2",
+   "axioms": []
+  },
+  {
+   "name": "Spec.HoldersCanRedeemAux.mul_div_floor.ok_spec._simp_1_3",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.HoldersCanRedeemAux.0.toyvault.math.mul_div_floor.match_3.eq_1",
+   "axioms": []
+  },
+  {
+   "name": "Spec.HoldersCanRedeemAux.convert_shares_to_assets.ok_spec",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Str.Insts.CoreFmtDisplay.fmt",
+    "alloc.string.ToString.Blanket.to_string",
+    "error.VaultError.Insts.CoreFmtDisplay.fmt"
+   ]
+  },
+  {
+   "name": "Spec.HoldersCanRedeemAux.mul_div_floor.ok_spec._proof_1_11",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.HoldersCanRedeemAux.remove_assets.ok_spec._simp_1_5",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.HoldersCanRedeemAux.0.toyvault.math.mul_div_floor.match_1.eq_1",
+   "axioms": []
+  },
+  {
+   "name": "Spec.HoldersCanRedeemAux.convert_shares_to_assets.ok_spec._simp_1_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.HoldersCanRedeem.redeem_succeeds._simp_1_12",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.HoldersCanRedeem.redeem_succeeds._proof_1_16",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "_private.Spec.HoldersCanRedeem.0.toyvault.operations.Vault.redeem.match_1.eq_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.HoldersCanRedeem.0.Aeneas.Std.U64.checked_sub_bv_spec.match_1.eq_2",
+   "axioms": []
+  },
+  {
+   "name": "Spec.HoldersCanRedeem.redeem_succeeds._simp_1_10",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.HoldersCanRedeem.0.Aeneas.Std.core.result.Result.is_ok.match_1.eq_2",
+   "axioms": []
+  },
+  {
+   "name": "Spec.HoldersCanRedeem.redeem_succeeds._proof_1_2",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "_private.Spec.HoldersCanRedeem.0.Spec.HoldersCanRedeem.redeem_succeeds.match_1.eq_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.HoldersCanRedeem.redeem_succeeds._proof_1_7",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.HoldersCanRedeem.redeem_succeeds._proof_1_17",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "_private.Spec.HoldersCanRedeem.0.toyvault.operations.Vault.redeem.match_1.eq_2",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.HoldersCanRedeem.0.Aeneas.Std.U64.checked_sub_bv_spec.match_1.eq_1",
+   "axioms": []
+  },
+  {
+   "name": "Spec.HoldersCanRedeem.redeem_succeeds._proof_1_1",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.HoldersCanRedeem.redeem_succeeds._simp_1_8",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.HoldersCanRedeem.redeem_succeeds._simp_1_9",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.HoldersCanRedeem.redeem_succeeds._simp_1_13",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.HoldersCanRedeem.0.Aeneas.Std.core.result.Result.is_ok.match_1.eq_1",
+   "axioms": []
+  },
+  {
+   "name": "_private.Spec.HoldersCanRedeem.0.toyvault.math.mul_div_floor.match_3.eq_2",
+   "axioms": []
+  },
+  {
+   "name": "Spec.HoldersCanRedeem.redeem_succeeds._proof_1_18",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "_private.Spec.HoldersCanRedeem.0.Spec.HoldersCanRedeem.redeem_succeeds.match_1.eq_2",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.HoldersCanRedeem.redeem_succeeds._simp_1_11",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.HoldersCanRedeem.0.toyvault.math.mul_div_floor.match_3.eq_1",
+   "axioms": []
+  },
+  {
+   "name": "_private.Spec.HoldersCanRedeem.0.toyvault.operations.Vault.deposit.match_2.eq_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.HoldersCanRedeem.0.toyvault.operations.Vault.deposit.match_2.eq_2",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.NoAssetsWithoutShares.0.Spec.Lemmas.Vault.remove_assets.fspec.match_1.eq_2",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.NoAssetsWithoutShares.new_establishes._simp_1_3",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.NoAssetsWithoutShares.redeem_preserves._proof_1_6",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.NoAssetsWithoutShares.new_establishes._simp_1_5",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.NoAssetsWithoutShares.deposit_preserves._proof_1_4",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.NoAssetsWithoutShares.new_establishes._proof_1_7",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "_private.Spec.NoAssetsWithoutShares.0.Spec.NoAssetsWithoutShares.block_preserves.match_1.eq_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.NoAssetsWithoutShares.0.Spec.NoAssetsWithoutShares.deposit_preserves.match_1.eq_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.NoAssetsWithoutShares.new_establishes._proof_1_8",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.NoAssetsWithoutShares.redeem_preserves._proof_1_4",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "_private.Spec.NoAssetsWithoutShares.0.Spec.Lemmas.Vault.remove_assets.fspec.match_1.eq_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.NoAssetsWithoutShares.new_establishes._simp_1_2",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.NoAssetsWithoutShares.new_establishes._simp_1_4",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.NoAssetsWithoutShares.new_establishes._simp_1_6",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.NoAssetsWithoutShares.0.Spec.NoAssetsWithoutShares.deposit_preserves.match_1.eq_2",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.NoAssetsWithoutShares.slash_preserves._proof_1_4",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "_private.Spec.NoAssetsWithoutShares.0.Spec.NoAssetsWithoutShares.block_preserves.match_1.eq_2",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.VaultInvariants.NoAssetsWithoutShares.eq_1",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "_private.Spec.NoAssetsWithoutShares.0.Spec.Lemmas.Vault.deposit.fspec.match_1.eq_2",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.NoAssetsWithoutShares.new_establishes._simp_1_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.NoAssetsWithoutShares.0.Spec.Lemmas.Vault.deposit.fspec.match_1.eq_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.NoAssetsWithoutShares.redeem_preserves._proof_1_5",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "_private.Spec.NoDilution.0.Spec.NoDilution.deposit_no_dilution.match_1.eq_2",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.NoDilution.0.Spec.Lemmas.Vault.deposit.fspec.match_1.eq_2",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.NoDilution.0.Spec.NoDilution.deposit_no_dilution.match_1.eq_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.NoDilution.0.Spec.Lemmas.Vault.deposit.fspec.match_1.eq_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.VaultIsSolvent.0.Spec.Lemmas.Vault.deposit.fspec.match_1.eq_2",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.VaultIsSolvent.add_rewards_preserves._proof_1_4",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "_private.Spec.VaultIsSolvent.0.Spec.Lemmas.Vault.deposit.fspec.match_1.eq_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.VaultIsSolvent.new_establishes._simp_1_3",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.VaultIsSolvent.new_establishes._simp_1_5",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.VaultIsSolvent.new_establishes._proof_1_8",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "_private.Spec.VaultIsSolvent.0.Spec.VaultIsSolvent.block_preserves.match_1.eq_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.VaultIsSolvent.new_establishes._simp_1_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.VaultIsSolvent.0.Spec.VaultIsSolvent.deposit_preserves.match_1.eq_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.VaultIsSolvent.0.Spec.Lemmas.Vault.remove_assets.fspec.match_1.eq_1",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.VaultIsSolvent.deposit_preserves._proof_1_4",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.VaultIsSolvent.new_establishes._proof_1_7",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "_private.Spec.VaultIsSolvent.0.Spec.Lemmas.Vault.remove_assets.fspec.match_1.eq_2",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.VaultInvariants.Solvent.eq_1",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "name": "Spec.VaultIsSolvent.new_establishes._simp_1_4",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.VaultIsSolvent.new_establishes._simp_1_2",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.VaultIsSolvent.new_establishes._simp_1_6",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.VaultIsSolvent.0.Spec.VaultIsSolvent.deposit_preserves.match_1.eq_2",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "_private.Spec.VaultIsSolvent.0.Spec.VaultIsSolvent.block_preserves.match_1.eq_2",
+   "axioms": [
+    "propext"
+   ]
+  },
+  {
+   "name": "Spec.VaultIsSolvent.deposit_preserves._proof_1_5",
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  }
+ ],
+ "upstream_filter_omits": {
+  "Spec.ExactAccounting.redeem_exact_accounting": [
+   "Classical.choice",
+   "Quot.sound",
+   "Str.Insts.CoreFmtDisplay.fmt",
+   "alloc.string.ToString.Blanket.to_string",
+   "error.VaultError.Insts.CoreFmtDisplay.fmt",
+   "propext"
+  ],
+  "Spec.ExactAccounting.deposit_exact_accounting": [
+   "Classical.choice",
+   "Quot.sound",
+   "Str.Insts.CoreFmtDisplay.fmt",
+   "alloc.string.ToString.Blanket.to_string",
+   "error.VaultError.Insts.CoreFmtDisplay.fmt",
+   "propext"
+  ],
+  "Spec.HoldersCanRedeem.redeem_succeeds": [
+   "Classical.choice",
+   "Quot.sound",
+   "Str.Insts.CoreFmtDisplay.fmt",
+   "alloc.string.ToString.Blanket.to_string",
+   "error.VaultError.Insts.CoreFmtDisplay.fmt",
+   "propext"
+  ],
+  "Spec.NoAssetsWithoutShares.block_preserves": [
+   "Classical.choice",
+   "Quot.sound",
+   "Str.Insts.CoreFmtDisplay.fmt",
+   "alloc.string.ToString.Blanket.to_string",
+   "error.VaultError.Insts.CoreFmtDisplay.fmt",
+   "propext"
+  ],
+  "Spec.NoAssetsWithoutShares.deposit_preserves": [
+   "Classical.choice",
+   "Quot.sound",
+   "Str.Insts.CoreFmtDisplay.fmt",
+   "alloc.string.ToString.Blanket.to_string",
+   "error.VaultError.Insts.CoreFmtDisplay.fmt",
+   "propext"
+  ],
+  "Spec.NoAssetsWithoutShares.new_establishes": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Spec.NoAssetsWithoutShares.add_rewards_preserves": [
+   "Classical.choice",
+   "Quot.sound",
+   "Str.Insts.CoreFmtDisplay.fmt",
+   "alloc.string.ToString.Blanket.to_string",
+   "error.VaultError.Insts.CoreFmtDisplay.fmt",
+   "propext"
+  ],
+  "Spec.NoAssetsWithoutShares.redeem_preserves": [
+   "Classical.choice",
+   "Quot.sound",
+   "Str.Insts.CoreFmtDisplay.fmt",
+   "alloc.string.ToString.Blanket.to_string",
+   "error.VaultError.Insts.CoreFmtDisplay.fmt",
+   "propext"
+  ],
+  "Spec.NoAssetsWithoutShares.slash_preserves": [
+   "Classical.choice",
+   "Quot.sound",
+   "Str.Insts.CoreFmtDisplay.fmt",
+   "alloc.string.ToString.Blanket.to_string",
+   "error.VaultError.Insts.CoreFmtDisplay.fmt",
+   "propext"
+  ],
+  "Spec.NoDilution.redeem_no_dilution": [
+   "Classical.choice",
+   "Quot.sound",
+   "Str.Insts.CoreFmtDisplay.fmt",
+   "alloc.string.ToString.Blanket.to_string",
+   "error.VaultError.Insts.CoreFmtDisplay.fmt",
+   "propext"
+  ],
+  "Spec.NoDilution.deposit_no_dilution": [
+   "Classical.choice",
+   "Quot.sound",
+   "Str.Insts.CoreFmtDisplay.fmt",
+   "alloc.string.ToString.Blanket.to_string",
+   "error.VaultError.Insts.CoreFmtDisplay.fmt",
+   "propext"
+  ],
+  "Spec.VaultIsSolvent.block_preserves": [
+   "Classical.choice",
+   "Quot.sound",
+   "Str.Insts.CoreFmtDisplay.fmt",
+   "alloc.string.ToString.Blanket.to_string",
+   "error.VaultError.Insts.CoreFmtDisplay.fmt",
+   "propext"
+  ],
+  "Spec.VaultIsSolvent.redeem_preserves": [
+   "Classical.choice",
+   "Quot.sound",
+   "Str.Insts.CoreFmtDisplay.fmt",
+   "alloc.string.ToString.Blanket.to_string",
+   "error.VaultError.Insts.CoreFmtDisplay.fmt",
+   "propext"
+  ],
+  "Spec.VaultIsSolvent.new_establishes": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "Spec.VaultIsSolvent.add_rewards_preserves": [
+   "Classical.choice",
+   "Quot.sound",
+   "Str.Insts.CoreFmtDisplay.fmt",
+   "alloc.string.ToString.Blanket.to_string",
+   "error.VaultError.Insts.CoreFmtDisplay.fmt",
+   "propext"
+  ],
+  "Spec.VaultIsSolvent.slash_preserves": [
+   "Classical.choice",
+   "Quot.sound",
+   "Str.Insts.CoreFmtDisplay.fmt",
+   "alloc.string.ToString.Blanket.to_string",
+   "error.VaultError.Insts.CoreFmtDisplay.fmt",
+   "propext"
+  ],
+  "Spec.VaultIsSolvent.deposit_preserves": [
+   "Classical.choice",
+   "Quot.sound",
+   "Str.Insts.CoreFmtDisplay.fmt",
+   "alloc.string.ToString.Blanket.to_string",
+   "error.VaultError.Insts.CoreFmtDisplay.fmt",
+   "propext"
+  ]
+ }
+}

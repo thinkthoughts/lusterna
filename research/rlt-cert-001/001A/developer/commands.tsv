@@ -1,0 +1,31 @@
+a01-clone	0	1	git clone https://github.com/thinkthoughts/lusterna baseline
+a01-checkout	0	0	git checkout --detach 35025ba5f00e580cb42335e55ac896d3a58f6d4d
+a01-status-before	0	0	git status --porcelain
+a01-submodules	0	5	git submodule update --init
+a01-toolchain	0	0	lean --version
+dep-mathlib-cache	0	87	lake exe cache get
+dep-libraries	0	428	lake build --no-cache LusternaLib LusternaSpec
+a02-extraction	0	10	lake build --no-cache Extraction
+a02-spec	0	19	lake build --no-cache Spec
+a02-offline-probe	7	0	unshare -rn curl -sS -m 5 https://github.com
+a02-offline-extraction	0	9	unshare -rn lake build --no-cache Extraction
+a02-offline-spec	0	19	unshare -rn lake build --no-cache Spec
+a03-audit	0	13	lake env lean /home/claude/sealed/instrument/research/rlt-cert-001/001A/tools/Audit.lean
+a03-upstream-check	0	3	lake env lean /home/claude/sealed/instrument/research/rlt-cert-001/001A/tools/UpstreamCheck.lean
+a03-collector-diagnosis	0	4	lake env lean /home/claude/sealed/instrument/research/rlt-cert-001/001A/tools/CollectorDiagnosis.lean
+a03-leanchecker	0	83	bash -c for m; do lake env leanchecker "$m" || exit; echo "replayed $m"; done _ Extraction.Funs Extraction.FunsExternal Extraction.Lusterna Extraction.Types Extraction.TypesExternal Spec.ExactAccounting Spec.HoldersCanRedeem Spec.HoldersCanRedeemAux Spec.Lemmas.Vault Spec.NoAssetsWithoutShares Spec.NoDilution Spec.VaultInvariants Spec.VaultIsSolvent
+a04-lean	0	4	lake env lean /home/claude/sealed/instrument/research/rlt-cert-001/001A/tools/Refutation.lean
+a04-fetch-toyvault	0	0	cargo fetch --locked
+a04-rust-toyvault	0	59	cargo run --locked --offline --example rlt_witness
+a04-fetch-toyvault_lusterna	0	1	cargo fetch --locked
+a04-rust-toyvault_lusterna	0	64	cargo run --locked --offline --example rlt_witness
+a04-rust-toyvault_lusterna-feature	0	2	cargo run --locked --offline --features lusterna --example rlt_witness
+a04-equivalence-tests	0	1	cargo test --locked --offline --lib
+a06-PC1-build	0	4	lake build --no-cache Spec
+a06-PC1-audit	0	15	lake env lean /home/claude/sealed/instrument/research/rlt-cert-001/001A/tools/Audit.lean
+a06-NC2-build	0	5	lake build --no-cache Spec
+a06-NC2-audit	0	11	lake env lean /home/claude/sealed/instrument/research/rlt-cert-001/001A/tools/Audit.lean
+a06-NC3-build	0	5	lake build --no-cache Spec
+a06-NC3-audit	0	14	lake env lean /home/claude/sealed/instrument/research/rlt-cert-001/001A/tools/Audit.lean
+a06-NC4-build	0	5	lake build --no-cache Spec
+a06-NC4-audit	0	13	lake env lean /home/claude/sealed/instrument/research/rlt-cert-001/001A/tools/Audit.lean
