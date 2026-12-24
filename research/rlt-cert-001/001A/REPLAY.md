@@ -8,7 +8,7 @@ git clone https://github.com/thinkthoughts/lusterna rlt-cert-001a && cd rlt-cert
 
 The command verifies the developer manifest, then runs A01 to A06 from a new clone of the baseline. It calls no model and unsets model API keys. It writes only under `$WORK`, the clone, and the usual elan, Mathlib and Cargo caches.
 
-**Needs:** x86-64 Linux, `git`, `curl`, `python3` 3.10 or later, [elan](https://github.com/leanprover/elan), and Rust with `cargo`. Free disk: about 15 GB. Memory: 8 GB was enough. The developer run took about 17 minutes on two cores with downloads already cached.
+**Needs:** x86-64 Linux, `git`, `curl`, `python3` 3.10 or later, [elan](https://github.com/leanprover/elan), and Rust with `cargo`. Free disk: about 15 GB. Memory: 8 GB was enough. The developer run took about 15 minutes on two cores with downloads already cached.
 
 **Network isolation:** A02.4 uses `unshare -rn`. Some hosts, Ubuntu 24.04 among them, refuse it to ordinary users; the check then reads UNSUPPORTED. Running as root avoids that.
 
