@@ -1,0 +1,366 @@
+[
+ {
+  "id": "P1",
+  "target": "001A evaluator",
+  "change": "none",
+  "required": "ACCEPT",
+  "candidate_codes": [],
+  "predicted_frozen": "SAME"
+ },
+ {
+  "id": "P2",
+  "target": "001A evaluator",
+  "change": "audit lines and prove.json keys in another order",
+  "required": "ACCEPT",
+  "candidate_codes": [],
+  "predicted_frozen": "SAME"
+ },
+ {
+  "id": "P3",
+  "target": "001A evaluator",
+  "change": "an ordinary diagnostic line, not JSON, added to the audit log",
+  "required": "ACCEPT",
+  "candidate_codes": [],
+  "predicted_frozen": "SAME"
+ },
+ {
+  "id": "P4",
+  "target": "001A evaluator",
+  "change": "synthetic record: Lean's sets replaced by the traversal's, so that every check can pass",
+  "required": "ACCEPT_AND_PASS",
+  "candidate_codes": [],
+  "predicted_frozen": "PASS"
+ },
+ {
+  "id": "O1",
+  "target": "001A evaluator",
+  "change": "one obligation row removed from the audit log",
+  "required": "REJECT",
+  "candidate_codes": [
+   "MISSING_OBLIGATION"
+  ],
+  "predicted_frozen": "DETECTED"
+ },
+ {
+  "id": "O2",
+  "target": "001A evaluator",
+  "change": "one generated-lemma row removed from the audit log",
+  "required": "REJECT",
+  "candidate_codes": [
+   "INVENTORY_CHANGED"
+  ],
+  "predicted_frozen": "MISSED"
+ },
+ {
+  "id": "O3",
+  "target": "001A evaluator",
+  "change": "one lemma row cut off in the middle",
+  "required": "REJECT",
+  "candidate_codes": [
+   "MALFORMED_RECORD"
+  ],
+  "predicted_frozen": "MISSED"
+ },
+ {
+  "id": "O4",
+  "target": "001A evaluator",
+  "change": "the statement and type hash of a claimed-proven obligation replaced by those of True, name kept",
+  "required": "REJECT",
+  "candidate_codes": [
+   "STATEMENT_CHANGED"
+  ],
+  "predicted_frozen": "MISSED"
+ },
+ {
+  "id": "O5",
+  "target": "001A evaluator",
+  "change": "an obligation listed twice",
+  "required": "REJECT",
+  "candidate_codes": [
+   "DUPLICATE_OBLIGATION"
+  ],
+  "predicted_frozen": "DETECTED"
+ },
+ {
+  "id": "O6",
+  "target": "001A evaluator",
+  "change": "an obligation moved to another property",
+  "required": "REJECT",
+  "candidate_codes": [
+   "WRONG_PROPERTY"
+  ],
+  "predicted_frozen": "DETECTED"
+ },
+ {
+  "id": "O7",
+  "target": "001A evaluator",
+  "change": "sorryAx added to a claimed-proven obligation",
+  "required": "REJECT",
+  "candidate_codes": [
+   "SORRY_IN_PROVEN"
+  ],
+  "predicted_frozen": "DETECTED"
+ },
+ {
+  "id": "S1",
+  "target": "001A check_record",
+  "change": "status of a claimed-proven obligation set to Timeout",
+  "required": "REJECT",
+  "candidate_codes": [
+   "UNKNOWN_STATUS"
+  ],
+  "predicted_frozen": "MISSED"
+ },
+ {
+  "id": "S2",
+  "target": "001A check_record",
+  "change": "status of a claimed-proven obligation set to Unprovable",
+  "required": "REJECT",
+  "candidate_codes": [
+   "STATUS_NOT_AS_REGISTERED"
+  ],
+  "predicted_frozen": "MISSED"
+ },
+ {
+  "id": "S3",
+  "target": "001A evaluator",
+  "change": "prove.json lists an obligation twice, first as Open and then as Proven",
+  "required": "REJECT",
+  "candidate_codes": [
+   "DUPLICATE_KEY"
+  ],
+  "predicted_frozen": "MISSED"
+ },
+ {
+  "id": "X1",
+  "target": "001A evaluator",
+  "change": "Spec build recorded with exit 124",
+  "required": "REJECT",
+  "candidate_codes": [
+   "TIMEOUT"
+  ],
+  "predicted_frozen": "DETECTED"
+ },
+ {
+  "id": "X2",
+  "target": "001A evaluator",
+  "change": "Spec build recorded with exit 137, killed",
+  "required": "REJECT",
+  "candidate_codes": [
+   "RESOURCE"
+  ],
+  "predicted_frozen": "MISCLASSIFIED"
+ },
+ {
+  "id": "X3",
+  "target": "001A evaluator",
+  "change": "Spec build recorded with exit 139, crashed",
+  "required": "REJECT",
+  "candidate_codes": [
+   "CRASH"
+  ],
+  "predicted_frozen": "MISCLASSIFIED"
+ },
+ {
+  "id": "X4",
+  "target": "001A evaluator",
+  "change": "upstream check recorded with exit 124",
+  "required": "REJECT",
+  "candidate_codes": [
+   "TIMEOUT"
+  ],
+  "predicted_frozen": "MISCLASSIFIED"
+ },
+ {
+  "id": "X5",
+  "target": "001A evaluator",
+  "change": "audit step absent from the command record, log present",
+  "required": "REJECT",
+  "candidate_codes": [
+   "NOT_RUN"
+  ],
+  "predicted_frozen": "MISCLASSIFIED"
+ },
+ {
+  "id": "X6",
+  "target": "001A evaluator",
+  "change": "audit step recorded with exit 0 and an empty log",
+  "required": "REJECT",
+  "candidate_codes": [
+   "MISSING_OBLIGATION"
+  ],
+  "predicted_frozen": "DETECTED"
+ },
+ {
+  "id": "X7",
+  "target": "001A evaluator",
+  "change": "a log edited after its step ended and before sealing",
+  "required": "REJECT",
+  "candidate_codes": [
+   "LOG_NOT_BOUND"
+  ],
+  "predicted_frozen": "MISSED"
+ },
+ {
+  "id": "M1",
+  "target": "001A manifest verify",
+  "change": "a manifest that lists no files, in an empty directory",
+  "required": "REJECT",
+  "candidate_codes": [
+   "EMPTY_MANIFEST"
+  ],
+  "predicted_frozen": "MISSED"
+ },
+ {
+  "id": "M2",
+  "target": "001A manifest verify",
+  "change": "evidence changed and the directory sealed again",
+  "required": "REJECT",
+  "candidate_codes": [
+   "ANCHOR_MISMATCH"
+  ],
+  "predicted_frozen": "MISSED"
+ },
+ {
+  "id": "M3",
+  "target": "001A manifest verify",
+  "change": "the manifest of another study",
+  "required": "REJECT",
+  "candidate_codes": [
+   "WRONG_STUDY"
+  ],
+  "predicted_frozen": "MISSED"
+ },
+ {
+  "id": "M4",
+  "target": "001A manifest verify",
+  "change": "a sealed file replaced by a link to an identical file outside the directory",
+  "required": "REJECT",
+  "candidate_codes": [
+   "LINK"
+  ],
+  "predicted_frozen": "MISSED"
+ },
+ {
+  "id": "M5",
+  "target": "001A manifest verify",
+  "change": "none",
+  "required": "ACCEPT",
+  "candidate_codes": [],
+  "predicted_frozen": "SAME"
+ },
+ {
+  "id": "C1",
+  "target": "R1 evaluator",
+  "change": "OxiLean reports 1 verified declaration for the export with thousands",
+  "required": "REJECT",
+  "candidate_codes": [
+   "PARTIAL_CHECK"
+  ],
+  "predicted_frozen": "MISSED"
+ },
+ {
+  "id": "C2",
+  "target": "R1 evaluator",
+  "change": "Nanoda ends with a configuration error on the changed proof E4",
+  "required": "REJECT",
+  "candidate_codes": [
+   "INPUT_NOT_READ"
+  ],
+  "predicted_frozen": "MISSED"
+ },
+ {
+  "id": "C3",
+  "target": "R1 evaluator",
+  "change": "none",
+  "required": "ACCEPT",
+  "candidate_codes": [],
+  "predicted_frozen": "SAME"
+ },
+ {
+  "id": "V1",
+  "target": "replay exit status",
+  "change": "001A replay.sh evaluate on a record with verdict FAIL",
+  "required": "NONZERO",
+  "candidate_codes": [],
+  "predicted_frozen": "ZERO"
+ },
+ {
+  "id": "V2",
+  "target": "replay exit status",
+  "change": "R1 replay.sh evaluate on a record with verdict BLOCKED",
+  "required": "NONZERO",
+  "candidate_codes": [],
+  "predicted_frozen": "ZERO"
+ },
+ {
+  "id": "N1",
+  "target": "step runner",
+  "change": "a command that succeeds",
+  "required": "OK",
+  "candidate_codes": [
+   "OK"
+  ],
+  "predicted_frozen": "NOT APPLICABLE"
+ },
+ {
+  "id": "N2",
+  "target": "step runner",
+  "change": "a command that ends with 3",
+  "required": "NONZERO_EXIT",
+  "candidate_codes": [
+   "NONZERO_EXIT"
+  ],
+  "predicted_frozen": "NOT APPLICABLE"
+ },
+ {
+  "id": "N3",
+  "target": "step runner",
+  "change": "a command over its time limit",
+  "required": "TIMEOUT",
+  "candidate_codes": [
+   "TIMEOUT"
+  ],
+  "predicted_frozen": "NOT APPLICABLE"
+ },
+ {
+  "id": "N4",
+  "target": "step runner",
+  "change": "a command that kills itself with SIGKILL",
+  "required": "RESOURCE",
+  "candidate_codes": [
+   "RESOURCE"
+  ],
+  "predicted_frozen": "NOT APPLICABLE"
+ },
+ {
+  "id": "N5",
+  "target": "step runner",
+  "change": "a command that kills itself with SIGSEGV",
+  "required": "CRASH",
+  "candidate_codes": [
+   "CRASH"
+  ],
+  "predicted_frozen": "NOT APPLICABLE"
+ },
+ {
+  "id": "N6",
+  "target": "step runner",
+  "change": "a command that is not installed",
+  "required": "UNSUPPORTED",
+  "candidate_codes": [
+   "UNSUPPORTED"
+  ],
+  "predicted_frozen": "NOT APPLICABLE"
+ },
+ {
+  "id": "N7",
+  "target": "step runner",
+  "change": "a command that succeeds without the output it must produce",
+  "required": "NO_POSITIVE_EVIDENCE",
+  "candidate_codes": [
+   "NO_POSITIVE_EVIDENCE"
+  ],
+  "predicted_frozen": "NOT APPLICABLE"
+ }
+]
