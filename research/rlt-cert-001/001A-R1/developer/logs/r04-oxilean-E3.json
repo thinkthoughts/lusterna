@@ -1,0 +1,28 @@
+{
+  "tool": {
+    "name": "oxilean-verify",
+    "version": "0.1.7"
+  },
+  "pins": {
+    "lean4export_commit": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "lean_toolchain": "v4.37.0-rc1",
+    "reader_format_version": "3.1.0",
+    "file_format_version": "3.1.0",
+    "file_lean_version": "4.36.0",
+    "file_lean_githash": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9"
+  },
+  "input": {
+    "path": "/home/claude/r1/sealed/work/exports/E3.ndjson",
+    "sha256": "add0f22f70048fa33e0a5e66507b4ea8ee075e133c35f1ce0319dd065c8dab97",
+    "size_bytes": 11106241,
+    "format_version": "3.1.0"
+  },
+  "totals": {
+    "verified": 2723,
+    "unsupported": 0,
+    "rejected": 0,
+    "wall_ms": 1378
+  },
+  "unsupported_features": [],
+  "rejected": []
+}

@@ -1,0 +1,5 @@
+Lean default kernel rejects the solution: while replaying declaration 'm63':
+(kernel) declaration type mismatch, 'm63' has type
+  ∀ (x : S0), Eq x x
+but it is expected to have type
+  Exists fun s => Eq s s

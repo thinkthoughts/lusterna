@@ -1,0 +1,33 @@
+{
+  "tool": {
+    "name": "oxilean-verify",
+    "version": "0.1.7"
+  },
+  "pins": {
+    "lean4export_commit": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "lean_toolchain": "v4.37.0-rc1",
+    "reader_format_version": "3.1.0",
+    "file_format_version": "3.1.0",
+    "file_lean_version": "4.36.0",
+    "file_lean_githash": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9"
+  },
+  "input": {
+    "path": "/home/claude/r1/sealed/work/exports/E4.ndjson",
+    "sha256": "fe97bb7f43a91cb46ba3a7430798a7b4eca86ffc79af771edfb5ffee84db5617",
+    "size_bytes": 614448,
+    "format_version": "3.1.0"
+  },
+  "totals": {
+    "verified": 407,
+    "unsupported": 0,
+    "rejected": 1,
+    "wall_ms": 99
+  },
+  "unsupported_features": [],
+  "rejected": [
+    {
+      "name": "m63",
+      "reason": "TypeMismatch { expected: App(App(Const(Name(Str(Name(Anonymous), \"Exists\")), [Level(Succ(Level(Zero)))]), Const(Name(Str(Name(Anonymous), \"S63\")), [])), Lam(Default, Name(Str(Name(Anonymous), \"s\")), Const(Name(Str(Name(Anonymous), \"S63\")), []), App(App(App(Const(Name(Str(Name(Anonymous), \"Eq\")), [Level(Succ(Level(Zero)))]), Const(Name(Str(Name(Anonymous), \"S63\")), [])), BVar(0)), BVar(0)))), got: Pi(Default, Name(Num(Name(Str(Name(Str(Name(Num(Name(Str(Name(Str(Name(Str(Name(Anonymous), \"x\")), \"_@\")), \"Def\")), 118699000)), \"_hygCtx\")), \"_hyg\")), 14)), Const(Name(Str(Name(Anonymous), \"S0\")), []), App(App(App(Const(Name(Str(Name(Anonymous), \"Eq\")), [Level(Succ(Level(Zero)))]), Const(Name(Str(Name(Anonymous), \"S0\")), [])), BVar(0)), BVar(0))), context: \"checking (λ x._@.Def.118699000._hygCtx._hyg.14 : S0, ((rfl.{1} S0) #0))\" }"
+    }
+  ]
+}

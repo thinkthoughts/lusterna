@@ -1,0 +1,4 @@
+   Compiling oxilean-kernel v0.1.7 (/home/claude/r1/sealed/work/oxilean/crates/oxilean-kernel)
+   Compiling oxilean-export v0.1.7 (/home/claude/r1/sealed/work/oxilean/crates/oxilean-export)
+   Compiling oxilean-verify v0.1.7 (/home/claude/r1/sealed/work/oxilean/crates/oxilean-verify)
+    Finished `release` profile [optimized] target(s) in 49.79s

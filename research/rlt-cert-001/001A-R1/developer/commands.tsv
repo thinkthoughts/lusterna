@@ -1,0 +1,66 @@
+r01-toolchain	0	0	bash -c lean --version; sha256sum "$(lean --print-prefix)/src/lean/Lean/Util/CollectAxioms.lean"
+r01-audit	0	12	lake env lean /home/claude/r1/sealed/instrument/research/rlt-cert-001/001A-R1/../001A/tools/Audit.lean
+r01-census	0	136	lake env lean /home/claude/r1/sealed/work/Census.lean
+r02-local	0	1	lean +leanprover/lean4:v4.36.0 Local.lean
+r02-plain-def	0	1	lean +leanprover/lean4:v4.36.0 -o Def.olean Def.lean
+r02-plain-use	0	0	env LEAN_PATH=. lean +leanprover/lean4:v4.36.0 Use.lean
+r02-again-def	0	1	lean +leanprover/lean4:v4.36.0 -o Def.olean Def.lean
+r02-again-use	0	0	env LEAN_PATH=. lean +leanprover/lean4:v4.36.0 Use.lean
+r02-module-def	0	1	lean +leanprover/lean4:v4.36.0 -o Def.olean Def.lean
+r02-module-use	0	1	env LEAN_PATH=. lean +leanprover/lean4:v4.36.0 Use.lean
+r02-predict	0	2	lean +leanprover/lean4:v4.36.0 Predict.lean
+r02-sim-def	0	2	lean +leanprover/lean4:v4.36.0 -o Def.olean Def.lean
+r02-stored	0	3	env LEAN_PATH=. lean +leanprover/lean4:v4.36.0 Dump.lean
+r05-minimal-def	0	0	lean +leanprover/lean4:v4.36.0 -o Def.olean Def.lean
+r05-minimal-use	0	0	env LEAN_PATH=. lean +leanprover/lean4:v4.36.0 Use.lean
+r05-minimal-local	0	1	lean +leanprover/lean4:v4.36.0 Local.lean
+r02-release-v4.29.1-def	0	2	lean +leanprover/lean4:v4.29.1 -o Def.olean Def.lean
+r02-release-v4.29.1-use	0	0	env LEAN_PATH=. lean +leanprover/lean4:v4.29.1 Use.lean
+r02-release-v4.29.1-version	0	1	lean +leanprover/lean4:v4.29.1 --version
+r02-release-v4.36.0-def	0	0	lean +leanprover/lean4:v4.36.0 -o Def.olean Def.lean
+r02-release-v4.36.0-use	0	1	env LEAN_PATH=. lean +leanprover/lean4:v4.36.0 Use.lean
+r02-release-v4.36.0-version	0	0	lean +leanprover/lean4:v4.36.0 --version
+r02-release-v4.37.1-def	0	3	lean +leanprover/lean4:v4.37.1 -o Def.olean Def.lean
+r02-release-v4.37.1-use	0	0	env LEAN_PATH=. lean +leanprover/lean4:v4.37.1 Use.lean
+r02-release-v4.37.1-version	0	0	lean +leanprover/lean4:v4.37.1 --version
+r02-release-v4.38.0-rc2-def	0	3	lean +leanprover/lean4:v4.38.0-rc2 -o Def.olean Def.lean
+r02-release-v4.38.0-rc2-use	0	1	env LEAN_PATH=. lean +leanprover/lean4:v4.38.0-rc2 Use.lean
+r02-release-v4.38.0-rc2-version	0	0	lean +leanprover/lean4:v4.38.0-rc2 --version
+r03-dep	0	0	lean +leanprover/lean4:v4.36.0 -o Dep.olean Dep.lean
+r03-cases	0	0	env LEAN_PATH=. lean +leanprover/lean4:v4.36.0 -o Cases.olean Cases.lean
+r03-local	0	37	env LEAN_PATH=. lean +leanprover/lean4:v4.36.0 Here.lean
+r03-imported	0	34	env LEAN_PATH=. lean +leanprover/lean4:v4.36.0 There.lean
+r04-oxilean-clone	0	5	git clone https://github.com/cool-japan/oxilean oxilean
+r04-oxilean-checkout	0	1	git checkout --detach 906967a92fe89636fbf6c03b4baba748c0d30345
+r04-oxilean-build	0	50	cargo build --locked --release -p oxilean-verify
+r04-lean-E1	0	2	lake env leanchecker --from-export /home/claude/r1/sealed/work/exports/E1.ndjson
+r04-nanoda-E1	0	1	lake env nanoda_bin /home/claude/r1/sealed/work/exports/E1.json
+r04-oxilean-E1	0	0	/home/claude/r1/sealed/work/oxilean/target/release/oxilean-verify --limits corpus --json /home/claude/r1/sealed/work/results/logs/r04-oxilean-E1.json /home/claude/r1/sealed/work/exports/E1.ndjson
+r04-lean-E2	0	6	lake env leanchecker --from-export /home/claude/r1/sealed/work/exports/E2.ndjson
+r04-nanoda-E2	0	3	lake env nanoda_bin /home/claude/r1/sealed/work/exports/E2.json
+r04-oxilean-E2	0	5	/home/claude/r1/sealed/work/oxilean/target/release/oxilean-verify --limits corpus --json /home/claude/r1/sealed/work/results/logs/r04-oxilean-E2.json /home/claude/r1/sealed/work/exports/E2.ndjson
+r04-lean-E3	0	2	lake env leanchecker --from-export /home/claude/r1/sealed/work/exports/E3.ndjson
+r04-nanoda-E3	1	2	lake env nanoda_bin /home/claude/r1/sealed/work/exports/E3.json
+r04-oxilean-E3	0	1	/home/claude/r1/sealed/work/oxilean/target/release/oxilean-verify --limits corpus --json /home/claude/r1/sealed/work/results/logs/r04-oxilean-E3.json /home/claude/r1/sealed/work/exports/E3.ndjson
+r04-lean-E4	1	2	lake env leanchecker --from-export /home/claude/r1/sealed/work/exports/E4.ndjson
+r04-nanoda-E4	101	1	lake env nanoda_bin /home/claude/r1/sealed/work/exports/E4.json
+r04-oxilean-E4	1	0	/home/claude/r1/sealed/work/oxilean/target/release/oxilean-verify --limits corpus --json /home/claude/r1/sealed/work/results/logs/r04-oxilean-E4.json /home/claude/r1/sealed/work/exports/E4.ndjson
+r04-lean-E0	0	1	lake env leanchecker --from-export /home/claude/r1/sealed/work/exports/E0.ndjson
+r04-nanoda-E0	0	2	lake env nanoda_bin /home/claude/r1/sealed/work/exports/E0.json
+r04-oxilean-E0	2	0	/home/claude/r1/sealed/work/oxilean/target/release/oxilean-verify --limits corpus --json /home/claude/r1/sealed/work/results/logs/r04-oxilean-E0.json /home/claude/r1/sealed/work/exports/E0.ndjson
+r04-multi-1-1	0	6	lake env leanchecker Extraction.Funs
+r04-multi-1-2	0	7	lake env leanchecker Extraction.Funs
+r04-multi-1-3	0	7	lake env leanchecker Extraction.Funs
+r04-multi-1-4	0	6	lake env leanchecker Extraction.Funs
+r04-multi-1-5	0	6	lake env leanchecker Extraction.Funs
+r04-multi-2-1	139	12	lake env leanchecker Extraction.Funs Extraction.FunsExternal
+r04-multi-2-2	139	10	lake env leanchecker Extraction.Funs Extraction.FunsExternal
+r04-multi-2-3	139	11	lake env leanchecker Extraction.Funs Extraction.FunsExternal
+r04-multi-2-4	139	10	lake env leanchecker Extraction.Funs Extraction.FunsExternal
+r04-multi-2-5	139	9	lake env leanchecker Extraction.Funs Extraction.FunsExternal
+r04-multi-13-1	139	67	lake env leanchecker Extraction.Funs Extraction.FunsExternal Extraction.Lusterna Extraction.Types Extraction.TypesExternal Spec.ExactAccounting Spec.HoldersCanRedeem Spec.HoldersCanRedeemAux Spec.Lemmas.Vault Spec.NoAssetsWithoutShares Spec.NoDilution Spec.VaultInvariants Spec.VaultIsSolvent
+r04-multi-13-2	139	52	lake env leanchecker Extraction.Funs Extraction.FunsExternal Extraction.Lusterna Extraction.Types Extraction.TypesExternal Spec.ExactAccounting Spec.HoldersCanRedeem Spec.HoldersCanRedeemAux Spec.Lemmas.Vault Spec.NoAssetsWithoutShares Spec.NoDilution Spec.VaultInvariants Spec.VaultIsSolvent
+r04-multi-13-3	139	53	lake env leanchecker Extraction.Funs Extraction.FunsExternal Extraction.Lusterna Extraction.Types Extraction.TypesExternal Spec.ExactAccounting Spec.HoldersCanRedeem Spec.HoldersCanRedeemAux Spec.Lemmas.Vault Spec.NoAssetsWithoutShares Spec.NoDilution Spec.VaultInvariants Spec.VaultIsSolvent
+r04-multi-13-4	139	63	lake env leanchecker Extraction.Funs Extraction.FunsExternal Extraction.Lusterna Extraction.Types Extraction.TypesExternal Spec.ExactAccounting Spec.HoldersCanRedeem Spec.HoldersCanRedeemAux Spec.Lemmas.Vault Spec.NoAssetsWithoutShares Spec.NoDilution Spec.VaultInvariants Spec.VaultIsSolvent
+r04-multi-13-5	139	60	lake env leanchecker Extraction.Funs Extraction.FunsExternal Extraction.Lusterna Extraction.Types Extraction.TypesExternal Spec.ExactAccounting Spec.HoldersCanRedeem Spec.HoldersCanRedeemAux Spec.Lemmas.Vault Spec.NoAssetsWithoutShares Spec.NoDilution Spec.VaultInvariants Spec.VaultIsSolvent
+r04-multi-2-single-thread	139	12	env LEAN_NUM_THREADS=1 lake env leanchecker Extraction.Funs Extraction.FunsExternal

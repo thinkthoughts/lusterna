@@ -1,0 +1,919 @@
+{
+ "study": "RLT-CERT-001A-R1",
+ "baseline": "35025ba5f00e580cb42335e55ac896d3a58f6d4d",
+ "r1_verdict": "PASS",
+ "parent_001A_verdict": "FAIL (A03.3), unchanged",
+ "groups": {
+  "R01": "PASS",
+  "R02": "PASS",
+  "R03": "PASS",
+  "R04": "PASS",
+  "R05": "PASS",
+  "R06": "PASS"
+ },
+ "checks": [
+  {
+   "id": "R01.1",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release) b39bd22253a76816ee6d24284e69674d0b491be343fd71f9ee9376833d1485f6  /root/.elan/toolchains/leanprover--lean4---v4.36.0/src/lean/Lean/Util/CollectAxioms.lean"
+  },
+  {
+   "id": "R01.2",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "403 theorems, 15 disagreements; identical to the sealed 001A audit: True"
+  },
+  {
+   "id": "R01.3",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "classes {'STORED_INCOMPLETE': 15}; 19 missing axioms, gaps at {'toyvault.state.Vault -> toyvault.state.Vault.mk': 19}"
+  },
+  {
+   "id": "R01.4",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "87 of 4418; classes {'STORED_INCOMPLETE': 87}"
+  },
+  {
+   "id": "R02.1",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "384 constants queried; incomplete in the defining file: 0; after import: ['S15', 'S49', 'S54', 't15', 't49', 't54']"
+  },
+  {
+   "id": "R02.2",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "the transcription predicts 1154 of 1154 stored sets; incomplete: ['S15', 'S15.ctorIdx', 'S49', 'S49.ctorIdx', 'S54', 'S54.ctorIdx', 't15', 't49', 't54']"
+  },
+  {
+   "id": "R02.3",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "C1 REFUTED: the two relations give the same set for all but 0 of 365946 constants; C2 REFUTED: the gap appears in an ordinary file (6) and in a module (6); C3 REFUTED: two builds in empty directories give the same .olean and the same gap; C4 REFUTED: 9 sets in the .olean are incomplete, and queries return the stored sets; C5 REFUTED: leanchecker and Nanoda accept the affected declarations (see R04)"
+  },
+  {
+   "id": "R02.4",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "constants that lose the axiom, of 384: {'v4.29.1': 0, 'v4.36.0': 6, 'v4.37.1': 6, 'v4.38.0-rc2': 0}"
+  },
+  {
+   "id": "R03.1",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "extra edges of the traversal: 111101 of 9249505; constants whose set changes: 0"
+  },
+  {
+   "id": "R03.2",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "365946 constants; traversal against reverse reachability on 403 theorems: 0 differ, overcount 0, undercount 0, unresolved names 0; stored sets: 1375 of 283736 incomplete, 0 with an excess, missing {'Classical.choice': 636, 'Quot.sound': 1280, 'propext': 1263}, missing although named directly: 0"
+  },
+  {
+   "id": "R03.3",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "14 constants in two settings; deviations []; overcount of the traversal: [('local', 'U1'), ('imported', 'U1')]"
+  },
+  {
+   "id": "R03.4",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "annex hash matches: True; 1024 reports read; constants that use the axiom directly and lack it: 0"
+  },
+  {
+   "id": "R04.1",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "E1: 614449 bytes, 192 theorems; E2: 25800500 bytes, 3155 theorems; E3: 11106241 bytes, 1347 theorems; E4: 614448 bytes, 192 theorems; E4: the proof of m63 replaced by that of t0"
+  },
+  {
+   "id": "R04.2",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "{'lean': {'E1': 'ACCEPTED', 'E2': 'ACCEPTED', 'E3': 'ACCEPTED', 'E4': 'REJECTED', 'E0': 'ACCEPTED'}, 'nanoda': {'E1': 'ACCEPTED', 'E2': 'ACCEPTED', 'E3': 'REJECTED', 'E4': 'REJECTED', 'E0': 'ACCEPTED'}, 'oxilean': {'E1': 'ACCEPTED', 'E2': 'ACCEPTED', 'E3': 'ACCEPTED', 'E4': 'REJECTED', 'E0': 'UNREADABLE INPUT'}}; OxiLean totals: E1 408, E2 5614, E3 2723 verified"
+  },
+  {
+   "id": "R04.3",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "axioms found by the exporter's own walk equal the expected sets for E1, E2 and E3: {'E1': 2, 'E2': 6, 'E3': 7}"
+  },
+  {
+   "id": "R04.4",
+   "status": "PASS",
+   "mandatory": false,
+   "detail": "exit codes by number of modules: {1: [0, 0, 0, 0, 0], 2: [139, 139, 139, 139, 139], 13: [139, 139, 139, 139, 139]}"
+  },
+  {
+   "id": "R04.x",
+   "status": "PASS",
+   "mandatory": false,
+   "detail": "unregistered probes: empty export {'lean': 'ACCEPTED', 'nanoda': 'ACCEPTED', 'oxilean': 'UNREADABLE INPUT'}; two modules with LEAN_NUM_THREADS=1: exit 139"
+  },
+  {
+   "id": "R05.1",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "two files, three commands; after import {'S15': [], 'S15.mk': ['Classical.choice'], 't15': []}; in one file {'S15': ['Classical.choice'], 'S15.mk': ['Classical.choice'], 't15': ['Classical.choice']}"
+  },
+  {
+   "id": "R05.2",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "draft for the reviewer; nothing posted"
+  },
+  {
+   "id": "R06.1",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "a sealed copy verifies; the published manifest is verified again after this file is written"
+  },
+  {
+   "id": "R06.2",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "untouched: []; changed byte: ['HASH_MISMATCH']; removed file: ['MISSING_EVIDENCE']; other baseline: ['STALE_BASELINE']; complete stored data: 0; planted gap: ['Spec.VaultInvariants.Solvent']"
+  },
+  {
+   "id": "R06.3",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "001A tree f577607307a0 as at 2818e4f; its manifest verifies; its verdict reads FAIL; baseline sources unchanged"
+  },
+  {
+   "id": "R06.4",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "REPLAY.md gives the command and the resource estimate"
+  }
+ ],
+ "predictions": [
+  {
+   "id": "R01.3",
+   "result": "CONFIRMED",
+   "detail": "all 15 come from incomplete stored data, each through an inductive type"
+  },
+  {
+   "id": "R02.1",
+   "result": "CONFIRMED",
+   "detail": "complete locally; after import only types and their type-only theorems lose the axiom"
+  },
+  {
+   "id": "R02.2",
+   "result": "CONFIRMED",
+   "detail": "type first complete, constructor first incomplete, fresh cache complete, for all 64 structures; stored data as predicted"
+  },
+  {
+   "id": "R02.4",
+   "result": "CONFIRMED",
+   "detail": "complete, incomplete, incomplete, complete"
+  },
+  {
+   "id": "R03.3",
+   "result": "CONFIRMED",
+   "detail": "the traversal overcounts only the first of two mutual types that the second refers to"
+  },
+  {
+   "id": "R03.4",
+   "result": "CONFIRMED",
+   "detail": "a declared axiom and sorryAx can also be left out for a type and for a theorem that only names it, as upstream issue #17128 already reports; direct uses are always reported"
+  },
+  {
+   "id": "R04.2",
+   "result": "CONFIRMED",
+   "detail": "E1 and E2 accepted, E4 rejected by all, E3 rejected by Nanoda for sorryAx"
+  }
+ ],
+ "competing_explanations": {
+  "C1": {
+   "result": "REFUTED",
+   "observation": "the two relations give the same set for all but 0 of 365946 constants"
+  },
+  "C2": {
+   "result": "REFUTED",
+   "observation": "the gap appears in an ordinary file (6) and in a module (6)"
+  },
+  "C3": {
+   "result": "REFUTED",
+   "observation": "two builds in empty directories give the same .olean and the same gap"
+  },
+  "C4": {
+   "result": "REFUTED",
+   "observation": "9 sets in the .olean are incomplete, and queries return the stored sets"
+  },
+  "C5": {
+   "result": "REFUTED",
+   "observation": "leanchecker and Nanoda accept the affected declarations (see R04)"
+  }
+ },
+ "census": {
+  "excess": 0,
+  "incomplete": 1375,
+  "incomplete_by_kind": {
+   "constructor": 313,
+   "definition": 721,
+   "inductive": 121,
+   "opaque": 6,
+   "recursor": 35,
+   "theorem": 179
+  },
+  "inductives": 4418,
+  "inductives_incomplete": 121,
+  "kind": "census",
+  "missing_although_named_directly": [],
+  "missing_axioms": {
+   "Classical.choice": 636,
+   "Quot.sound": 1280,
+   "propext": 1263
+  },
+  "relations_differ": 0,
+  "study_relation_misses_D": 0,
+  "with_stored_data": 283736,
+  "without_stored_data": 82210
+ },
+ "graph": {
+  "axioms": [
+   "Classical.choice",
+   "_private.Aeneas.Tactic.Solver.BvTac.Lemmas.0.Aeneas.Std.U128.bv_mod_size._native.bv_decide.ax_1_6",
+   "_private.Aeneas.Tactic.Step.StepArraySpec.0.Aeneas.StepArraySpec.Tests.const_array_spec._native.native_decide.ax_1_1",
+   "Aeneas.Std.core.pin.Pin",
+   "_private.Aeneas.Tactic.Solver.BvTac.Lemmas.0.Aeneas.Std.U8.bv_mod_size._native.bv_decide.ax_1_6",
+   "Quot.sound",
+   "error.VaultError.Insts.CoreFmtDisplay.fmt",
+   "lcVoid",
+   "alloc.string.ToString.Blanket.to_string",
+   "_private.Aeneas.Tactic.Solver.BvTac.Lemmas.0.Aeneas.Std.U64.bv_mod_size._native.bv_decide.ax_1_6",
+   "lcCast",
+   "_private.Aeneas.Command.Decompose.TestsRec.0.Aeneas.Command.Decompose.TestsRec.recAxOp",
+   "Aeneas.Data.ListN.Test.E2",
+   "lcErased",
+   "propext",
+   "LusternaLib.refMutWriteDropped",
+   "Quot.lcInv",
+   "Aeneas.Std.core.pin.helper.PinHelper",
+   "lcAny",
+   "Str.Insts.CoreFmtDisplay.fmt",
+   "Aeneas.Std.core.sync.atomic.AtomicU32",
+   "_private.Aeneas.Tactic.Solver.BvTac.Lemmas.0.Aeneas.Std.U16.bv_mod_size._native.bv_decide.ax_1_6",
+   "Aeneas.Std.core.slice.Slice.get_unchecked_SliceIndexUsizeSlice_spec",
+   "isScalarObj",
+   "Aeneas.Std.core.sync.atomic.AtomicBool",
+   "lcProof",
+   "Aeneas.Data.ListN.Test.E3",
+   "Aeneas.Std.core.panic.panic_info.PanicInfo",
+   "lcUnreachable",
+   "sorryAx",
+   "_private.Aeneas.Tactic.Solver.BvTac.Lemmas.0.Aeneas.Std.U32.bv_mod_size._native.bv_decide.ax_1_6"
+  ],
+  "constants": 365946,
+  "edges_D": 9138404,
+  "edges_study": 9249505,
+  "kind": "graph",
+  "modules": 4278,
+  "modules_with_stored_data": 3890,
+  "stored_entries": 283736,
+  "unresolved_D": [],
+  "unresolved_study": []
+ },
+ "disagreements": [
+  {
+   "class": "STORED_INCOMPLETE",
+   "d": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "kind": "disagreement",
+   "lean": [
+    "propext",
+    "Quot.sound"
+   ],
+   "module": "Spec.HoldersCanRedeemAux",
+   "name": "Spec.HoldersCanRedeemAux.remove_assets.ok_spec._proof_1_9",
+   "paths": [
+    {
+     "axiom": "Classical.choice",
+     "gap_at": "toyvault.state.Vault",
+     "gap_kind": "inductive",
+     "gap_module": "(some Extraction.Types)",
+     "next": "toyvault.state.Vault.mk",
+     "next_kind": "constructor",
+     "path": [
+      "Spec.HoldersCanRedeemAux.remove_assets.ok_spec._proof_1_9",
+      "toyvault.state.Vault"
+     ]
+    }
+   ],
+   "stored": [
+    "propext",
+    "Quot.sound"
+   ],
+   "study": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "class": "STORED_INCOMPLETE",
+   "d": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "kind": "disagreement",
+   "lean": [
+    "propext",
+    "Quot.sound"
+   ],
+   "module": "Spec.HoldersCanRedeem",
+   "name": "Spec.HoldersCanRedeem.redeem_succeeds._proof_1_16",
+   "paths": [
+    {
+     "axiom": "Classical.choice",
+     "gap_at": "toyvault.state.Vault",
+     "gap_kind": "inductive",
+     "gap_module": "(some Extraction.Types)",
+     "next": "toyvault.state.Vault.mk",
+     "next_kind": "constructor",
+     "path": [
+      "Spec.HoldersCanRedeem.redeem_succeeds._proof_1_16",
+      "toyvault.state.Vault"
+     ]
+    }
+   ],
+   "stored": [
+    "propext",
+    "Quot.sound"
+   ],
+   "study": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "class": "STORED_INCOMPLETE",
+   "d": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "kind": "disagreement",
+   "lean": [
+    "propext",
+    "Quot.sound"
+   ],
+   "module": "Spec.HoldersCanRedeem",
+   "name": "Spec.HoldersCanRedeem.redeem_succeeds._proof_1_2",
+   "paths": [
+    {
+     "axiom": "Classical.choice",
+     "gap_at": "toyvault.state.Vault",
+     "gap_kind": "inductive",
+     "gap_module": "(some Extraction.Types)",
+     "next": "toyvault.state.Vault.mk",
+     "next_kind": "constructor",
+     "path": [
+      "Spec.HoldersCanRedeem.redeem_succeeds._proof_1_2",
+      "toyvault.state.Vault"
+     ]
+    }
+   ],
+   "stored": [
+    "propext",
+    "Quot.sound"
+   ],
+   "study": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "class": "STORED_INCOMPLETE",
+   "d": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "kind": "disagreement",
+   "lean": [
+    "propext",
+    "Quot.sound"
+   ],
+   "module": "Spec.HoldersCanRedeem",
+   "name": "Spec.HoldersCanRedeem.redeem_succeeds._proof_1_17",
+   "paths": [
+    {
+     "axiom": "Classical.choice",
+     "gap_at": "toyvault.state.Vault",
+     "gap_kind": "inductive",
+     "gap_module": "(some Extraction.Types)",
+     "next": "toyvault.state.Vault.mk",
+     "next_kind": "constructor",
+     "path": [
+      "Spec.HoldersCanRedeem.redeem_succeeds._proof_1_17",
+      "toyvault.state.Vault"
+     ]
+    }
+   ],
+   "stored": [
+    "propext",
+    "Quot.sound"
+   ],
+   "study": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "class": "STORED_INCOMPLETE",
+   "d": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "kind": "disagreement",
+   "lean": [
+    "propext",
+    "Quot.sound"
+   ],
+   "module": "Spec.HoldersCanRedeem",
+   "name": "Spec.HoldersCanRedeem.redeem_succeeds._proof_1_1",
+   "paths": [
+    {
+     "axiom": "Classical.choice",
+     "gap_at": "toyvault.state.Vault",
+     "gap_kind": "inductive",
+     "gap_module": "(some Extraction.Types)",
+     "next": "toyvault.state.Vault.mk",
+     "next_kind": "constructor",
+     "path": [
+      "Spec.HoldersCanRedeem.redeem_succeeds._proof_1_1",
+      "toyvault.state.Vault"
+     ]
+    }
+   ],
+   "stored": [
+    "propext",
+    "Quot.sound"
+   ],
+   "study": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "class": "STORED_INCOMPLETE",
+   "d": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "kind": "disagreement",
+   "lean": [
+    "propext",
+    "Quot.sound"
+   ],
+   "module": "Spec.HoldersCanRedeem",
+   "name": "Spec.HoldersCanRedeem.redeem_succeeds._proof_1_18",
+   "paths": [
+    {
+     "axiom": "Classical.choice",
+     "gap_at": "toyvault.state.Vault",
+     "gap_kind": "inductive",
+     "gap_module": "(some Extraction.Types)",
+     "next": "toyvault.state.Vault.mk",
+     "next_kind": "constructor",
+     "path": [
+      "Spec.HoldersCanRedeem.redeem_succeeds._proof_1_18",
+      "toyvault.state.Vault"
+     ]
+    }
+   ],
+   "stored": [
+    "propext",
+    "Quot.sound"
+   ],
+   "study": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "class": "STORED_INCOMPLETE",
+   "d": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "kind": "disagreement",
+   "lean": [
+    "propext",
+    "Quot.sound"
+   ],
+   "module": "Spec.NoAssetsWithoutShares",
+   "name": "Spec.NoAssetsWithoutShares.redeem_preserves._proof_1_6",
+   "paths": [
+    {
+     "axiom": "Classical.choice",
+     "gap_at": "toyvault.state.Vault",
+     "gap_kind": "inductive",
+     "gap_module": "(some Extraction.Types)",
+     "next": "toyvault.state.Vault.mk",
+     "next_kind": "constructor",
+     "path": [
+      "Spec.NoAssetsWithoutShares.redeem_preserves._proof_1_6",
+      "toyvault.state.Vault"
+     ]
+    }
+   ],
+   "stored": [
+    "propext",
+    "Quot.sound"
+   ],
+   "study": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "class": "STORED_INCOMPLETE",
+   "d": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "kind": "disagreement",
+   "lean": [
+    "propext",
+    "Quot.sound"
+   ],
+   "module": "Spec.NoAssetsWithoutShares",
+   "name": "Spec.NoAssetsWithoutShares.deposit_preserves._proof_1_4",
+   "paths": [
+    {
+     "axiom": "Classical.choice",
+     "gap_at": "toyvault.state.Vault",
+     "gap_kind": "inductive",
+     "gap_module": "(some Extraction.Types)",
+     "next": "toyvault.state.Vault.mk",
+     "next_kind": "constructor",
+     "path": [
+      "Spec.NoAssetsWithoutShares.deposit_preserves._proof_1_4",
+      "toyvault.state.Vault"
+     ]
+    }
+   ],
+   "stored": [
+    "propext",
+    "Quot.sound"
+   ],
+   "study": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "class": "STORED_INCOMPLETE",
+   "d": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "kind": "disagreement",
+   "lean": [
+    "propext",
+    "Quot.sound"
+   ],
+   "module": "Spec.NoAssetsWithoutShares",
+   "name": "Spec.NoAssetsWithoutShares.redeem_preserves._proof_1_4",
+   "paths": [
+    {
+     "axiom": "Classical.choice",
+     "gap_at": "toyvault.state.Vault",
+     "gap_kind": "inductive",
+     "gap_module": "(some Extraction.Types)",
+     "next": "toyvault.state.Vault.mk",
+     "next_kind": "constructor",
+     "path": [
+      "Spec.NoAssetsWithoutShares.redeem_preserves._proof_1_4",
+      "toyvault.state.Vault"
+     ]
+    }
+   ],
+   "stored": [
+    "propext",
+    "Quot.sound"
+   ],
+   "study": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "class": "STORED_INCOMPLETE",
+   "d": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "kind": "disagreement",
+   "lean": [],
+   "module": "Spec.NoAssetsWithoutShares",
+   "name": "Spec.VaultInvariants.NoAssetsWithoutShares.eq_1",
+   "paths": [
+    {
+     "axiom": "propext",
+     "gap_at": "toyvault.state.Vault",
+     "gap_kind": "inductive",
+     "gap_module": "(some Extraction.Types)",
+     "next": "toyvault.state.Vault.mk",
+     "next_kind": "constructor",
+     "path": [
+      "Spec.VaultInvariants.NoAssetsWithoutShares.eq_1",
+      "toyvault.state.Vault"
+     ]
+    },
+    {
+     "axiom": "Classical.choice",
+     "gap_at": "toyvault.state.Vault",
+     "gap_kind": "inductive",
+     "gap_module": "(some Extraction.Types)",
+     "next": "toyvault.state.Vault.mk",
+     "next_kind": "constructor",
+     "path": [
+      "Spec.VaultInvariants.NoAssetsWithoutShares.eq_1",
+      "toyvault.state.Vault"
+     ]
+    },
+    {
+     "axiom": "Quot.sound",
+     "gap_at": "toyvault.state.Vault",
+     "gap_kind": "inductive",
+     "gap_module": "(some Extraction.Types)",
+     "next": "toyvault.state.Vault.mk",
+     "next_kind": "constructor",
+     "path": [
+      "Spec.VaultInvariants.NoAssetsWithoutShares.eq_1",
+      "toyvault.state.Vault"
+     ]
+    }
+   ],
+   "stored": [],
+   "study": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "class": "STORED_INCOMPLETE",
+   "d": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "kind": "disagreement",
+   "lean": [
+    "propext",
+    "Quot.sound"
+   ],
+   "module": "Spec.NoAssetsWithoutShares",
+   "name": "Spec.NoAssetsWithoutShares.redeem_preserves._proof_1_5",
+   "paths": [
+    {
+     "axiom": "Classical.choice",
+     "gap_at": "toyvault.state.Vault",
+     "gap_kind": "inductive",
+     "gap_module": "(some Extraction.Types)",
+     "next": "toyvault.state.Vault.mk",
+     "next_kind": "constructor",
+     "path": [
+      "Spec.NoAssetsWithoutShares.redeem_preserves._proof_1_5",
+      "toyvault.state.Vault"
+     ]
+    }
+   ],
+   "stored": [
+    "propext",
+    "Quot.sound"
+   ],
+   "study": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "class": "STORED_INCOMPLETE",
+   "d": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "kind": "disagreement",
+   "lean": [
+    "propext",
+    "Quot.sound"
+   ],
+   "module": "Spec.VaultIsSolvent",
+   "name": "Spec.VaultIsSolvent.add_rewards_preserves._proof_1_4",
+   "paths": [
+    {
+     "axiom": "Classical.choice",
+     "gap_at": "toyvault.state.Vault",
+     "gap_kind": "inductive",
+     "gap_module": "(some Extraction.Types)",
+     "next": "toyvault.state.Vault.mk",
+     "next_kind": "constructor",
+     "path": [
+      "Spec.VaultIsSolvent.add_rewards_preserves._proof_1_4",
+      "toyvault.state.Vault"
+     ]
+    }
+   ],
+   "stored": [
+    "propext",
+    "Quot.sound"
+   ],
+   "study": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "class": "STORED_INCOMPLETE",
+   "d": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "kind": "disagreement",
+   "lean": [
+    "propext",
+    "Quot.sound"
+   ],
+   "module": "Spec.VaultIsSolvent",
+   "name": "Spec.VaultIsSolvent.deposit_preserves._proof_1_4",
+   "paths": [
+    {
+     "axiom": "Classical.choice",
+     "gap_at": "toyvault.state.Vault",
+     "gap_kind": "inductive",
+     "gap_module": "(some Extraction.Types)",
+     "next": "toyvault.state.Vault.mk",
+     "next_kind": "constructor",
+     "path": [
+      "Spec.VaultIsSolvent.deposit_preserves._proof_1_4",
+      "toyvault.state.Vault"
+     ]
+    }
+   ],
+   "stored": [
+    "propext",
+    "Quot.sound"
+   ],
+   "study": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "class": "STORED_INCOMPLETE",
+   "d": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "kind": "disagreement",
+   "lean": [],
+   "module": "Spec.VaultIsSolvent",
+   "name": "Spec.VaultInvariants.Solvent.eq_1",
+   "paths": [
+    {
+     "axiom": "propext",
+     "gap_at": "toyvault.state.Vault",
+     "gap_kind": "inductive",
+     "gap_module": "(some Extraction.Types)",
+     "next": "toyvault.state.Vault.mk",
+     "next_kind": "constructor",
+     "path": [
+      "Spec.VaultInvariants.Solvent.eq_1",
+      "toyvault.state.Vault"
+     ]
+    },
+    {
+     "axiom": "Classical.choice",
+     "gap_at": "toyvault.state.Vault",
+     "gap_kind": "inductive",
+     "gap_module": "(some Extraction.Types)",
+     "next": "toyvault.state.Vault.mk",
+     "next_kind": "constructor",
+     "path": [
+      "Spec.VaultInvariants.Solvent.eq_1",
+      "toyvault.state.Vault"
+     ]
+    },
+    {
+     "axiom": "Quot.sound",
+     "gap_at": "toyvault.state.Vault",
+     "gap_kind": "inductive",
+     "gap_module": "(some Extraction.Types)",
+     "next": "toyvault.state.Vault.mk",
+     "next_kind": "constructor",
+     "path": [
+      "Spec.VaultInvariants.Solvent.eq_1",
+      "toyvault.state.Vault"
+     ]
+    }
+   ],
+   "stored": [],
+   "study": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  },
+  {
+   "class": "STORED_INCOMPLETE",
+   "d": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "kind": "disagreement",
+   "lean": [
+    "propext",
+    "Quot.sound"
+   ],
+   "module": "Spec.VaultIsSolvent",
+   "name": "Spec.VaultIsSolvent.deposit_preserves._proof_1_5",
+   "paths": [
+    {
+     "axiom": "Classical.choice",
+     "gap_at": "toyvault.state.Vault",
+     "gap_kind": "inductive",
+     "gap_module": "(some Extraction.Types)",
+     "next": "toyvault.state.Vault.mk",
+     "next_kind": "constructor",
+     "path": [
+      "Spec.VaultIsSolvent.deposit_preserves._proof_1_5",
+      "toyvault.state.Vault"
+     ]
+    }
+   ],
+   "stored": [
+    "propext",
+    "Quot.sound"
+   ],
+   "study": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  }
+ ],
+ "checkers": {
+  "lean": {
+   "E1": "ACCEPTED",
+   "E2": "ACCEPTED",
+   "E3": "ACCEPTED",
+   "E4": "REJECTED",
+   "E0": "ACCEPTED"
+  },
+  "nanoda": {
+   "E1": "ACCEPTED",
+   "E2": "ACCEPTED",
+   "E3": "REJECTED",
+   "E4": "REJECTED",
+   "E0": "ACCEPTED"
+  },
+  "oxilean": {
+   "E1": "ACCEPTED",
+   "E2": "ACCEPTED",
+   "E3": "ACCEPTED",
+   "E4": "REJECTED",
+   "E0": "UNREADABLE INPUT"
+  }
+ },
+ "releases": {
+  "v4.29.1": 0,
+  "v4.36.0": 6,
+  "v4.37.1": 6,
+  "v4.38.0-rc2": 0
+ }
+}

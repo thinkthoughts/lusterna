@@ -1,0 +1,3 @@
+'S15' does not depend on any axioms
+'S15.mk' depends on axioms: [Classical.choice]
+'t15' does not depend on any axioms

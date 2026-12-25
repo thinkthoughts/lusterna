@@ -1,0 +1,15 @@
+{"d_reach":["Classical.choice"],"d_walk":["Classical.choice"],"kind":"case","lean":["Classical.choice"],"name":"c_type","study_reach":["Classical.choice"],"study_walk":["Classical.choice"]}
+{"d_reach":["Classical.choice"],"d_walk":["Classical.choice"],"kind":"case","lean":["Classical.choice"],"name":"c_proof","study_reach":["Classical.choice"],"study_walk":["Classical.choice"]}
+{"d_reach":["Classical.choice"],"d_walk":["Classical.choice"],"kind":"case","lean":["Classical.choice"],"name":"c_opaque","study_reach":["Classical.choice"],"study_walk":["Classical.choice"]}
+{"d_reach":["Classical.choice"],"d_walk":["Classical.choice"],"kind":"case","lean":["Classical.choice"],"name":"C","study_reach":["Classical.choice"],"study_walk":["Classical.choice"]}
+{"d_reach":["Classical.choice"],"d_walk":["Classical.choice"],"kind":"case","lean":["Classical.choice"],"name":"C.rec","study_reach":["Classical.choice"],"study_walk":["Classical.choice"]}
+{"d_reach":["Classical.choice"],"d_walk":["Classical.choice"],"kind":"case","lean":["Classical.choice"],"name":"MA","study_reach":["Classical.choice"],"study_walk":["Classical.choice"]}
+{"d_reach":["Classical.choice"],"d_walk":["Classical.choice"],"kind":"case","lean":[],"name":"MB","study_reach":["Classical.choice"],"study_walk":["Classical.choice"]}
+{"d_reach":["Classical.choice"],"d_walk":["Classical.choice"],"kind":"case","lean":["Classical.choice"],"name":"N","study_reach":["Classical.choice"],"study_walk":["Classical.choice"]}
+{"d_reach":["propext"],"d_walk":["propext"],"kind":"case","lean":["propext"],"name":"c_propext","study_reach":["propext"],"study_walk":["propext"]}
+{"d_reach":[],"d_walk":[],"kind":"case","lean":[],"name":"c_free","study_reach":[],"study_walk":[]}
+{"d_reach":[],"d_walk":[],"kind":"case","lean":[],"name":"c_text","study_reach":[],"study_walk":[]}
+{"d_reach":["Quot.sound"],"d_walk":["Quot.sound"],"kind":"case","lean":["Quot.sound"],"name":"c_quot","study_reach":["Quot.sound"],"study_walk":["Quot.sound"]}
+{"d_reach":[],"d_walk":[],"kind":"case","lean":[],"name":"U1","study_reach":["Classical.choice"],"study_walk":["Classical.choice"]}
+{"d_reach":["Classical.choice"],"d_walk":["Classical.choice"],"kind":"case","lean":["Classical.choice"],"name":"U2","study_reach":["Classical.choice"],"study_walk":["Classical.choice"]}
+{"d":[],"kind":"unresolved","study":[]}

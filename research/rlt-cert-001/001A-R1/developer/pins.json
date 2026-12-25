@@ -1,0 +1,101 @@
+{
+ "evidence_sha256": {
+  "examples/toyvault_lusterna/.gitignore": "44c92e3a70ad3307b7056871c2bdb096d8bfa9373f5bf06a79bb6324a20ff2fb",
+  "examples/toyvault_lusterna/Cargo.lock": "14c4b886f260f67b287a7b0b42f3c3f4983d8eb8a250e84afe882c46752b696a",
+  "examples/toyvault_lusterna/Cargo.toml": "2c5a2f928602ba0b237f683f6f8bb7d7565f8e65cf556fac45113988086ff4d4",
+  "examples/toyvault_lusterna/README.md": "7559dca040499195464d84f2b83802e8478ed3614761940979be2108aad53f84",
+  "examples/toyvault_lusterna/lusterna.json": "922b7d875d8b6e87e5e85997fff87be42dae6fc89cad412c2077e64c392acf67",
+  "examples/toyvault_lusterna/lusterna/.gitignore": "8b596ebf3246c7897ffd15b05b431af89e2fb9650d2318cd270e68f336c1e974",
+  "examples/toyvault_lusterna/lusterna/extract-args.sh": "3b2a65e84511e0c0b8d123d2d99a58ffa10114d9c9c614adc4d7a5396d96e7d9",
+  "examples/toyvault_lusterna/lusterna/extract.sh": "e87a2beb4eec50c1ad56e0a41e6db8a62604224b9eee874477b8cb6f01ca15d3",
+  "examples/toyvault_lusterna/lusterna/lean/Extraction/Funs.lean": "e67f40150e91687e561fa499c7f35969bf6bf14d2bfdce8524feee3ebd7061ce",
+  "examples/toyvault_lusterna/lusterna/lean/Extraction/FunsExternal.lean": "a650a58efb93af3ec1699c9e1cd86db9ac044e65e22ea2c7f9dcd8ef12d1cc64",
+  "examples/toyvault_lusterna/lusterna/lean/Extraction/FunsExternal_Template.lean": "74c123409a9a57d69ad42bd8c2109a0318e162e9d97d9555018e2b3f7d445e2b",
+  "examples/toyvault_lusterna/lusterna/lean/Extraction/Lusterna.lean": "f08de2f134cebb54a5481053b68e9bf427c233db5233e71835aaf8cda63d8360",
+  "examples/toyvault_lusterna/lusterna/lean/Extraction/Types.lean": "e71e9eb7a0743925f5c59672dc3d1a5002341714e1cbff32b0af554d68d4c419",
+  "examples/toyvault_lusterna/lusterna/lean/Extraction/TypesExternal.lean": "412d182571f31353eed8aa850414e02328ab2ae043641d0e024cb547c2402843",
+  "examples/toyvault_lusterna/lusterna/lean/Extraction/TypesExternal_Template.lean": "8a5cdb4a69ff71e39328e63d26a96b1f02674710318c116f59f1369da4e55970",
+  "examples/toyvault_lusterna/lusterna/lean/Spec/ExactAccounting.lean": "44ebb048ee6e65b91a5e634d7f5e3c8f6ad97820a7c74def0d77b30cfea39086",
+  "examples/toyvault_lusterna/lusterna/lean/Spec/HoldersCanRedeem.lean": "2c30b8fbde9618c187f26793c72185f82dd3e68b455d126bb61dbe6619ac86a8",
+  "examples/toyvault_lusterna/lusterna/lean/Spec/HoldersCanRedeemAux.lean": "7bf753a182a8aa1d22bfce2b27bfdc5c629dc58fea7ef915f18006b8c0b94853",
+  "examples/toyvault_lusterna/lusterna/lean/Spec/Lemmas/Vault.lean": "2266b89c05622b7bf2f7e96349cbacea1fee91507b5fe3bddb1519dcff77f7f0",
+  "examples/toyvault_lusterna/lusterna/lean/Spec/NoAssetsWithoutShares.lean": "484e4461530fb0dd42fc25ba2a4623d592cc9d85df81859b967aeae9168459dd",
+  "examples/toyvault_lusterna/lusterna/lean/Spec/NoDilution.lean": "75a2e35832404b233826ea9e9ab1cfa8030895aca8f09d2c1b68cc571da603b6",
+  "examples/toyvault_lusterna/lusterna/lean/Spec/VaultInvariants.lean": "bf7e36f587e3837d4ee0e9dc74d70d0b455400c9a6cbd9bcbb25e872d7ebfa89",
+  "examples/toyvault_lusterna/lusterna/lean/Spec/VaultIsSolvent.lean": "fe3907910e915b73acb473b1fab15373e5f378dab2c2fac3c2295bb45a8d6094",
+  "examples/toyvault_lusterna/lusterna/lean/lake-manifest.json": "518aa0bbb34de59679deb55bf82521469908244018afd122e8e4ae8e32c4658b",
+  "examples/toyvault_lusterna/lusterna/lean/lakefile.toml": "d2598b7b3a49cf8ed9b66225e32a0ee754601edda3ff72e4aad7f6c1ed9cd2d0",
+  "examples/toyvault_lusterna/lusterna/lean/lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+  "examples/toyvault_lusterna/lusterna/lusterna.json": "d7d1cbe97506e6be9b6279926477cbbe08c42650d1d35d3db3fb1bfe79bfdc7a",
+  "examples/toyvault_lusterna/lusterna/properties.json": "41db159f2b76d4ad19fc04b3dea963f286aa2472edc114b4275b9b19af86bbef",
+  "examples/toyvault_lusterna/lusterna/report.md": "72f9593f521e0eabb6278ce6ed95350887dac9047a758e8ee7dc8082496d2e79",
+  "examples/toyvault_lusterna/lusterna/rustc": "6063d00c9ac2df5a2ba03613a2a956a4ad486b16730da3e9b4bcedb2ff52e24d",
+  "examples/toyvault_lusterna/lusterna/submissions/formalize.json": "f36456c54df667c3d23d20ba68389195dad365a1ddf5ef624820807fe223b8b6",
+  "examples/toyvault_lusterna/lusterna/submissions/infer.json": "eadf31f53a5f15cf756c181d65f4b8242319dd38809b2f4e6ce3f57284db835c",
+  "examples/toyvault_lusterna/lusterna/submissions/pretranslate.json": "2537c252c24682651aedee17b19a5cd38b8f9bad4f1f1b5c1d42d6b79b279f91",
+  "examples/toyvault_lusterna/lusterna/submissions/prove.json": "d96c06417a846ca4ec6110c61a4d7060a61b252b7f3f57200d322c12b1439776",
+  "examples/toyvault_lusterna/lusterna/submissions/translate.json": "800b6c2ce861a9725384fe3eaf80ea1b5a7f805a849f49babc16485d1e4a92e6",
+  "examples/toyvault_lusterna/src/error.rs": "44a250dc943675e0c0a1f0dc2c8cd6ea560a9953fcb7db1c7a63e73a7a7a8af3",
+  "examples/toyvault_lusterna/src/lib.rs": "71f2b8138b5dbb08d78f2883918ce3fad4993b24b6324ab2425bdc2b7ad0590a",
+  "examples/toyvault_lusterna/src/lusterna/operations.rs": "71ffca3404bd762a9566a4a2b34c990cf8e884f8763e6bd2f4e5ed5b39ad43dc",
+  "examples/toyvault_lusterna/src/math.rs": "0210420e3ca0ad0543c7ed6df0b978d904ebf61ba92c7f5d761309859cd11a9f",
+  "examples/toyvault_lusterna/src/operations.rs": "0699c33490469c9cb4ca022edfd6d30c8dfa800043ffcbfcb69e42d0c084b8af",
+  "examples/toyvault_lusterna/src/state.rs": "d56a195d8c0e3f9036d01d8fab54376b65f6c8f120e30cf8808be5092b5ba94f"
+ },
+ "gitlinks": {
+  "deps/aeneas": "7d2dc3990a5947c7769da8ef5e16c028fc49b592",
+  "deps/solanalib": "8f3f5c6dcf4de6e175fecaefe6d589bdeb0b047e"
+ },
+ "head": "35025ba5f00e580cb42335e55ac896d3a58f6d4d",
+ "manifest": {
+  "Cli": "50810f72af7618bee62fe9800dc26e806c188703",
+  "LeanSearchClient": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9",
+  "Qq": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
+  "aesop": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
+  "batteries": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+  "importGraph": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "plausible": "054b228ce0ac61d767c6e71ba73a24728f191b72",
+  "proofwidgets": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203"
+ },
+ "package_heads": {
+  "Cli": "50810f72af7618bee62fe9800dc26e806c188703",
+  "LeanSearchClient": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9",
+  "Qq": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
+  "aesop": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
+  "batteries": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+  "importGraph": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "plausible": "054b228ce0ac61d767c6e71ba73a24728f191b72",
+  "proofwidgets": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203"
+ },
+ "package_status": {
+  "Cli": "",
+  "LeanSearchClient": "",
+  "Qq": "",
+  "aesop": "",
+  "batteries": "",
+  "importGraph": "",
+  "mathlib": "",
+  "plausible": "",
+  "proofwidgets": ""
+ },
+ "phase": "r1",
+ "status": "",
+ "submodule_heads": {
+  "deps/aeneas": "7d2dc3990a5947c7769da8ef5e16c028fc49b592",
+  "deps/solanalib": "8f3f5c6dcf4de6e175fecaefe6d589bdeb0b047e"
+ },
+ "submodule_status": {
+  "deps/aeneas": "",
+  "deps/solanalib": ""
+ },
+ "toolchains": {
+  "deps/aeneas/backends/lean/lean-toolchain": "leanprover/lean4:v4.36.0",
+  "deps/solanalib/lean-toolchain": "leanprover/lean4:v4.34.0",
+  "examples/toyvault_lusterna/lusterna/lean/lean-toolchain": "leanprover/lean4:v4.36.0",
+  "lusterna-lib/lean-toolchain": "leanprover/lean4:v4.36.0",
+  "lusterna-spec/lean-toolchain": "leanprover/lean4:v4.36.0"
+ },
+ "tree": "5b94990fc403ca756d314d1b00141206802b114f"
+}

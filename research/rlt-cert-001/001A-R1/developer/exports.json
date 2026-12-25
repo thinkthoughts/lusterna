@@ -1,0 +1,78 @@
+{
+ "E4_change": "the proof of m63 replaced by that of t0",
+ "E1": {
+  "axioms": [
+   "Classical.choice",
+   "propext"
+  ],
+  "records": {
+   "inductive": 92,
+   "def": 122,
+   "axiom": 2,
+   "thm": 192
+  },
+  "bytes": 614449,
+  "sha256": "52149df6c459c9233f78b79b8a866c0a04b7dd6757c43c98b13731c501ca0316"
+ },
+ "E2": {
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "Str.Insts.CoreFmtDisplay.fmt",
+   "alloc.string.ToString.Blanket.to_string",
+   "error.VaultError.Insts.CoreFmtDisplay.fmt",
+   "propext"
+  ],
+  "records": {
+   "inductive": 329,
+   "def": 2105,
+   "thm": 3155,
+   "axiom": 6,
+   "quot": 4,
+   "opaque": 15
+  },
+  "bytes": 25800500,
+  "sha256": "2605b10c40b73daf85d602dcb4a312a84cfd9981e6c8afe9b0f16ef1618f15cf"
+ },
+ "E3": {
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "Str.Insts.CoreFmtDisplay.fmt",
+   "alloc.string.ToString.Blanket.to_string",
+   "error.VaultError.Insts.CoreFmtDisplay.fmt",
+   "propext",
+   "sorryAx"
+  ],
+  "records": {
+   "inductive": 201,
+   "def": 1157,
+   "thm": 1347,
+   "opaque": 7,
+   "axiom": 7,
+   "quot": 4
+  },
+  "bytes": 11106241,
+  "sha256": "add0f22f70048fa33e0a5e66507b4ea8ee075e133c35f1ce0319dd065c8dab97"
+ },
+ "E4": {
+  "axioms": [
+   "Classical.choice",
+   "propext"
+  ],
+  "records": {
+   "inductive": 92,
+   "def": 122,
+   "axiom": 2,
+   "thm": 192
+  },
+  "bytes": 614448,
+  "sha256": "fe97bb7f43a91cb46ba3a7430798a7b4eca86ffc79af771edfb5ffee84db5617"
+ },
+ "E0": {
+  "axioms": [],
+  "records": {},
+  "bytes": 0,
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ }
+}
