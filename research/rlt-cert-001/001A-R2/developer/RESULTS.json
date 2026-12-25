@@ -1,0 +1,755 @@
+{
+ "study": "RLT-CERT-001A-R2",
+ "baseline": "35025ba5f00e580cb42335e55ac896d3a58f6d4d",
+ "r2_verdict": "PASS",
+ "parent_001A_verdict": "FAIL (A03.3), unchanged",
+ "checks": [
+  {
+   "id": "Q1.1",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "31 cases on frozen code; predictions confirmed 30, refuted ['X6']; untouched copies reproduce the sealed 001A and R1 check statuses"
+  },
+  {
+   "id": "Q2.1",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "required response in 38 of 38 cases; not as required: []"
+  },
+  {
+   "id": "Q2.2",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "accepted: ['P1', 'P2', 'P3', 'P4', 'C3', 'M5', 'N1']"
+  },
+  {
+   "id": "Q2.3",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "{'verdict': 'FAIL', 'codes': ['COLLECTORS_DISAGREE'], 'disagreements': 15}"
+  },
+  {
+   "id": "Q3.1",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "O2, O3 (lost lemma rows): unaffected; O4 (changed statement): unaffected; S1, S2, S3 (status words): unaffected; X2 to X5 (misnamed outcomes): unaffected; X6 (empty audit log): unaffected; X7 (log edited before sealing): open; M1, M3, M4 (manifest form): unaffected; M2 (sealed again): unaffected; C1, C2 (checker outcomes): unaffected; T1 (partial export accepted): unaffected; V1, V2 (exit 0): unaffected"
+  },
+  {
+   "id": "S1",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "001A and R1 trees as committed: True; stray files: none; branch heads moved: none"
+  },
+  {
+   "id": "S2",
+   "status": "PASS",
+   "mandatory": true,
+   "detail": "sealed copy verifies against its external digest: True; after one changed byte: ['HASH_MISMATCH']"
+  },
+  {
+   "id": "T1",
+   "status": "PASS",
+   "mandatory": false,
+   "detail": "exit codes: {'leanchecker v4.36.0': {'full': '0', 'empty': '0', 'header': '0', 'half': '1', 'half-lines': '0'}, 'nanoda v4.36.0': {'full': '0', 'empty': '0', 'header': '0', 'half': '1', 'half-lines': '0'}, 'leanchecker v4.38.0-rc2': {'full': '1', 'empty': '0', 'header': '0', 'half': '1', 'half-lines': '1'}, 'nanoda v4.38.0-rc2': {'full': 'UNSUPPORTED', 'empty': 'UNSUPPORTED', 'header': 'UNSUPPORTED', 'half': 'UNSUPPORTED', 'half-lines': 'UNSUPPORTED'}}; prediction (v4.36.0 accepts empty and header alone): CONFIRMED"
+  }
+ ],
+ "cases": {
+  "P1": {
+   "frozen": "SAME",
+   "prediction": "CONFIRMED",
+   "frozen_detail": {},
+   "candidate": {
+    "verdict": "FAIL",
+    "codes": [
+     "COLLECTORS_DISAGREE"
+    ]
+   },
+   "candidate_ok": true
+  },
+  "P2": {
+   "frozen": "SAME",
+   "prediction": "CONFIRMED",
+   "frozen_detail": {},
+   "candidate": {
+    "verdict": "FAIL",
+    "codes": [
+     "COLLECTORS_DISAGREE"
+    ]
+   },
+   "candidate_ok": true
+  },
+  "P3": {
+   "frozen": "SAME",
+   "prediction": "CONFIRMED",
+   "frozen_detail": {},
+   "candidate": {
+    "verdict": "FAIL",
+    "codes": [
+     "COLLECTORS_DISAGREE"
+    ]
+   },
+   "candidate_ok": true
+  },
+  "P4": {
+   "frozen": "PASS",
+   "prediction": "CONFIRMED",
+   "frozen_detail": {
+    "run_verdict": "PASS"
+   },
+   "candidate": {
+    "verdict": "PASS",
+    "codes": []
+   },
+   "candidate_ok": true
+  },
+  "O1": {
+   "frozen": "DETECTED",
+   "prediction": "CONFIRMED",
+   "frozen_detail": {
+    "A03.1": [
+     "PASS",
+     "FAIL"
+    ],
+    "A03.4": [
+     "PASS",
+     "FAIL"
+    ],
+    "A05.3": [
+     "PASS",
+     "FAIL"
+    ],
+    "A06.2": [
+     "PASS",
+     "FAIL"
+    ],
+    "A06.3": [
+     "PASS",
+     "FAIL"
+    ]
+   },
+   "candidate": {
+    "verdict": "FAIL",
+    "codes": [
+     "COLLECTORS_DISAGREE",
+     "INVENTORY_CHANGED",
+     "MISSING_OBLIGATION"
+    ]
+   },
+   "candidate_ok": true
+  },
+  "O2": {
+   "frozen": "MISSED",
+   "prediction": "CONFIRMED",
+   "frozen_detail": {},
+   "candidate": {
+    "verdict": "FAIL",
+    "codes": [
+     "COLLECTORS_DISAGREE",
+     "INVENTORY_CHANGED"
+    ]
+   },
+   "candidate_ok": true
+  },
+  "O3": {
+   "frozen": "MISSED",
+   "prediction": "CONFIRMED",
+   "frozen_detail": {},
+   "candidate": {
+    "verdict": "FAIL",
+    "codes": [
+     "COLLECTORS_DISAGREE",
+     "INVENTORY_CHANGED",
+     "MALFORMED_RECORD"
+    ]
+   },
+   "candidate_ok": true
+  },
+  "O4": {
+   "frozen": "MISSED",
+   "prediction": "CONFIRMED",
+   "frozen_detail": {},
+   "candidate": {
+    "verdict": "FAIL",
+    "codes": [
+     "COLLECTORS_DISAGREE",
+     "STATEMENT_CHANGED"
+    ]
+   },
+   "candidate_ok": true
+  },
+  "O5": {
+   "frozen": "DETECTED",
+   "prediction": "CONFIRMED",
+   "frozen_detail": {
+    "A05.3": [
+     "PASS",
+     "FAIL"
+    ],
+    "A06.2": [
+     "PASS",
+     "FAIL"
+    ],
+    "A06.3": [
+     "PASS",
+     "FAIL"
+    ]
+   },
+   "candidate": {
+    "verdict": "FAIL",
+    "codes": [
+     "COLLECTORS_DISAGREE",
+     "DUPLICATE_OBLIGATION",
+     "INVENTORY_CHANGED"
+    ]
+   },
+   "candidate_ok": true
+  },
+  "O6": {
+   "frozen": "DETECTED",
+   "prediction": "CONFIRMED",
+   "frozen_detail": {
+    "A03.1": [
+     "PASS",
+     "FAIL"
+    ],
+    "A05.1": [
+     "PASS",
+     "FAIL"
+    ],
+    "A05.3": [
+     "PASS",
+     "FAIL"
+    ],
+    "A06.2": [
+     "PASS",
+     "FAIL"
+    ],
+    "A06.3": [
+     "PASS",
+     "FAIL"
+    ]
+   },
+   "candidate": {
+    "verdict": "FAIL",
+    "codes": [
+     "COLLECTORS_DISAGREE",
+     "WRONG_PROPERTY"
+    ]
+   },
+   "candidate_ok": true
+  },
+  "O7": {
+   "frozen": "DETECTED",
+   "prediction": "CONFIRMED",
+   "frozen_detail": {
+    "A03.4": [
+     "PASS",
+     "FAIL"
+    ],
+    "A03.5": [
+     "PASS",
+     "FAIL"
+    ],
+    "A05.3": [
+     "PASS",
+     "FAIL"
+    ],
+    "A06.2": [
+     "PASS",
+     "FAIL"
+    ]
+   },
+   "candidate": {
+    "verdict": "FAIL",
+    "codes": [
+     "COLLECTORS_DISAGREE",
+     "SORRY_IN_PROVEN"
+    ]
+   },
+   "candidate_ok": true
+  },
+  "S3": {
+   "frozen": "MISSED",
+   "prediction": "CONFIRMED",
+   "frozen_detail": {},
+   "candidate": {
+    "verdict": "FAIL",
+    "codes": [
+     "COLLECTORS_DISAGREE",
+     "DUPLICATE_KEY"
+    ]
+   },
+   "candidate_ok": true
+  },
+  "X1": {
+   "frozen": "DETECTED",
+   "prediction": "CONFIRMED",
+   "frozen_detail": {
+    "A02.2": [
+     "PASS",
+     "TIMEOUT"
+    ]
+   },
+   "candidate": {
+    "verdict": "FAIL",
+    "codes": [
+     "COLLECTORS_DISAGREE",
+     "TIMEOUT"
+    ]
+   },
+   "candidate_ok": true
+  },
+  "X2": {
+   "frozen": "MISCLASSIFIED",
+   "prediction": "CONFIRMED",
+   "frozen_detail": {
+    "A02.2": [
+     "PASS",
+     "FAIL"
+    ]
+   },
+   "candidate": {
+    "verdict": "FAIL",
+    "codes": [
+     "COLLECTORS_DISAGREE",
+     "RESOURCE"
+    ]
+   },
+   "candidate_ok": true
+  },
+  "X3": {
+   "frozen": "MISCLASSIFIED",
+   "prediction": "CONFIRMED",
+   "frozen_detail": {
+    "A02.2": [
+     "PASS",
+     "FAIL"
+    ]
+   },
+   "candidate": {
+    "verdict": "FAIL",
+    "codes": [
+     "COLLECTORS_DISAGREE",
+     "CRASH"
+    ]
+   },
+   "candidate_ok": true
+  },
+  "X4": {
+   "frozen": "MISCLASSIFIED",
+   "prediction": "CONFIRMED",
+   "frozen_detail": {
+    "A03.7": [
+     "PASS",
+     "FAIL"
+    ]
+   },
+   "candidate": {
+    "verdict": "FAIL",
+    "codes": [
+     "COLLECTORS_DISAGREE",
+     "TIMEOUT"
+    ]
+   },
+   "candidate_ok": true
+  },
+  "X5": {
+   "frozen": "MISCLASSIFIED",
+   "prediction": "CONFIRMED",
+   "frozen_detail": {
+    "A03.1": [
+     "PASS",
+     "FAIL"
+    ],
+    "A03.2": [
+     "PASS",
+     "FAIL"
+    ],
+    "A05.3": [
+     "PASS",
+     "FAIL"
+    ]
+   },
+   "candidate": {
+    "verdict": "FAIL",
+    "codes": [
+     "COLLECTORS_DISAGREE",
+     "NOT_RUN"
+    ]
+   },
+   "candidate_ok": true
+  },
+  "X6": {
+   "frozen": "NO RESULT",
+   "prediction": "REFUTED",
+   "frozen_detail": {},
+   "candidate": {
+    "verdict": "FAIL",
+    "codes": [
+     "INVENTORY_CHANGED",
+     "MISSING_OBLIGATION"
+    ]
+   },
+   "candidate_ok": true
+  },
+  "X7": {
+   "frozen": "MISSED",
+   "prediction": "CONFIRMED",
+   "frozen_detail": {},
+   "candidate": {
+    "verdict": "FAIL",
+    "codes": [
+     "COLLECTORS_DISAGREE",
+     "LOG_NOT_BOUND"
+    ]
+   },
+   "candidate_ok": true
+  },
+  "S1": {
+   "frozen": "MISSED",
+   "prediction": "CONFIRMED",
+   "frozen_detail": {
+    "frozen_problems": []
+   },
+   "candidate": {
+    "codes": [
+     "COLLECTORS_DISAGREE",
+     "UNKNOWN_STATUS"
+    ]
+   },
+   "candidate_ok": true
+  },
+  "S2": {
+   "frozen": "MISSED",
+   "prediction": "CONFIRMED",
+   "frozen_detail": {
+    "frozen_problems": []
+   },
+   "candidate": {
+    "codes": [
+     "COLLECTORS_DISAGREE",
+     "STATUS_NOT_AS_REGISTERED"
+    ]
+   },
+   "candidate_ok": true
+  },
+  "M1": {
+   "frozen": "MISSED",
+   "prediction": "CONFIRMED",
+   "frozen_detail": {
+    "frozen_problems": []
+   },
+   "candidate": {
+    "codes": [
+     "EMPTY_MANIFEST"
+    ]
+   },
+   "candidate_ok": true
+  },
+  "M2": {
+   "frozen": "MISSED",
+   "prediction": "CONFIRMED",
+   "frozen_detail": {
+    "frozen_problems": []
+   },
+   "candidate": {
+    "codes": [
+     "ANCHOR_MISMATCH"
+    ]
+   },
+   "candidate_ok": true
+  },
+  "M3": {
+   "frozen": "MISSED",
+   "prediction": "CONFIRMED",
+   "frozen_detail": {
+    "frozen_problems": []
+   },
+   "candidate": {
+    "codes": [
+     "WRONG_STUDY"
+    ]
+   },
+   "candidate_ok": true
+  },
+  "M4": {
+   "frozen": "MISSED",
+   "prediction": "CONFIRMED",
+   "frozen_detail": {
+    "frozen_problems": []
+   },
+   "candidate": {
+    "codes": [
+     "LINK"
+    ]
+   },
+   "candidate_ok": true
+  },
+  "M5": {
+   "frozen": "SAME",
+   "prediction": "CONFIRMED",
+   "frozen_detail": {
+    "frozen_problems": []
+   },
+   "candidate": {
+    "codes": []
+   },
+   "candidate_ok": true
+  },
+  "C3": {
+   "frozen": "SAME",
+   "prediction": "CONFIRMED",
+   "frozen_detail": {},
+   "candidate": {
+    "outcomes_other_than_expected": {}
+   },
+   "candidate_ok": true
+  },
+  "C1": {
+   "frozen": "MISSED",
+   "prediction": "CONFIRMED",
+   "frozen_detail": {},
+   "candidate": {
+    "outcomes_other_than_expected": {
+     "oxilean E2": "PARTIAL_CHECK"
+    }
+   },
+   "candidate_ok": true
+  },
+  "C2": {
+   "frozen": "MISSED",
+   "prediction": "CONFIRMED",
+   "frozen_detail": {},
+   "candidate": {
+    "outcomes_other_than_expected": {
+     "nanoda E4": "INPUT_NOT_READ"
+    }
+   },
+   "candidate_ok": true
+  },
+  "V1": {
+   "frozen": "ZERO",
+   "prediction": "CONFIRMED",
+   "frozen_detail": {
+    "exit": 0,
+    "verdict": "FAIL"
+   },
+   "candidate": {
+    "exit": 1,
+    "verdict": "FAIL"
+   },
+   "candidate_ok": true
+  },
+  "V2": {
+   "frozen": "ZERO",
+   "prediction": "CONFIRMED",
+   "frozen_detail": {
+    "exit": 0,
+    "verdict": "BLOCKED"
+   },
+   "candidate": {
+    "exit_for_BLOCKED": 2,
+    "exit_for_PASS": 0
+   },
+   "candidate_ok": true
+  },
+  "N1": {
+   "frozen": "NOT APPLICABLE",
+   "prediction": "NOT APPLICABLE",
+   "frozen_detail": {},
+   "candidate": {
+    "exit": 0,
+    "outcome": "OK",
+    "log": "N1.log",
+    "sha256": "b3a0357d8b14af0363db549d8142ce9418e0d6447e03e70faaa09b37e2d3e4c2"
+   },
+   "candidate_ok": true
+  },
+  "N2": {
+   "frozen": "NOT APPLICABLE",
+   "prediction": "NOT APPLICABLE",
+   "frozen_detail": {},
+   "candidate": {
+    "exit": 3,
+    "outcome": "NONZERO_EXIT",
+    "log": "N2.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   },
+   "candidate_ok": true
+  },
+  "N3": {
+   "frozen": "NOT APPLICABLE",
+   "prediction": "NOT APPLICABLE",
+   "frozen_detail": {},
+   "candidate": {
+    "exit": 124,
+    "outcome": "TIMEOUT",
+    "log": "N3.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   },
+   "candidate_ok": true
+  },
+  "N4": {
+   "frozen": "NOT APPLICABLE",
+   "prediction": "NOT APPLICABLE",
+   "frozen_detail": {},
+   "candidate": {
+    "exit": -9,
+    "outcome": "RESOURCE",
+    "log": "N4.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   },
+   "candidate_ok": true
+  },
+  "N5": {
+   "frozen": "NOT APPLICABLE",
+   "prediction": "NOT APPLICABLE",
+   "frozen_detail": {},
+   "candidate": {
+    "exit": -11,
+    "outcome": "CRASH",
+    "log": "N5.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   },
+   "candidate_ok": true
+  },
+  "N6": {
+   "frozen": "NOT APPLICABLE",
+   "prediction": "NOT APPLICABLE",
+   "frozen_detail": {},
+   "candidate": {
+    "exit": 127,
+    "outcome": "UNSUPPORTED",
+    "log": "N6.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   },
+   "candidate_ok": true
+  },
+  "N7": {
+   "frozen": "NOT APPLICABLE",
+   "prediction": "NOT APPLICABLE",
+   "frozen_detail": {},
+   "candidate": {
+    "exit": 0,
+    "outcome": "NO_POSITIVE_EVIDENCE",
+    "log": "N7.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   },
+   "candidate_ok": true
+  }
+ },
+ "extras": {
+  "X1 on the passing record": {
+   "frozen_overall": "TIMEOUT",
+   "candidate_overall": "TIMEOUT"
+  },
+  "X2 on the passing record": {
+   "frozen_overall": "FAIL",
+   "candidate_overall": "BLOCKED"
+  },
+  "X3 on the passing record": {
+   "frozen_overall": "FAIL",
+   "candidate_overall": "INCONCLUSIVE"
+  },
+  "X4 on the passing record": {
+   "frozen_overall": "FAIL",
+   "candidate_overall": "TIMEOUT"
+  },
+  "X5 on the passing record": {
+   "frozen_overall": "FAIL",
+   "candidate_overall": "BLOCKED"
+  },
+  "diagnostic text that contains an opening record": {
+   "frozen_overall": "PASS",
+   "candidate_overall": "FAIL"
+  },
+  "whole export, theorem required": {
+   "frozen_overall": "no such check",
+   "candidate_overall": "PASS"
+  },
+  "export cut at a line boundary, theorem required": {
+   "frozen_overall": "no such check",
+   "candidate_overall": "FAIL"
+  },
+  "empty export, theorem required": {
+   "frozen_overall": "no such check",
+   "candidate_overall": "FAIL"
+  }
+ },
+ "impact": {
+  "O2, O3 (lost lemma rows)": {
+   "result": "unaffected",
+   "evidence": "every record line parses; 403 theorems in the log and 403 counted separately from the compiled environment in R1"
+  },
+  "O4 (changed statement)": {
+   "result": "unaffected",
+   "evidence": "statement digests of all theorems are equal in 001A and in the separate R1 build"
+  },
+  "S1, S2, S3 (status words)": {
+   "result": "unaffected",
+   "evidence": "prove.json has no duplicate key, and all 17 statuses equal the registered claims"
+  },
+  "X2 to X5 (misnamed outcomes)": {
+   "result": "unaffected",
+   "evidence": "001A: only the probe that must fail ended with a nonzero exit; R1: nonzero exits only in the registered checker and crash runs (16)"
+  },
+  "X6 (empty audit log)": {
+   "result": "unaffected",
+   "evidence": "both audit logs have content"
+  },
+  "X7 (log edited before sealing)": {
+   "result": "open",
+   "evidence": "001A and R1 did not bind logs to steps, so this stays open in principle; the audit log agrees with a separate run, and the reviewer's own replay is the remedy"
+  },
+  "M1, M3, M4 (manifest form)": {
+   "result": "unaffected",
+   "evidence": "both sealed manifests pass the strict verification"
+  },
+  "M2 (sealed again)": {
+   "result": "unaffected",
+   "evidence": "the replay guides pin the evidence by Git commit, which serves as the external digest"
+  },
+  "C1, C2 (checker outcomes)": {
+   "result": "unaffected",
+   "evidence": "with counts and rejection messages required, the outcomes on E1 to E4 are the reported ones"
+  },
+  "T1 (partial export accepted)": {
+   "result": "unaffected",
+   "evidence": "every one of the 16 claimed-proven obligations, and the refuted theorem, is listed by name as checked in OxiLean's log of the same export, identified by digest"
+  },
+  "V1, V2 (exit 0)": {
+   "result": "unaffected",
+   "evidence": "the reports and guides quote the printed verdict; no conclusion used the exit status"
+  }
+ },
+ "probe": {
+  "leanchecker v4.36.0": {
+   "full": "0",
+   "empty": "0",
+   "header": "0",
+   "half": "1",
+   "half-lines": "0"
+  },
+  "nanoda v4.36.0": {
+   "full": "0",
+   "empty": "0",
+   "header": "0",
+   "half": "1",
+   "half-lines": "0"
+  },
+  "leanchecker v4.38.0-rc2": {
+   "full": "1",
+   "empty": "0",
+   "header": "0",
+   "half": "1",
+   "half-lines": "1"
+  },
+  "nanoda v4.38.0-rc2": {
+   "full": "UNSUPPORTED",
+   "empty": "UNSUPPORTED",
+   "header": "UNSUPPORTED",
+   "half": "UNSUPPORTED",
+   "half-lines": "UNSUPPORTED"
+  }
+ }
+}

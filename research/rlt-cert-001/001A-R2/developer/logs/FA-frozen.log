@@ -1,0 +1,12 @@
+run verdict: PASS
+  A01: PASS
+  A02: PASS
+  A03: PASS
+  A04: PASS
+  A05: PASS
+  A06: PASS
+  A05.4 INCONCLUSIVE: report commits: {'crate': '8e15acf unresolved', 'lusterna': 'd7b4b627b7dc3d6d62e42d3f78e551f7f5454e31', 'aeneas': '7d2dc39 unresolved'}
+manifest: verifies
+comparison with the developer record: differs in ['run_verdict', 'groups', 'check statuses']
+
+exit 0

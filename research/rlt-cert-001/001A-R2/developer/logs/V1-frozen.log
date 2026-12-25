@@ -1,0 +1,15 @@
+run verdict: FAIL
+  A01: FAIL
+  A02: PASS
+  A03: FAIL
+  A04: PASS
+  A05: PASS
+  A06: PASS
+  A01.4 FAIL: 0/9 packages at the registered revisions
+  A03.3 FAIL: two collectors compared on 403 theorems; disagreements: ['Spec.HoldersCanRedeemAux.remove_assets.ok_spec._proof_1_9', 'Spec.HoldersCanRedeem.redeem_succeeds._proof_1_16', 'Spec.HoldersCanRedeem.redeem_succeeds._proof_1_2', 'Spec.HoldersCanRedeem.redeem_succeeds._proof_1_17', 'Spec.HoldersCanRedeem.redeem_succeeds._proof_1_1', 'Spec.HoldersCanRedeem.redeem_succeeds._proof_1_18', 'Spec.NoAssetsWithoutShares.redeem_preserves._proof_1_6', 'Spec.NoAssetsWithoutShares.deposit_preserves._proof_1_4', 'Spec.NoAssetsWithoutShares.redeem_preserves._proof_1_4', 'Spec.VaultInvariants.NoAssetsWithoutShares.eq_1', 'Spec.NoAssetsWithoutShares.redeem_preserves._proof_1_5', 'Spec.VaultIsSolvent.add_rewards_preserves._proof_1_4', 'Spec.VaultIsSolvent.deposit_preserves._proof_1_4', 'Spec.VaultInvariants.Solvent.eq_1', 'Spec.VaultIsSolvent.deposit_preserves._proof_1_5']
+  A05.4 INCONCLUSIVE: report commits: {'crate': '8e15acf unresolved', 'lusterna': 'd7b4b627b7dc3d6d62e42d3f78e551f7f5454e31', 'aeneas': '7d2dc39 unresolved'}
+manifest: verifies
+comparison with the developer record: differs in ['groups', 'check statuses']
+stage evaluate stopped with a failure; see /home/claude/r2/sealed/work/cases/V1/results/logs
+
+exit 0

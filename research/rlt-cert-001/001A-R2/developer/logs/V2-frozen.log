@@ -1,0 +1,19 @@
+R1 verdict: BLOCKED   (001A stays FAIL)
+  R01: PASS
+  R02: PASS
+  R03: BLOCKED
+  R04: PASS
+  R05: PASS
+  R06: PASS
+  R03.4 BLOCKED: the private annex was not supplied
+  prediction R01.3 CONFIRMED
+  prediction R02.1 CONFIRMED
+  prediction R02.2 CONFIRMED
+  prediction R02.4 CONFIRMED
+  prediction R03.3 CONFIRMED
+  prediction R04.2 CONFIRMED
+manifest: verifies
+comparison with the developer record: differs in ['r1_verdict', 'groups', 'predictions', 'check statuses']
+stage evaluate ended with a nonzero status
+
+exit 0

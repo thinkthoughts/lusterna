@@ -1,0 +1,16 @@
+run verdict: FAIL
+  A01: PASS
+  A02: PASS
+  A03: FAIL
+  A04: PASS
+  A05: FAIL
+  A06: PASS
+  A03.1 FAIL: 17 labelled obligations in 13/13 modules
+  A03.2 FAIL: 386 further theorems listed, 20 of them written in Spec sources
+  A03.3 FAIL: two collectors compared on 403 theorems; disagreements: []
+  A05.3 FAIL: status against axiom audit: consistent
+  A05.4 INCONCLUSIVE: report commits: {'crate': '8e15acf unresolved', 'lusterna': 'd7b4b627b7dc3d6d62e42d3f78e551f7f5454e31', 'aeneas': '7d2dc39 unresolved'}
+manifest: verifies
+comparison with the developer record: differs in ['groups', 'check statuses']
+
+exit 1

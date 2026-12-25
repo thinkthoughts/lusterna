@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/home/claude/r2/sealed/instrument/research/rlt-cert-001/001A/tools/evaluate.py", line 166, in <module>
+    d = fresh("nc6"); p = d / "logs/a03-audit.log"; x = bytearray(p.read_bytes()); x[len(x) // 2] ^= 1; p.write_bytes(x); expect("NC6", R.verify(d), "HASH_MISMATCH")
+                                                                                   ~^^^^^^^^^^^^^
+IndexError: bytearray index out of range
+
+exit 1

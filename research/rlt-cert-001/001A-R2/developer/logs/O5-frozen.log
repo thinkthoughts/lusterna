@@ -1,0 +1,16 @@
+run verdict: FAIL
+  A01: PASS
+  A02: PASS
+  A03: FAIL
+  A04: PASS
+  A05: FAIL
+  A06: FAIL
+  A03.3 FAIL: two collectors compared on 404 theorems; disagreements: ['Spec.HoldersCanRedeemAux.remove_assets.ok_spec._proof_1_9', 'Spec.HoldersCanRedeem.redeem_succeeds._proof_1_16', 'Spec.HoldersCanRedeem.redeem_succeeds._proof_1_2', 'Spec.HoldersCanRedeem.redeem_succeeds._proof_1_17', 'Spec.HoldersCanRedeem.redeem_succeeds._proof_1_1', 'Spec.HoldersCanRedeem.redeem_succeeds._proof_1_18', 'Spec.NoAssetsWithoutShares.redeem_preserves._proof_1_6', 'Spec.NoAssetsWithoutShares.deposit_preserves._proof_1_4', 'Spec.NoAssetsWithoutShares.redeem_preserves._proof_1_4', 'Spec.VaultInvariants.NoAssetsWithoutShares.eq_1', 'Spec.NoAssetsWithoutShares.redeem_preserves._proof_1_5', 'Spec.VaultIsSolvent.add_rewards_preserves._proof_1_4', 'Spec.VaultIsSolvent.deposit_preserves._proof_1_4', 'Spec.VaultInvariants.Solvent.eq_1', 'Spec.VaultIsSolvent.deposit_preserves._proof_1_5']
+  A05.3 FAIL: status against axiom audit: [('DUPLICATE_OBLIGATION', 'Spec.NoDilution.deposit_no_dilution')]
+  A05.4 INCONCLUSIVE: report commits: {'crate': '8e15acf unresolved', 'lusterna': 'd7b4b627b7dc3d6d62e42d3f78e551f7f5454e31', 'aeneas': '7d2dc39 unresolved'}
+  A06.2 FAIL: untouched record and rebuilt unmodified copy are accepted
+  A06.3 FAIL: NC1 ['DUPLICATE_OBLIGATION', 'MISSING_STATUS']; NC2 ['MISSING_OBLIGATION']; NC3 ['SORRY_IN_PROVEN']; NC4 ['UNAPPROVED_AXIOM']; NC5 ['DUPLICATE_OBLIGATION', 'SORRY_IN_PROVEN']; NC6 ['HASH_MISMATCH']; NC7 ['STALE_BASELINE']; NC8 ['MISSING_EVIDENCE']
+manifest: verifies
+comparison with the developer record: differs in ['groups', 'check statuses']
+
+exit 1
