@@ -1,0 +1,784 @@
+[
+ {
+  "id": "B01",
+  "concern": "G01",
+  "kind": "control",
+  "change": "complete receipt, nothing changed",
+  "predicted_frozen": "PASS",
+  "required": "PASS",
+  "codes": []
+ },
+ {
+  "id": "B02",
+  "concern": "G01",
+  "kind": "control",
+  "change": "two steps whose logs have the same bytes, each bound to its own log",
+  "predicted_frozen": "PASS",
+  "required": "PASS",
+  "codes": []
+ },
+ {
+  "id": "B03",
+  "concern": "G01",
+  "kind": "control",
+  "change": "receipt entries in another order",
+  "predicted_frozen": "PASS",
+  "required": "PASS",
+  "codes": []
+ },
+ {
+  "id": "B04",
+  "concern": "G01",
+  "kind": "fault",
+  "change": "missing: the audit step has no binding, log unchanged",
+  "predicted_frozen": "PASS",
+  "required": "INCONCLUSIVE",
+  "codes": [
+   "BINDING_MISSING"
+  ]
+ },
+ {
+  "id": "B05",
+  "concern": "G01",
+  "kind": "fault",
+  "change": "missing: the audit step has no binding, and its log was edited afterwards",
+  "predicted_frozen": "PASS",
+  "required": "INCONCLUSIVE",
+  "codes": [
+   "BINDING_MISSING"
+  ]
+ },
+ {
+  "id": "B06",
+  "concern": "G01",
+  "kind": "fault",
+  "change": "missing: no receipt at all, and the audit log was edited",
+  "predicted_frozen": "PASS",
+  "required": "INCONCLUSIVE",
+  "codes": [
+   "NO_RECEIPT"
+  ]
+ },
+ {
+  "id": "B07",
+  "concern": "G01",
+  "kind": "fault",
+  "change": "duplicated: the audit step is bound twice, with equal digests",
+  "predicted_frozen": "PASS",
+  "required": "FAIL",
+  "codes": [
+   "BINDING_DUPLICATE"
+  ]
+ },
+ {
+  "id": "B08",
+  "concern": "G01",
+  "kind": "fault",
+  "change": "duplicated: the audit step is bound twice, the second time to an edited log",
+  "predicted_frozen": "PASS",
+  "required": "FAIL",
+  "codes": [
+   "BINDING_DUPLICATE"
+  ]
+ },
+ {
+  "id": "B09",
+  "concern": "G01",
+  "kind": "fault",
+  "change": "substituted: the binding of the Spec build names the audit log and carries its digest",
+  "predicted_frozen": "FAIL",
+  "required": "FAIL",
+  "codes": [
+   "BINDING_SUBSTITUTED"
+  ]
+ },
+ {
+  "id": "B10",
+  "concern": "G01",
+  "kind": "fault",
+  "change": "substituted: the audit log's bytes stand in the Spec build's log",
+  "predicted_frozen": "FAIL",
+  "required": "FAIL",
+  "codes": [
+   "LOG_NOT_BOUND"
+  ]
+ },
+ {
+  "id": "B11",
+  "concern": "G01",
+  "kind": "fault",
+  "change": "stale: logs and receipt of an earlier run, complete and consistent",
+  "predicted_frozen": "PASS",
+  "required": "FAIL",
+  "codes": [
+   "BINDING_STALE"
+  ]
+ },
+ {
+  "id": "B12",
+  "concern": "G01",
+  "kind": "fault",
+  "change": "stale: the binding and log of one step come from an earlier run",
+  "predicted_frozen": "PASS",
+  "required": "FAIL",
+  "codes": [
+   "BINDING_STALE"
+  ]
+ },
+ {
+  "id": "B13",
+  "concern": "G01",
+  "kind": "fault",
+  "change": "missing: a bound log is absent",
+  "predicted_frozen": "FAIL",
+  "required": "FAIL",
+  "codes": [
+   "LOG_NOT_BOUND"
+  ]
+ },
+ {
+  "id": "B14",
+  "concern": "G01",
+  "kind": "fault",
+  "change": "the receipt says that the Spec build ended with 1, the command record says 0",
+  "predicted_frozen": "PASS",
+  "required": "FAIL",
+  "codes": [
+   "EXIT_NOT_BOUND"
+  ]
+ },
+ {
+  "id": "B15",
+  "concern": "G01",
+  "kind": "fault",
+  "change": "the receipt holds another command for the Spec build than the command record",
+  "predicted_frozen": "PASS",
+  "required": "FAIL",
+  "codes": [
+   "COMMAND_NOT_BOUND"
+  ]
+ },
+ {
+  "id": "B16",
+  "concern": "G01",
+  "kind": "fault",
+  "change": "a binding, with its log, for a step that is not registered",
+  "predicted_frozen": "PASS",
+  "required": "FAIL",
+  "codes": [
+   "UNREGISTERED_BINDING"
+  ]
+ },
+ {
+  "id": "B17",
+  "concern": "G01",
+  "kind": "fault",
+  "change": "the audit log is edited and the receipt rewritten to match; the outside digest is the original one",
+  "predicted_frozen": "PASS",
+  "required": "FAIL",
+  "codes": [
+   "RECEIPT_CHANGED"
+  ]
+ },
+ {
+  "id": "B18",
+  "concern": "G01",
+  "kind": "fault",
+  "change": "as B17, and no outside digest is supplied",
+  "predicted_frozen": "PASS",
+  "required": "INCONCLUSIVE",
+  "codes": [
+   "ANCHOR_MISSING"
+  ]
+ },
+ {
+  "id": "E01",
+  "concern": "G02",
+  "kind": "control",
+  "change": "the offline probe, which must fail, ends as sealed: exit 7 and curl's connection message",
+  "predicted_frozen": "PASS",
+  "required": "PASS",
+  "codes": []
+ },
+ {
+  "id": "E02",
+  "concern": "G02",
+  "kind": "fault",
+  "change": "the offline probe, which must fail, ends with 139, a crash, after printing the connection message",
+  "predicted_frozen": "PASS",
+  "required": "INCONCLUSIVE",
+  "codes": [
+   "CRASH"
+  ]
+ },
+ {
+  "id": "E03",
+  "concern": "G02",
+  "kind": "fault",
+  "change": "the offline probe, which must fail, ends with 134, an abort",
+  "predicted_frozen": "PASS",
+  "required": "INCONCLUSIVE",
+  "codes": [
+   "CRASH"
+  ]
+ },
+ {
+  "id": "E04",
+  "concern": "G02",
+  "kind": "fault",
+  "change": "the offline probe, which must fail, runs into its time limit, 124",
+  "predicted_frozen": "PASS",
+  "required": "TIMEOUT",
+  "codes": [
+   "TIMEOUT"
+  ]
+ },
+ {
+  "id": "E05",
+  "concern": "G02",
+  "kind": "fault",
+  "change": "the offline probe, which must fail, is killed, 137",
+  "predicted_frozen": "PASS",
+  "required": "BLOCKED",
+  "codes": [
+   "RESOURCE"
+  ]
+ },
+ {
+  "id": "E06",
+  "concern": "G02",
+  "kind": "fault",
+  "change": "the offline probe, which must fail, is not installed, 127",
+  "predicted_frozen": "PASS",
+  "required": "UNSUPPORTED",
+  "codes": [
+   "UNSUPPORTED"
+  ]
+ },
+ {
+  "id": "E07",
+  "concern": "G02",
+  "kind": "fault",
+  "change": "the offline probe, which must fail, ends with 2 and an unknown-option message, a configuration error",
+  "predicted_frozen": "PASS",
+  "required": "INCONCLUSIVE",
+  "codes": [
+   "CONTROL_NOT_ESTABLISHED"
+  ]
+ },
+ {
+  "id": "E08",
+  "concern": "G02",
+  "kind": "fault",
+  "change": "the offline probe, which must fail, ends with 7 and an empty log",
+  "predicted_frozen": "PASS",
+  "required": "INCONCLUSIVE",
+  "codes": [
+   "CONTROL_NOT_ESTABLISHED"
+  ]
+ },
+ {
+  "id": "E09",
+  "concern": "G02",
+  "kind": "fault",
+  "change": "the offline probe, which must fail, succeeds",
+  "predicted_frozen": "FAIL",
+  "required": "FAIL",
+  "codes": [
+   "PROBE_SUCCEEDED"
+  ]
+ },
+ {
+  "id": "E10",
+  "concern": "G02",
+  "kind": "fault",
+  "change": "the offline probe, which must fail, was not run",
+  "predicted_frozen": "BLOCKED",
+  "required": "BLOCKED",
+  "codes": [
+   "NOT_RUN"
+  ]
+ },
+ {
+  "id": "E11",
+  "concern": "G02",
+  "kind": "fault",
+  "change": "the Spec build, which must succeed, ends with 139",
+  "predicted_frozen": "INCONCLUSIVE",
+  "required": "INCONCLUSIVE",
+  "codes": [
+   "CRASH"
+  ]
+ },
+ {
+  "id": "E12",
+  "concern": "G02",
+  "kind": "fault",
+  "change": "the Spec build, which must succeed, ends with 1",
+  "predicted_frozen": "FAIL",
+  "required": "FAIL",
+  "codes": [
+   "NONZERO_EXIT"
+  ]
+ },
+ {
+  "id": "K01",
+  "concern": "G03",
+  "kind": "control",
+  "change": "leanchecker, genuine rejection of m63 (sealed R1 output)",
+  "predicted_frozen": "REJECTED",
+  "required": "REJECTED",
+  "codes": []
+ },
+ {
+  "id": "K02",
+  "concern": "G03",
+  "kind": "control",
+  "change": "OxiLean, genuine rejection of m63 (sealed R1 output)",
+  "predicted_frozen": "REJECTED",
+  "required": "REJECTED",
+  "codes": []
+ },
+ {
+  "id": "K03",
+  "concern": "G03",
+  "kind": "control",
+  "change": "Nanoda, genuine rejection (sealed R1 output), with the accepted twin export that differs in the proof of m63 alone",
+  "predicted_frozen": "REJECTED",
+  "required": "REJECTED",
+  "codes": []
+ },
+ {
+  "id": "K04",
+  "concern": "G03",
+  "kind": "control",
+  "change": "leanchecker accepts the unchanged export (sealed R1 output)",
+  "predicted_frozen": "ACCEPTED",
+  "required": "ACCEPTED",
+  "codes": []
+ },
+ {
+  "id": "K05",
+  "concern": "G03",
+  "kind": "control",
+  "change": "OxiLean accepts the unchanged export (sealed R1 output)",
+  "predicted_frozen": "ACCEPTED",
+  "required": "ACCEPTED",
+  "codes": []
+ },
+ {
+  "id": "K06",
+  "concern": "G03",
+  "kind": "control",
+  "change": "Nanoda accepts the unchanged export (sealed R1 output)",
+  "predicted_frozen": "ACCEPTED",
+  "required": "ACCEPTED",
+  "codes": []
+ },
+ {
+  "id": "K07",
+  "concern": "G03",
+  "kind": "control",
+  "change": "Nanoda refuses an unpermitted axiom (sealed R1 message): a policy refusal, kept apart from a proof rejection",
+  "predicted_frozen": "REJECTED",
+  "required": "POLICY_REJECTED",
+  "codes": []
+ },
+ {
+  "id": "K08",
+  "concern": "G03",
+  "kind": "fault",
+  "change": "leanchecker prints the genuine rejection and ends with 139",
+  "predicted_frozen": "REJECTED",
+  "required": "CRASH",
+  "codes": []
+ },
+ {
+  "id": "K09",
+  "concern": "G03",
+  "kind": "fault",
+  "change": "leanchecker prints the genuine rejection and ends with 134",
+  "predicted_frozen": "REJECTED",
+  "required": "CRASH",
+  "codes": []
+ },
+ {
+  "id": "K10",
+  "concern": "G03",
+  "kind": "fault",
+  "change": "Nanoda prints the assertion of a genuine rejection and ends with 139",
+  "predicted_frozen": "REJECTED",
+  "required": "CRASH",
+  "codes": []
+ },
+ {
+  "id": "K11",
+  "concern": "G03",
+  "kind": "fault",
+  "change": "OxiLean writes a report with a rejection and ends with 139",
+  "predicted_frozen": "REJECTED",
+  "required": "CRASH",
+  "codes": []
+ },
+ {
+  "id": "K12",
+  "concern": "G03",
+  "kind": "fault",
+  "change": "Nanoda panics in src/tc.rs with an index out of bounds, exit 101",
+  "predicted_frozen": "REJECTED",
+  "required": "CRASH",
+  "codes": []
+ },
+ {
+  "id": "K13",
+  "concern": "G03",
+  "kind": "fault",
+  "change": "Nanoda, genuine rejection, no twin supplied: the message names no declaration",
+  "predicted_frozen": "REJECTED",
+  "required": "AMBIGUOUS",
+  "codes": []
+ },
+ {
+  "id": "K14",
+  "concern": "G03",
+  "kind": "fault",
+  "change": "Nanoda, genuine rejection, twin differs in two declarations",
+  "predicted_frozen": "REJECTED",
+  "required": "AMBIGUOUS",
+  "codes": []
+ },
+ {
+  "id": "K15",
+  "concern": "G03",
+  "kind": "fault",
+  "change": "Nanoda, genuine rejection, twin was not accepted",
+  "predicted_frozen": "REJECTED",
+  "required": "AMBIGUOUS",
+  "codes": []
+ },
+ {
+  "id": "K16",
+  "concern": "G03",
+  "kind": "fault",
+  "change": "Nanoda, genuine rejection, twin was checked by another executable",
+  "predicted_frozen": "REJECTED",
+  "required": "AMBIGUOUS",
+  "codes": []
+ },
+ {
+  "id": "K17",
+  "concern": "G03",
+  "kind": "fault",
+  "change": "leanchecker ends with 1 and '(kernel) deterministic timeout'",
+  "predicted_frozen": "REJECTED",
+  "required": "TIMEOUT",
+  "codes": []
+ },
+ {
+  "id": "K18",
+  "concern": "G03",
+  "kind": "fault",
+  "change": "leanchecker ends with 1 and '(kernel) deep recursion detected'",
+  "predicted_frozen": "REJECTED",
+  "required": "RESOURCE",
+  "codes": []
+ },
+ {
+  "id": "K19",
+  "concern": "G03",
+  "kind": "fault",
+  "change": "leanchecker ends with 1 and '(kernel) excessive memory consumption detected'",
+  "predicted_frozen": "REJECTED",
+  "required": "RESOURCE",
+  "codes": []
+ },
+ {
+  "id": "K20",
+  "concern": "G03",
+  "kind": "fault",
+  "change": "leanchecker rejects t0 where m63 is the target",
+  "predicted_frozen": "REJECTED",
+  "required": "WRONG_DECLARATION",
+  "codes": []
+ },
+ {
+  "id": "K21",
+  "concern": "G03",
+  "kind": "fault",
+  "change": "leanchecker rejects m630 where m63 is the target",
+  "predicted_frozen": "REJECTED",
+  "required": "WRONG_DECLARATION",
+  "codes": []
+ },
+ {
+  "id": "K22",
+  "concern": "G03",
+  "kind": "fault",
+  "change": "leanchecker ends with 1; 'expected to have type' stands in a configuration message, without a rejection line",
+  "predicted_frozen": "REJECTED",
+  "required": "AMBIGUOUS",
+  "codes": []
+ },
+ {
+  "id": "K23",
+  "concern": "G03",
+  "kind": "fault",
+  "change": "leanchecker prints acceptance and rejection, exit 1",
+  "predicted_frozen": "REJECTED",
+  "required": "AMBIGUOUS",
+  "codes": []
+ },
+ {
+  "id": "K24",
+  "concern": "G03",
+  "kind": "fault",
+  "change": "leanchecker prints acceptance and rejection, exit 0",
+  "predicted_frozen": "ACCEPTED",
+  "required": "AMBIGUOUS",
+  "codes": []
+ },
+ {
+  "id": "K25",
+  "concern": "G03",
+  "kind": "fault",
+  "change": "OxiLean lists m63 as rejected for exhausted fuel",
+  "predicted_frozen": "REJECTED",
+  "required": "AMBIGUOUS",
+  "codes": []
+ },
+ {
+  "id": "K26",
+  "concern": "G03",
+  "kind": "fault",
+  "change": "OxiLean's report belongs to an export with another digest",
+  "predicted_frozen": "REJECTED",
+  "required": "INPUT_NOT_BOUND",
+  "codes": []
+ },
+ {
+  "id": "K27",
+  "concern": "G03",
+  "kind": "fault",
+  "change": "OxiLean rejects t0 where m63 is the target",
+  "predicted_frozen": "REJECTED",
+  "required": "WRONG_DECLARATION",
+  "codes": []
+ },
+ {
+  "id": "K28",
+  "concern": "G03",
+  "kind": "fault",
+  "change": "OxiLean's total says one rejection and its list is empty",
+  "predicted_frozen": "REJECTED",
+  "required": "AMBIGUOUS",
+  "codes": []
+ },
+ {
+  "id": "K29",
+  "concern": "G03",
+  "kind": "fault",
+  "change": "leanchecker prints the genuine rejection, exit 124",
+  "predicted_frozen": "TIMEOUT",
+  "required": "TIMEOUT",
+  "codes": []
+ },
+ {
+  "id": "K30",
+  "concern": "G03",
+  "kind": "fault",
+  "change": "leanchecker prints the genuine rejection, exit 137",
+  "predicted_frozen": "RESOURCE",
+  "required": "RESOURCE",
+  "codes": []
+ },
+ {
+  "id": "K31",
+  "concern": "G03",
+  "kind": "fault",
+  "change": "leanchecker absent, exit 127",
+  "predicted_frozen": "UNSUPPORTED",
+  "required": "UNSUPPORTED",
+  "codes": []
+ },
+ {
+  "id": "K32",
+  "concern": "G03",
+  "kind": "fault",
+  "change": "Nanoda cannot open its configuration, exit 1",
+  "predicted_frozen": "INPUT_NOT_READ",
+  "required": "INPUT_NOT_READ",
+  "codes": []
+ },
+ {
+  "id": "K33",
+  "concern": "G03",
+  "kind": "fault",
+  "change": "Nanoda's configuration error quotes the words 'unpermitted axiom'",
+  "predicted_frozen": "REJECTED",
+  "required": "AMBIGUOUS",
+  "codes": []
+ },
+ {
+  "id": "K34",
+  "concern": "G03",
+  "kind": "fault",
+  "change": "leanchecker prints the genuine rejection, exit 2",
+  "predicted_frozen": "REJECTED",
+  "required": "AMBIGUOUS",
+  "codes": []
+ },
+ {
+  "id": "K35",
+  "concern": "G03",
+  "kind": "fault",
+  "change": "leanchecker rejects, but the step was run on an export with another digest",
+  "predicted_frozen": "REJECTED",
+  "required": "INPUT_NOT_BOUND",
+  "codes": []
+ },
+ {
+  "id": "K36",
+  "concern": "G03",
+  "kind": "fault",
+  "change": "leanchecker accepts an export that lacks the target",
+  "predicted_frozen": "ACCEPTED",
+  "required": "TARGET_ABSENT",
+  "codes": []
+ },
+ {
+  "id": "K37",
+  "concern": "G03",
+  "kind": "fault",
+  "change": "leanchecker accepts an export in which the target's statement was changed, name kept",
+  "predicted_frozen": "ACCEPTED",
+  "required": "STATEMENT_CHANGED",
+  "codes": []
+ },
+ {
+  "id": "K38",
+  "concern": "G03",
+  "kind": "fault",
+  "change": "leanchecker accepts an export in which the target is an axiom",
+  "predicted_frozen": "ACCEPTED",
+  "required": "WRONG_KIND",
+  "codes": []
+ },
+ {
+  "id": "K39",
+  "concern": "G03",
+  "kind": "fault",
+  "change": "leanchecker accepts an export that declares the target twice",
+  "predicted_frozen": "ACCEPTED",
+  "required": "DUPLICATE_DECLARATION",
+  "codes": []
+ },
+ {
+  "id": "D01",
+  "concern": "dimensions",
+  "kind": "control",
+  "change": "sound synthetic record: all four dimensions pass",
+  "predicted_frozen": "NOT APPLICABLE",
+  "required": "PASS",
+  "codes": []
+ },
+ {
+  "id": "D02",
+  "concern": "dimensions",
+  "kind": "fault",
+  "change": "one sealed file changed after sealing",
+  "predicted_frozen": "NOT APPLICABLE",
+  "required": "FAIL",
+  "codes": [
+   "evidence_integrity"
+  ]
+ },
+ {
+  "id": "D03",
+  "concern": "dimensions",
+  "kind": "fault",
+  "change": "the audit step has no binding",
+  "predicted_frozen": "NOT APPLICABLE",
+  "required": "INCONCLUSIVE",
+  "codes": [
+   "execution_provenance"
+  ]
+ },
+ {
+  "id": "D04",
+  "concern": "dimensions",
+  "kind": "fault",
+  "change": "sorryAx in a claimed-proven obligation",
+  "predicted_frozen": "NOT APPLICABLE",
+  "required": "FAIL",
+  "codes": [
+   "proof_validity"
+  ]
+ },
+ {
+  "id": "D05",
+  "concern": "dimensions",
+  "kind": "fault",
+  "change": "an obligation's statement changed, name kept",
+  "predicted_frozen": "NOT APPLICABLE",
+  "required": "FAIL",
+  "codes": [
+   "specification_correspondence"
+  ]
+ },
+ {
+  "id": "D06",
+  "concern": "dimensions",
+  "kind": "fault",
+  "change": "no manifest supplied",
+  "predicted_frozen": "NOT APPLICABLE",
+  "required": "BLOCKED",
+  "codes": [
+   "evidence_integrity"
+  ]
+ },
+ {
+  "id": "Q01",
+  "concern": "runner",
+  "kind": "control",
+  "change": "two real steps, run by the runner and bound",
+  "predicted_frozen": "NOT APPLICABLE",
+  "required": "PASS",
+  "codes": []
+ },
+ {
+  "id": "Q02",
+  "concern": "runner",
+  "kind": "fault",
+  "change": "a real process prints leanchecker's rejection and then kills itself with SIGSEGV",
+  "predicted_frozen": "REJECTED",
+  "required": "CRASH",
+  "codes": []
+ },
+ {
+  "id": "Q03",
+  "concern": "runner",
+  "kind": "fault",
+  "change": "a step changes its own input file while it runs",
+  "predicted_frozen": "NOT APPLICABLE",
+  "required": "INPUT_CHANGED",
+  "codes": []
+ },
+ {
+  "id": "Q04",
+  "concern": "runner",
+  "kind": "fault",
+  "change": "the same step is run twice in one run",
+  "predicted_frozen": "NOT APPLICABLE",
+  "required": "REFUSED",
+  "codes": []
+ },
+ {
+  "id": "Q05",
+  "concern": "runner",
+  "kind": "fault",
+  "change": "a run starts in a directory that holds an earlier receipt",
+  "predicted_frozen": "NOT APPLICABLE",
+  "required": "REFUSED",
+  "codes": []
+ }
+]

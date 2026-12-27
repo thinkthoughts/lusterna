@@ -1,0 +1,62 @@
+[
+ {
+  "id": "W01",
+  "weakening": "a missing binding is ignored"
+ },
+ {
+  "id": "W02",
+  "weakening": "a second binding of a step is ignored"
+ },
+ {
+  "id": "W03",
+  "weakening": "the log named by a binding is not compared with the step"
+ },
+ {
+  "id": "W04",
+  "weakening": "the run identity is not compared"
+ },
+ {
+  "id": "W05",
+  "weakening": "the outside digest of the receipt is not compared"
+ },
+ {
+  "id": "W06",
+  "weakening": "the exit in the receipt is not compared"
+ },
+ {
+  "id": "W07",
+  "weakening": "any failure satisfies a step that must fail"
+ },
+ {
+  "id": "W08",
+  "weakening": "the message of a step that must fail is not required"
+ },
+ {
+  "id": "W09",
+  "weakening": "a crash may go on to the reading of messages"
+ },
+ {
+  "id": "W10",
+  "weakening": "the declaration name in a rejection is not compared"
+ },
+ {
+  "id": "W11",
+  "weakening": "Nanoda's assertion counts without a twin"
+ },
+ {
+  "id": "W12",
+  "weakening": "a kernel limit message counts as a rejection"
+ },
+ {
+  "id": "W13",
+  "weakening": "the digest of the checker's input is not compared"
+ },
+ {
+  "id": "W14",
+  "weakening": "the target's statement is not compared"
+ },
+ {
+  "id": "W15",
+  "weakening": "a dimension that was not assessed counts as passed"
+ }
+]
