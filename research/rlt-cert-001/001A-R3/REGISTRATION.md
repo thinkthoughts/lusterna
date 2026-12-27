@@ -23,7 +23,7 @@ Reading the frozen code suggests that all three hold. That reading is the source
 
 ## Cases
 
-`cases.json` holds 80 cases: 18 on log bindings, 12 on expected failures, 39 on checker outcomes, 6 on the separation of dimensions, 5 on the step runner. 15 are legitimate controls. 70 have a prediction for the frozen code. Record cases start from the sealed 001A developer record, made passing as in case P4 of R2, so that one planted fault decides the result. Checker cases start from sealed R1 outputs and the R1 export E1; E4 is E1 with one proof exchanged, checked by digest.
+`cases.json` holds 80 cases: 18 on log bindings, 12 on expected failures, 39 on checker outcomes, 6 on the separation of dimensions, 5 on the step runner. 13 are legitimate controls. 70 have a prediction for the frozen code. Record cases start from the sealed 001A developer record, made passing as in case P4 of R2, so that one planted fault decides the result. Checker cases start from sealed R1 outputs and the R1 export E1; E4 is E1 with one proof exchanged, checked by digest.
 
 ## Rules that the candidate must implement
 
@@ -46,7 +46,7 @@ Reading the frozen code suggests that all three hold. That reading is the source
 |---|---|
 | H1.1 | every case with a prediction ran on the frozen code before the candidate existed, with the same results in the sealed run; each hypothesis is reported as reproduced or refuted |
 | H2.1 | the candidate gives the required response in all 80 cases |
-| H2.2 | all 15 legitimate controls are accepted as registered |
+| H2.2 | all 13 legitimate controls are accepted as registered |
 | H2.3 | cases D02 to D06 change the named dimension and leave the other three at PASS |
 | H3.1 | all 38 registered R2 cases meet their R2 criteria on the candidate, run by the unchanged R2 case runner |
 | H3.2 | on the sealed 001A record the candidate still reports FAIL with the same 15 collector disagreements, and reports its provenance as INCONCLUSIVE, because 001A wrote no receipt |
