@@ -1,0 +1,3 @@
+{"G01": {"status": "REPRODUCED", "by": ["B04", "B05", "B06"]}, "G02": {"status": "REPRODUCED", "by": ["E02", "E03"]}, "G03": {"status": "REPRODUCED", "by": ["K08", "K09", "K10", "K11", "Q02"]}}
+70 cases; refuted predictions: {}
+faults misjudged: 48

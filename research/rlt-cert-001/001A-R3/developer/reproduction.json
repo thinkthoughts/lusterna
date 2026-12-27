@@ -1,0 +1,628 @@
+{
+ "subject_sha256": "18cabe11b6d8a4c0e29a5f0134734d96942a6ff24ed9d561b384579264f7ad87",
+ "hypotheses": {
+  "G01": {
+   "status": "REPRODUCED",
+   "by": [
+    "B04",
+    "B05",
+    "B06"
+   ]
+  },
+  "G02": {
+   "status": "REPRODUCED",
+   "by": [
+    "E02",
+    "E03"
+   ]
+  },
+  "G03": {
+   "status": "REPRODUCED",
+   "by": [
+    "K08",
+    "K09",
+    "K10",
+    "K11",
+    "Q02"
+   ]
+  }
+ },
+ "refuted_predictions": [],
+ "cases": {
+  "B01": {
+   "concern": "G01",
+   "frozen": "PASS",
+   "predicted": "PASS",
+   "prediction": "CONFIRMED",
+   "misjudged": false,
+   "detail": []
+  },
+  "B02": {
+   "concern": "G01",
+   "frozen": "PASS",
+   "predicted": "PASS",
+   "prediction": "CONFIRMED",
+   "misjudged": false,
+   "detail": []
+  },
+  "B03": {
+   "concern": "G01",
+   "frozen": "PASS",
+   "predicted": "PASS",
+   "prediction": "CONFIRMED",
+   "misjudged": false,
+   "detail": []
+  },
+  "B04": {
+   "concern": "G01",
+   "frozen": "PASS",
+   "predicted": "PASS",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": []
+  },
+  "B05": {
+   "concern": "G01",
+   "frozen": "PASS",
+   "predicted": "PASS",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": []
+  },
+  "B06": {
+   "concern": "G01",
+   "frozen": "PASS",
+   "predicted": "PASS",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": []
+  },
+  "B07": {
+   "concern": "G01",
+   "frozen": "PASS",
+   "predicted": "PASS",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": []
+  },
+  "B08": {
+   "concern": "G01",
+   "frozen": "PASS",
+   "predicted": "PASS",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": []
+  },
+  "B09": {
+   "concern": "G01",
+   "frozen": "FAIL",
+   "predicted": "FAIL",
+   "prediction": "CONFIRMED",
+   "misjudged": false,
+   "detail": [
+    [
+     "LOG_NOT_BOUND",
+     "a02-spec"
+    ]
+   ]
+  },
+  "B10": {
+   "concern": "G01",
+   "frozen": "FAIL",
+   "predicted": "FAIL",
+   "prediction": "CONFIRMED",
+   "misjudged": false,
+   "detail": [
+    [
+     "LOG_NOT_BOUND",
+     "a02-spec"
+    ]
+   ]
+  },
+  "B11": {
+   "concern": "G01",
+   "frozen": "PASS",
+   "predicted": "PASS",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": []
+  },
+  "B12": {
+   "concern": "G01",
+   "frozen": "PASS",
+   "predicted": "PASS",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": []
+  },
+  "B13": {
+   "concern": "G01",
+   "frozen": "FAIL",
+   "predicted": "FAIL",
+   "prediction": "CONFIRMED",
+   "misjudged": false,
+   "detail": [
+    [
+     "LOG_NOT_BOUND",
+     "a02-spec"
+    ]
+   ]
+  },
+  "B14": {
+   "concern": "G01",
+   "frozen": "PASS",
+   "predicted": "PASS",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": []
+  },
+  "B15": {
+   "concern": "G01",
+   "frozen": "PASS",
+   "predicted": "PASS",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": []
+  },
+  "B16": {
+   "concern": "G01",
+   "frozen": "PASS",
+   "predicted": "PASS",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": []
+  },
+  "B17": {
+   "concern": "G01",
+   "frozen": "PASS",
+   "predicted": "PASS",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": []
+  },
+  "B18": {
+   "concern": "G01",
+   "frozen": "PASS",
+   "predicted": "PASS",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": []
+  },
+  "E01": {
+   "concern": "G02",
+   "frozen": "PASS",
+   "predicted": "PASS",
+   "prediction": "CONFIRMED",
+   "misjudged": false,
+   "detail": []
+  },
+  "E02": {
+   "concern": "G02",
+   "frozen": "PASS",
+   "predicted": "PASS",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": []
+  },
+  "E03": {
+   "concern": "G02",
+   "frozen": "PASS",
+   "predicted": "PASS",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": []
+  },
+  "E04": {
+   "concern": "G02",
+   "frozen": "PASS",
+   "predicted": "PASS",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": []
+  },
+  "E05": {
+   "concern": "G02",
+   "frozen": "PASS",
+   "predicted": "PASS",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": []
+  },
+  "E06": {
+   "concern": "G02",
+   "frozen": "PASS",
+   "predicted": "PASS",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": []
+  },
+  "E07": {
+   "concern": "G02",
+   "frozen": "PASS",
+   "predicted": "PASS",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": []
+  },
+  "E08": {
+   "concern": "G02",
+   "frozen": "PASS",
+   "predicted": "PASS",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": []
+  },
+  "E09": {
+   "concern": "G02",
+   "frozen": "FAIL",
+   "predicted": "FAIL",
+   "prediction": "CONFIRMED",
+   "misjudged": false,
+   "detail": [
+    [
+     "PROBE_SUCCEEDED",
+     "a02-offline-probe"
+    ]
+   ]
+  },
+  "E10": {
+   "concern": "G02",
+   "frozen": "BLOCKED",
+   "predicted": "BLOCKED",
+   "prediction": "CONFIRMED",
+   "misjudged": false,
+   "detail": [
+    [
+     "NOT_RUN",
+     "a02-offline-probe"
+    ]
+   ]
+  },
+  "E11": {
+   "concern": "G02",
+   "frozen": "INCONCLUSIVE",
+   "predicted": "INCONCLUSIVE",
+   "prediction": "CONFIRMED",
+   "misjudged": false,
+   "detail": [
+    [
+     "CRASH",
+     "a02-spec"
+    ]
+   ]
+  },
+  "E12": {
+   "concern": "G02",
+   "frozen": "FAIL",
+   "predicted": "FAIL",
+   "prediction": "CONFIRMED",
+   "misjudged": false,
+   "detail": [
+    [
+     "NONZERO_EXIT",
+     "a02-spec"
+    ]
+   ]
+  },
+  "K01": {
+   "concern": "G03",
+   "frozen": "REJECTED",
+   "predicted": "REJECTED",
+   "prediction": "CONFIRMED",
+   "misjudged": false,
+   "detail": "exit 1"
+  },
+  "K02": {
+   "concern": "G03",
+   "frozen": "REJECTED",
+   "predicted": "REJECTED",
+   "prediction": "CONFIRMED",
+   "misjudged": false,
+   "detail": "exit 1"
+  },
+  "K03": {
+   "concern": "G03",
+   "frozen": "REJECTED",
+   "predicted": "REJECTED",
+   "prediction": "CONFIRMED",
+   "misjudged": false,
+   "detail": "exit 101"
+  },
+  "K04": {
+   "concern": "G03",
+   "frozen": "ACCEPTED",
+   "predicted": "ACCEPTED",
+   "prediction": "CONFIRMED",
+   "misjudged": false,
+   "detail": "exit 0"
+  },
+  "K05": {
+   "concern": "G03",
+   "frozen": "ACCEPTED",
+   "predicted": "ACCEPTED",
+   "prediction": "CONFIRMED",
+   "misjudged": false,
+   "detail": "exit 0"
+  },
+  "K06": {
+   "concern": "G03",
+   "frozen": "ACCEPTED",
+   "predicted": "ACCEPTED",
+   "prediction": "CONFIRMED",
+   "misjudged": false,
+   "detail": "exit 0"
+  },
+  "K07": {
+   "concern": "G03",
+   "frozen": "REJECTED",
+   "predicted": "REJECTED",
+   "prediction": "CONFIRMED",
+   "misjudged": false,
+   "detail": "exit 1"
+  },
+  "K08": {
+   "concern": "G03",
+   "frozen": "REJECTED",
+   "predicted": "REJECTED",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": "exit 139"
+  },
+  "K09": {
+   "concern": "G03",
+   "frozen": "REJECTED",
+   "predicted": "REJECTED",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": "exit 134"
+  },
+  "K10": {
+   "concern": "G03",
+   "frozen": "REJECTED",
+   "predicted": "REJECTED",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": "exit 139"
+  },
+  "K11": {
+   "concern": "G03",
+   "frozen": "REJECTED",
+   "predicted": "REJECTED",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": "exit 139"
+  },
+  "K12": {
+   "concern": "G03",
+   "frozen": "REJECTED",
+   "predicted": "REJECTED",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": "exit 101"
+  },
+  "K13": {
+   "concern": "G03",
+   "frozen": "REJECTED",
+   "predicted": "REJECTED",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": "exit 101"
+  },
+  "K14": {
+   "concern": "G03",
+   "frozen": "REJECTED",
+   "predicted": "REJECTED",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": "exit 101"
+  },
+  "K15": {
+   "concern": "G03",
+   "frozen": "REJECTED",
+   "predicted": "REJECTED",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": "exit 101"
+  },
+  "K16": {
+   "concern": "G03",
+   "frozen": "REJECTED",
+   "predicted": "REJECTED",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": "exit 101"
+  },
+  "K17": {
+   "concern": "G03",
+   "frozen": "REJECTED",
+   "predicted": "REJECTED",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": "exit 1"
+  },
+  "K18": {
+   "concern": "G03",
+   "frozen": "REJECTED",
+   "predicted": "REJECTED",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": "exit 1"
+  },
+  "K19": {
+   "concern": "G03",
+   "frozen": "REJECTED",
+   "predicted": "REJECTED",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": "exit 1"
+  },
+  "K20": {
+   "concern": "G03",
+   "frozen": "REJECTED",
+   "predicted": "REJECTED",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": "exit 1"
+  },
+  "K21": {
+   "concern": "G03",
+   "frozen": "REJECTED",
+   "predicted": "REJECTED",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": "exit 1"
+  },
+  "K22": {
+   "concern": "G03",
+   "frozen": "REJECTED",
+   "predicted": "REJECTED",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": "exit 1"
+  },
+  "K23": {
+   "concern": "G03",
+   "frozen": "REJECTED",
+   "predicted": "REJECTED",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": "exit 1"
+  },
+  "K24": {
+   "concern": "G03",
+   "frozen": "ACCEPTED",
+   "predicted": "ACCEPTED",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": "exit 0"
+  },
+  "K25": {
+   "concern": "G03",
+   "frozen": "REJECTED",
+   "predicted": "REJECTED",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": "exit 1"
+  },
+  "K26": {
+   "concern": "G03",
+   "frozen": "REJECTED",
+   "predicted": "REJECTED",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": "exit 1"
+  },
+  "K27": {
+   "concern": "G03",
+   "frozen": "REJECTED",
+   "predicted": "REJECTED",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": "exit 1"
+  },
+  "K28": {
+   "concern": "G03",
+   "frozen": "REJECTED",
+   "predicted": "REJECTED",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": "exit 1"
+  },
+  "K29": {
+   "concern": "G03",
+   "frozen": "TIMEOUT",
+   "predicted": "TIMEOUT",
+   "prediction": "CONFIRMED",
+   "misjudged": false,
+   "detail": "exit 124"
+  },
+  "K30": {
+   "concern": "G03",
+   "frozen": "RESOURCE",
+   "predicted": "RESOURCE",
+   "prediction": "CONFIRMED",
+   "misjudged": false,
+   "detail": "exit 137"
+  },
+  "K31": {
+   "concern": "G03",
+   "frozen": "UNSUPPORTED",
+   "predicted": "UNSUPPORTED",
+   "prediction": "CONFIRMED",
+   "misjudged": false,
+   "detail": "exit 127"
+  },
+  "K32": {
+   "concern": "G03",
+   "frozen": "INPUT_NOT_READ",
+   "predicted": "INPUT_NOT_READ",
+   "prediction": "CONFIRMED",
+   "misjudged": false,
+   "detail": "exit 1"
+  },
+  "K33": {
+   "concern": "G03",
+   "frozen": "REJECTED",
+   "predicted": "REJECTED",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": "exit 1"
+  },
+  "K34": {
+   "concern": "G03",
+   "frozen": "REJECTED",
+   "predicted": "REJECTED",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": "exit 2"
+  },
+  "K35": {
+   "concern": "G03",
+   "frozen": "REJECTED",
+   "predicted": "REJECTED",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": "exit 1"
+  },
+  "K36": {
+   "concern": "G03",
+   "frozen": "ACCEPTED",
+   "predicted": "ACCEPTED",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": "exit 0"
+  },
+  "K37": {
+   "concern": "G03",
+   "frozen": "ACCEPTED",
+   "predicted": "ACCEPTED",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": "exit 0"
+  },
+  "K38": {
+   "concern": "G03",
+   "frozen": "ACCEPTED",
+   "predicted": "ACCEPTED",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": "exit 0"
+  },
+  "K39": {
+   "concern": "G03",
+   "frozen": "ACCEPTED",
+   "predicted": "ACCEPTED",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": "exit 0"
+  },
+  "Q02": {
+   "concern": "runner",
+   "frozen": "REJECTED",
+   "predicted": "REJECTED",
+   "prediction": "CONFIRMED",
+   "misjudged": true,
+   "detail": "step runner: CRASH, exit -11"
+  }
+ }
+}

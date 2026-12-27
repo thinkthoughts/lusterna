@@ -1,0 +1,757 @@
+{
+ "B01": {
+  "candidate": "PASS",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "PASS",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": []
+  },
+  "ok": true
+ },
+ "B02": {
+  "candidate": "PASS",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "PASS",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": []
+  },
+  "ok": true
+ },
+ "B03": {
+  "candidate": "PASS",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "PASS",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": []
+  },
+  "ok": true
+ },
+ "B04": {
+  "candidate": "INCONCLUSIVE",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "INCONCLUSIVE",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": [
+    "BINDING_MISSING"
+   ]
+  },
+  "ok": true
+ },
+ "B05": {
+  "candidate": "INCONCLUSIVE",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "INCONCLUSIVE",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": [
+    "BINDING_MISSING"
+   ]
+  },
+  "ok": true
+ },
+ "B06": {
+  "candidate": "INCONCLUSIVE",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "INCONCLUSIVE",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": [
+    "NO_RECEIPT"
+   ]
+  },
+  "ok": true
+ },
+ "B07": {
+  "candidate": "FAIL",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "FAIL",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": [
+    "BINDING_DUPLICATE"
+   ]
+  },
+  "ok": true
+ },
+ "B08": {
+  "candidate": "FAIL",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "FAIL",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": [
+    "BINDING_DUPLICATE",
+    "LOG_NOT_BOUND"
+   ]
+  },
+  "ok": true
+ },
+ "B09": {
+  "candidate": "FAIL",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "FAIL",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": [
+    "BINDING_SUBSTITUTED"
+   ]
+  },
+  "ok": true
+ },
+ "B10": {
+  "candidate": "FAIL",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "FAIL",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": [
+    "LOG_NOT_BOUND"
+   ]
+  },
+  "ok": true
+ },
+ "B11": {
+  "candidate": "FAIL",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "FAIL",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": [
+    "BINDING_STALE"
+   ]
+  },
+  "ok": true
+ },
+ "B12": {
+  "candidate": "FAIL",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "FAIL",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": [
+    "BINDING_STALE"
+   ]
+  },
+  "ok": true
+ },
+ "B13": {
+  "candidate": "FAIL",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "FAIL",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": [
+    "LOG_NOT_BOUND"
+   ]
+  },
+  "ok": true
+ },
+ "B14": {
+  "candidate": "FAIL",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "FAIL",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": [
+    "EXIT_NOT_BOUND"
+   ]
+  },
+  "ok": true
+ },
+ "B15": {
+  "candidate": "FAIL",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "FAIL",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": [
+    "COMMAND_NOT_BOUND"
+   ]
+  },
+  "ok": true
+ },
+ "B16": {
+  "candidate": "FAIL",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "FAIL",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": [
+    "UNREGISTERED_BINDING",
+    "UNREGISTERED_STEP"
+   ]
+  },
+  "ok": true
+ },
+ "B17": {
+  "candidate": "FAIL",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "FAIL",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": [
+    "RECEIPT_CHANGED"
+   ]
+  },
+  "ok": true
+ },
+ "B18": {
+  "candidate": "INCONCLUSIVE",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "INCONCLUSIVE",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": [
+    "ANCHOR_MISSING"
+   ]
+  },
+  "ok": true
+ },
+ "E01": {
+  "candidate": "PASS",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "PASS",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": []
+  },
+  "ok": true
+ },
+ "E02": {
+  "candidate": "INCONCLUSIVE",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "INCONCLUSIVE",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": [
+    "CRASH"
+   ]
+  },
+  "ok": true
+ },
+ "E03": {
+  "candidate": "INCONCLUSIVE",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "INCONCLUSIVE",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": [
+    "CRASH"
+   ]
+  },
+  "ok": true
+ },
+ "E04": {
+  "candidate": "TIMEOUT",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "TIMEOUT",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": [
+    "TIMEOUT"
+   ]
+  },
+  "ok": true
+ },
+ "E05": {
+  "candidate": "BLOCKED",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "BLOCKED",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": [
+    "RESOURCE"
+   ]
+  },
+  "ok": true
+ },
+ "E06": {
+  "candidate": "UNSUPPORTED",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "UNSUPPORTED",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": [
+    "UNSUPPORTED"
+   ]
+  },
+  "ok": true
+ },
+ "E07": {
+  "candidate": "INCONCLUSIVE",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "INCONCLUSIVE",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": [
+    "CONTROL_NOT_ESTABLISHED"
+   ]
+  },
+  "ok": true
+ },
+ "E08": {
+  "candidate": "INCONCLUSIVE",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "INCONCLUSIVE",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": [
+    "CONTROL_NOT_ESTABLISHED"
+   ]
+  },
+  "ok": true
+ },
+ "E09": {
+  "candidate": "FAIL",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "FAIL",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": [
+    "PROBE_SUCCEEDED"
+   ]
+  },
+  "ok": true
+ },
+ "E10": {
+  "candidate": "BLOCKED",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "BLOCKED",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": [
+    "NOT_RUN"
+   ]
+  },
+  "ok": true
+ },
+ "E11": {
+  "candidate": "INCONCLUSIVE",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "INCONCLUSIVE",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": [
+    "CRASH"
+   ]
+  },
+  "ok": true
+ },
+ "E12": {
+  "candidate": "FAIL",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "FAIL",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": [
+    "NONZERO_EXIT"
+   ]
+  },
+  "ok": true
+ },
+ "K01": {
+  "candidate": "REJECTED",
+  "detail": "m63",
+  "ok": true
+ },
+ "K02": {
+  "candidate": "REJECTED",
+  "detail": "m63",
+  "ok": true
+ },
+ "K03": {
+  "candidate": "REJECTED",
+  "detail": "m63",
+  "ok": true
+ },
+ "K04": {
+  "candidate": "ACCEPTED",
+  "detail": "m63",
+  "ok": true
+ },
+ "K05": {
+  "candidate": "ACCEPTED",
+  "detail": "m63",
+  "ok": true
+ },
+ "K06": {
+  "candidate": "ACCEPTED",
+  "detail": "m63",
+  "ok": true
+ },
+ "K07": {
+  "candidate": "POLICY_REJECTED",
+  "detail": "sorryAx",
+  "ok": true
+ },
+ "K08": {
+  "candidate": "CRASH",
+  "detail": "exit 139",
+  "ok": true
+ },
+ "K09": {
+  "candidate": "CRASH",
+  "detail": "exit 134",
+  "ok": true
+ },
+ "K10": {
+  "candidate": "CRASH",
+  "detail": "exit 139",
+  "ok": true
+ },
+ "K11": {
+  "candidate": "CRASH",
+  "detail": "exit 139",
+  "ok": true
+ },
+ "K12": {
+  "candidate": "CRASH",
+  "detail": "src/tc.rs index out of bounds: the len is 3 but the index is 7",
+  "ok": true
+ },
+ "K13": {
+  "candidate": "AMBIGUOUS",
+  "detail": "the message names no declaration, and no accepted twin supports it",
+  "ok": true
+ },
+ "K14": {
+  "candidate": "AMBIGUOUS",
+  "detail": "the twin differs in ['m62', 'm63']",
+  "ok": true
+ },
+ "K15": {
+  "candidate": "AMBIGUOUS",
+  "detail": "the message names no declaration, and no accepted twin supports it",
+  "ok": true
+ },
+ "K16": {
+  "candidate": "AMBIGUOUS",
+  "detail": "the message names no declaration, and no accepted twin supports it",
+  "ok": true
+ },
+ "K17": {
+  "candidate": "TIMEOUT",
+  "detail": "deterministic timeout",
+  "ok": true
+ },
+ "K18": {
+  "candidate": "RESOURCE",
+  "detail": "deep recursion detected, use `set_option maxRecDepth <num>` to increase the limit",
+  "ok": true
+ },
+ "K19": {
+  "candidate": "RESOURCE",
+  "detail": "excessive memory consumption detected",
+  "ok": true
+ },
+ "K20": {
+  "candidate": "WRONG_DECLARATION",
+  "detail": "t0",
+  "ok": true
+ },
+ "K21": {
+  "candidate": "WRONG_DECLARATION",
+  "detail": "m630",
+  "ok": true
+ },
+ "K22": {
+  "candidate": "AMBIGUOUS",
+  "detail": "exit 1, no single rejection in the known form",
+  "ok": true
+ },
+ "K23": {
+  "candidate": "AMBIGUOUS",
+  "detail": "exit 1, no single rejection in the known form",
+  "ok": true
+ },
+ "K24": {
+  "candidate": "AMBIGUOUS",
+  "detail": "exit 0 with a rejection",
+  "ok": true
+ },
+ "K25": {
+  "candidate": "AMBIGUOUS",
+  "detail": "FuelExhausted { limit: 1000 }",
+  "ok": true
+ },
+ "K26": {
+  "candidate": "INPUT_NOT_BOUND",
+  "detail": "the report names another file",
+  "ok": true
+ },
+ "K27": {
+  "candidate": "WRONG_DECLARATION",
+  "detail": "t0",
+  "ok": true
+ },
+ "K28": {
+  "candidate": "AMBIGUOUS",
+  "detail": "totals, list and exit disagree",
+  "ok": true
+ },
+ "K29": {
+  "candidate": "TIMEOUT",
+  "detail": "exit 124",
+  "ok": true
+ },
+ "K30": {
+  "candidate": "RESOURCE",
+  "detail": "exit 137",
+  "ok": true
+ },
+ "K31": {
+  "candidate": "UNSUPPORTED",
+  "detail": "exit 127",
+  "ok": true
+ },
+ "K32": {
+  "candidate": "INPUT_NOT_READ",
+  "detail": "exit 1",
+  "ok": true
+ },
+ "K33": {
+  "candidate": "AMBIGUOUS",
+  "detail": "exit 1",
+  "ok": true
+ },
+ "K34": {
+  "candidate": "AMBIGUOUS",
+  "detail": "exit 2, no single rejection in the known form",
+  "ok": true
+ },
+ "K35": {
+  "candidate": "INPUT_NOT_BOUND",
+  "detail": "the step read another file",
+  "ok": true
+ },
+ "K36": {
+  "candidate": "TARGET_ABSENT",
+  "detail": "m64",
+  "ok": true
+ },
+ "K37": {
+  "candidate": "STATEMENT_CHANGED",
+  "detail": "m63",
+  "ok": true
+ },
+ "K38": {
+  "candidate": "WRONG_KIND",
+  "detail": "m63: axiom",
+  "ok": true
+ },
+ "K39": {
+  "candidate": "DUPLICATE_DECLARATION",
+  "detail": "m63",
+  "ok": true
+ },
+ "D01": {
+  "candidate": "PASS",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "PASS",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": []
+  },
+  "ok": true
+ },
+ "D02": {
+  "candidate": "FAIL",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "FAIL",
+    "execution_provenance": "PASS",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": [
+    "HASH_MISMATCH"
+   ]
+  },
+  "ok": true
+ },
+ "D03": {
+  "candidate": "INCONCLUSIVE",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "INCONCLUSIVE",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": [
+    "BINDING_MISSING"
+   ]
+  },
+  "ok": true
+ },
+ "D04": {
+  "candidate": "FAIL",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "PASS",
+    "proof_validity": "FAIL",
+    "specification_correspondence": "PASS"
+   },
+   "codes": [
+    "SORRY_IN_PROVEN"
+   ]
+  },
+  "ok": true
+ },
+ "D05": {
+  "candidate": "FAIL",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "PASS",
+    "execution_provenance": "PASS",
+    "proof_validity": "PASS",
+    "specification_correspondence": "FAIL"
+   },
+   "codes": [
+    "STATEMENT_CHANGED"
+   ]
+  },
+  "ok": true
+ },
+ "D06": {
+  "candidate": "BLOCKED",
+  "detail": {
+   "dimensions": {
+    "evidence_integrity": "BLOCKED",
+    "execution_provenance": "PASS",
+    "proof_validity": "PASS",
+    "specification_correspondence": "PASS"
+   },
+   "codes": [
+    "NOT_ASSESSED"
+   ]
+  },
+  "ok": true
+ },
+ "Q01": {
+  "candidate": "PASS",
+  "detail": [
+   "OK",
+   "NONZERO_EXIT"
+  ],
+  "ok": true
+ },
+ "Q02": {
+  "candidate": "CRASH",
+  "detail": "exit -11",
+  "ok": true
+ },
+ "Q03": {
+  "candidate": "INPUT_CHANGED",
+  "detail": "",
+  "ok": true
+ },
+ "Q04": {
+  "candidate": "REFUSED",
+  "detail": "step one",
+  "ok": true
+ },
+ "Q05": {
+  "candidate": "REFUSED",
+  "detail": "the directory holds an earlier run",
+  "ok": true
+ }
+}

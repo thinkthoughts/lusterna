@@ -1,0 +1,17 @@
+run verdict: FAIL
+  A01: PASS
+  A02: PASS
+  A03: FAIL
+  A04: PASS
+  A05: FAIL
+  A06: FAIL
+  A03.3 FAIL: two collectors compared on 403 theorems; disagreements: ['Spec.HoldersCanRedeemAux.remove_assets.ok_spec._proof_1_9', 'Spec.HoldersCanRedeem.redeem_succeeds._proof_1_16', 'Spec.HoldersCanRedeem.redeem_succeeds._proof_1_2', 'Spec.HoldersCanRedeem.redeem_succeeds._proof_1_17', 'Spec.HoldersCanRedeem.redeem_succeeds._proof_1_1', 'Spec.HoldersCanRedeem.redeem_succeeds._proof_1_18', 'Spec.NoAssetsWithoutShares.redeem_preserves._proof_1_6', 'Spec.NoAssetsWithoutShares.deposit_preserves._proof_1_4', 'Spec.NoAssetsWithoutShares.redeem_preserves._proof_1_4', 'Spec.VaultInvariants.NoAssetsWithoutShares.eq_1', 'Spec.NoAssetsWithoutShares.redeem_preserves._proof_1_5', 'Spec.VaultIsSolvent.add_rewards_preserves._proof_1_4', 'Spec.VaultIsSolvent.deposit_preserves._proof_1_4', 'Spec.VaultInvariants.Solvent.eq_1', 'Spec.VaultIsSolvent.deposit_preserves._proof_1_5']
+  A03.4 FAIL: 15/16 within ORDINARY + DISCLOSED; 2/16 within ORDINARY only; disclosed axioms published upstream: True
+  A03.5 FAIL: sorryAx reaches the refuted obligation and no claimed-proven obligation
+  A05.3 FAIL: status against axiom audit: [('SORRY_IN_PROVEN', 'Spec.NoDilution.deposit_no_dilution')]
+  A05.4 INCONCLUSIVE: report commits: {'crate': '8e15acf unresolved', 'lusterna': 'd7b4b627b7dc3d6d62e42d3f78e551f7f5454e31', 'aeneas': '7d2dc39 unresolved'}
+  A06.2 FAIL: untouched record and rebuilt unmodified copy are accepted
+manifest: verifies
+comparison with the developer record: differs in ['groups', 'obligations', 'check statuses']
+
+exit 1

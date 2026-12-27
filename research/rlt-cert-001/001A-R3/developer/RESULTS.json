@@ -1,0 +1,88 @@
+{
+ "study": "RLT-CERT-001A-R3",
+ "baseline": "35025ba5f00e580cb42335e55ac896d3a58f6d4d",
+ "r3_verdict": "PASS",
+ "parent_001A_verdict": "FAIL (A03.3), unchanged",
+ "hypotheses": {
+  "G01": {
+   "status": "REPRODUCED",
+   "by": [
+    "B04",
+    "B05",
+    "B06"
+   ]
+  },
+  "G02": {
+   "status": "REPRODUCED",
+   "by": [
+    "E02",
+    "E03"
+   ]
+  },
+  "G03": {
+   "status": "REPRODUCED",
+   "by": [
+    "K08",
+    "K09",
+    "K10",
+    "K11",
+    "Q02"
+   ]
+  }
+ },
+ "checks": [
+  {
+   "id": "H1.1",
+   "status": "PASS",
+   "detail": "70 cases on the frozen code; hypotheses: {'G01': 'REPRODUCED', 'G02': 'REPRODUCED', 'G03': 'REPRODUCED'}; refuted predictions: []; reproduced at 7b66885 before the candidate existed: True"
+  },
+  {
+   "id": "H2.1",
+   "status": "PASS",
+   "detail": "required response in 80 of 80; not as required: []"
+  },
+  {
+   "id": "H2.2",
+   "status": "PASS",
+   "detail": "13 of 13 controls as registered"
+  },
+  {
+   "id": "H2.3",
+   "status": "PASS",
+   "detail": "{'D02': ['evidence_integrity'], 'D03': ['execution_provenance'], 'D04': ['proof_validity'], 'D05': ['specification_correspondence'], 'D06': ['evidence_integrity']}"
+  },
+  {
+   "id": "H3.1",
+   "status": "PASS",
+   "detail": "38 of 38 R2 cases meet their R2 criteria; runner unchanged; not met: []"
+  },
+  {
+   "id": "H3.2",
+   "status": "PASS",
+   "detail": "{'evidence_integrity': 'PASS', 'execution_provenance': 'INCONCLUSIVE', 'proof_validity': 'FAIL', 'specification_correspondence': 'PASS'}"
+  },
+  {
+   "id": "H4.1",
+   "status": "PASS",
+   "detail": "15 of 15 weakenings caught; not caught or stopped: []"
+  },
+  {
+   "id": "S1",
+   "status": "PASS",
+   "detail": "as pinned: {'001A': True, '001A-R1': True, '001A-R2': True}; stray files: none"
+  },
+  {
+   "id": "S2",
+   "status": "PASS",
+   "detail": "copy verifies: True; after one changed byte: ['HASH_MISMATCH']"
+  }
+ ],
+ "extras": {
+  "this run's own steps, judged by the candidate": "PASS",
+  "genuine rejection, then 'Stack overflow detected', exit 1": "AMBIGUOUS",
+  "acceptance line, then 'INTERNAL PANIC: out of memory', exit 0": "AMBIGUOUS",
+  "command line, sealed 001A record": "exit 1, verdict: FAIL",
+  "command line, sound synthetic record": "exit 0, verdict: PASS",
+  "the same without outside digests": "exit 2, verdict: BLOCKED"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "overall": "FAIL",
+ "dimensions": {
+  "evidence_integrity": "PASS",
+  "execution_provenance": "INCONCLUSIVE",
+  "proof_validity": "FAIL",
+  "specification_correspondence": "PASS"
+ },
+ "codes": {
+  "evidence_integrity": {},
+  "execution_provenance": {
+   "NO_RECEIPT": 1
+  },
+  "proof_validity": {
+   "COLLECTORS_DISAGREE": 15
+  },
+  "specification_correspondence": {}
+ }
+}

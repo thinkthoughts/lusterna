@@ -1,0 +1,61 @@
+{
+ "run": "r3-sealed",
+ "entries": [
+  {
+   "run": "r3-sealed",
+   "step": "reproduce",
+   "command": "/usr/local/bin/python3 -B -I /tmp/tmp.UjpVs8X5gq/repo/research/rlt-cert-001/001A-R3/tools/reproduce.py /tmp/tmp.UjpVs8X5gq/work/work/h1 /tmp/tmp.UjpVs8X5gq/work/results/reproduction.json",
+   "exit": 0,
+   "log": "reproduce.log",
+   "sha256": "3289d4562200647fa8a0abdefe07daaf1bbc3d89ddde0fff417008868e2b0005",
+   "inputs": {
+    "/tmp/tmp.UjpVs8X5gq/repo/research/rlt-cert-001/001A-R3/candidate/rlt_verdict3.py": "5317458b7b9304f958230fb898b8336e827386ec43a23369ee475433c7483d4d",
+    "/tmp/tmp.UjpVs8X5gq/repo/research/rlt-cert-001/001A-R3/cases.json": "d3e6b9792f1baea18efd43b31bef41e20d89873456862c5fc5b67ee525cf19d6",
+    "/tmp/tmp.UjpVs8X5gq/repo/research/rlt-cert-001/001A-R3/candidate/registry_001a.json": "e8fc6235f1f99beb0c321adb6629d6a8a7279f373703b1ac83d868f022dffbf1",
+    "/tmp/tmp.UjpVs8X5gq/repo/research/rlt-cert-001/001A-R2/candidate/rlt_verdict.py": "18cabe11b6d8a4c0e29a5f0134734d96942a6ff24ed9d561b384579264f7ad87"
+   }
+  },
+  {
+   "run": "r3-sealed",
+   "step": "cases",
+   "command": "/usr/local/bin/python3 -B -I /tmp/tmp.UjpVs8X5gq/repo/research/rlt-cert-001/001A-R3/tools/run_cases.py /tmp/tmp.UjpVs8X5gq/repo/research/rlt-cert-001/001A-R3/candidate/rlt_verdict3.py /tmp/tmp.UjpVs8X5gq/work/work/h2 /tmp/tmp.UjpVs8X5gq/work/results/cases.json",
+   "exit": 0,
+   "log": "cases.log",
+   "sha256": "7c353682540e15f7d1e050570bd82d55c147fd58b63f1f1924cceadac999ff68",
+   "inputs": {
+    "/tmp/tmp.UjpVs8X5gq/repo/research/rlt-cert-001/001A-R3/candidate/rlt_verdict3.py": "5317458b7b9304f958230fb898b8336e827386ec43a23369ee475433c7483d4d",
+    "/tmp/tmp.UjpVs8X5gq/repo/research/rlt-cert-001/001A-R3/cases.json": "d3e6b9792f1baea18efd43b31bef41e20d89873456862c5fc5b67ee525cf19d6",
+    "/tmp/tmp.UjpVs8X5gq/repo/research/rlt-cert-001/001A-R3/candidate/registry_001a.json": "e8fc6235f1f99beb0c321adb6629d6a8a7279f373703b1ac83d868f022dffbf1",
+    "/tmp/tmp.UjpVs8X5gq/repo/research/rlt-cert-001/001A-R2/candidate/rlt_verdict.py": "18cabe11b6d8a4c0e29a5f0134734d96942a6ff24ed9d561b384579264f7ad87"
+   }
+  },
+  {
+   "run": "r3-sealed",
+   "step": "regression",
+   "command": "/usr/local/bin/python3 -B -I /tmp/tmp.UjpVs8X5gq/repo/research/rlt-cert-001/001A-R3/tools/regress.py /tmp/tmp.UjpVs8X5gq/work/baseline /tmp/tmp.UjpVs8X5gq/work/work/h3 /tmp/tmp.UjpVs8X5gq/work/results/regression",
+   "exit": 0,
+   "log": "regression.log",
+   "sha256": "9ef41f13ea46dcfc2064c50597f5866f62cda30a2e9f5832e1db3b1e23e28c5a",
+   "inputs": {
+    "/tmp/tmp.UjpVs8X5gq/repo/research/rlt-cert-001/001A-R3/candidate/rlt_verdict3.py": "5317458b7b9304f958230fb898b8336e827386ec43a23369ee475433c7483d4d",
+    "/tmp/tmp.UjpVs8X5gq/repo/research/rlt-cert-001/001A-R3/cases.json": "d3e6b9792f1baea18efd43b31bef41e20d89873456862c5fc5b67ee525cf19d6",
+    "/tmp/tmp.UjpVs8X5gq/repo/research/rlt-cert-001/001A-R3/candidate/registry_001a.json": "e8fc6235f1f99beb0c321adb6629d6a8a7279f373703b1ac83d868f022dffbf1",
+    "/tmp/tmp.UjpVs8X5gq/repo/research/rlt-cert-001/001A-R2/candidate/rlt_verdict.py": "18cabe11b6d8a4c0e29a5f0134734d96942a6ff24ed9d561b384579264f7ad87"
+   }
+  },
+  {
+   "run": "r3-sealed",
+   "step": "weakenings",
+   "command": "/usr/local/bin/python3 -B -I /tmp/tmp.UjpVs8X5gq/repo/research/rlt-cert-001/001A-R3/tools/mutants.py /tmp/tmp.UjpVs8X5gq/work/work/h4 /tmp/tmp.UjpVs8X5gq/work/results/weakenings.json",
+   "exit": 0,
+   "log": "weakenings.log",
+   "sha256": "5caa41d73ec12638372e955761d5456611e8f6802c441287a7d74a40c10f39b2",
+   "inputs": {
+    "/tmp/tmp.UjpVs8X5gq/repo/research/rlt-cert-001/001A-R3/candidate/rlt_verdict3.py": "5317458b7b9304f958230fb898b8336e827386ec43a23369ee475433c7483d4d",
+    "/tmp/tmp.UjpVs8X5gq/repo/research/rlt-cert-001/001A-R3/cases.json": "d3e6b9792f1baea18efd43b31bef41e20d89873456862c5fc5b67ee525cf19d6",
+    "/tmp/tmp.UjpVs8X5gq/repo/research/rlt-cert-001/001A-R3/candidate/registry_001a.json": "e8fc6235f1f99beb0c321adb6629d6a8a7279f373703b1ac83d868f022dffbf1",
+    "/tmp/tmp.UjpVs8X5gq/repo/research/rlt-cert-001/001A-R2/candidate/rlt_verdict.py": "18cabe11b6d8a4c0e29a5f0134734d96942a6ff24ed9d561b384579264f7ad87"
+   }
+  }
+ ]
+}

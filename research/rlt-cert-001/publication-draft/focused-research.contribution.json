@@ -1,0 +1,11 @@
+{
+  "id": "rlt-cert-lusterna-001",
+  "title": "Lusterna ToyVault — Proof replay and harness audit",
+  "subject": "Verification engineering",
+  "date": "2026-12-27",
+  "headline": "RLT-CERT-LUSTERNA-001 · proof replay and evaluation audit",
+  "status": "December 27: 001A FAIL on A03.3, preserved; R1 and R2 accepted within registered scope; R3 developer PASS, awaiting independent acceptance; 001B held",
+  "summary": "Independent replay of the ToyVault proofs published with Certora’s Lusterna. All 17 registered obligations were found; 16 are claimed proven, 2 of them with ordinary axioms alone and 16 with three disclosed string-formatting axioms. Upstream’s published refutation was confirmed. The first run stays FAIL on one registered check, traced to a known Lean 4.36.0 defect in stored axiom sets, since corrected upstream. An audit of our own evaluation code found missed faults, now under repair.",
+  "source": "https://rlt-fro.now/RLT-CERT-LUSTERNA-001/",
+  "code": "https://github.com/thinkthoughts/lusterna/tree/rlt-cert-001a-r3/research/rlt-cert-001/README.md"
+}

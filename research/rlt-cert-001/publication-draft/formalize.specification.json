@@ -1,0 +1,30 @@
+{
+  "id": "RLT-CERT-LUSTERNA-001",
+  "category": "Program verification",
+  "title": "Lusterna ToyVault — Proof replay and harness audit",
+  "source": "https://rlt-fro.now/RLT-CERT-LUSTERNA-001/",
+  "summary": "Independent replay of the ToyVault proofs published with Certora’s Lusterna. All 17 registered obligations were found; 16 are claimed proven, 2 of them with ordinary axioms alone and 16 with three disclosed string-formatting axioms. Upstream’s published refutation was confirmed. The first run stays FAIL on one registered check, traced to a known Lean 4.36.0 defect in stored axiom sets, since corrected upstream. An audit of our own evaluation code found missed faults, now under repair.",
+  "status": "December 27: 001A FAIL on A03.3, preserved; R1 and R2 accepted within registered scope; R3 developer PASS, awaiting independent acceptance; 001B held.",
+  "detail": "Each theorem is reported by name, statement digest, property and axiom set. Evidence integrity, execution provenance, proof validity and specification correspondence are reported apart.",
+  "scope": "One example at one commit. No defect in Lusterna or any Certora product was found or is claimed. The Rust-to-Lean extraction is trusted, and correspondence between specification and intended behaviour is open. Developer, VPS operator and archive reviewer are distinct roles under one owner.",
+  "math": "",
+  "links": [
+    {
+      "label": "Project status and limits",
+      "url": "https://github.com/thinkthoughts/lusterna/tree/rlt-cert-001a-r3/research/rlt-cert-001/README.md"
+    },
+    {
+      "label": "R1 acceptance",
+      "url": "https://github.com/thinkthoughts/lusterna/tree/rlt-cert-001a-r3/research/rlt-cert-001/acceptance/R1-ACCEPTANCE.md"
+    },
+    {
+      "label": "R2 acceptance",
+      "url": "https://github.com/thinkthoughts/lusterna/tree/rlt-cert-001a-r3/research/rlt-cert-001/acceptance/R2-ACCEPTANCE.md"
+    },
+    {
+      "label": "Lusterna upstream",
+      "url": "https://github.com/Certora/lusterna"
+    }
+  ],
+  "page": "specifications/RLT-CERT-LUSTERNA-001/"
+}

@@ -1,0 +1,18 @@
+R1 verdict: PASS   (001A stays FAIL)
+  R01: PASS
+  R02: PASS
+  R03: PASS
+  R04: PASS
+  R05: PASS
+  R06: PASS
+  prediction R01.3 CONFIRMED
+  prediction R02.1 CONFIRMED
+  prediction R02.2 CONFIRMED
+  prediction R02.4 CONFIRMED
+  prediction R03.3 CONFIRMED
+  prediction R03.4 CONFIRMED
+  prediction R04.2 CONFIRMED
+manifest: verifies
+comparison with the developer record: same verdicts, census, disagreements, checker outcomes and predictions
+
+exit 0

@@ -1,0 +1,129 @@
+{
+ "W01": {
+  "weakening": "a missing binding is ignored",
+  "failed_cases": {
+   "B04": "PASS",
+   "B05": "PASS",
+   "D03": "PASS"
+  },
+  "stopped": []
+ },
+ "W02": {
+  "weakening": "a second binding of a step is ignored",
+  "failed_cases": {
+   "B07": "PASS",
+   "B08": "PASS"
+  },
+  "stopped": []
+ },
+ "W03": {
+  "weakening": "the log named by a binding is not compared with the step",
+  "failed_cases": {
+   "B09": "PASS"
+  },
+  "stopped": []
+ },
+ "W04": {
+  "weakening": "the run identity is not compared",
+  "failed_cases": {
+   "B11": "PASS",
+   "B12": "PASS"
+  },
+  "stopped": []
+ },
+ "W05": {
+  "weakening": "the outside digest of the receipt is not compared",
+  "failed_cases": {
+   "B17": "PASS"
+  },
+  "stopped": []
+ },
+ "W06": {
+  "weakening": "the exit in the receipt is not compared",
+  "failed_cases": {
+   "B14": "PASS"
+  },
+  "stopped": []
+ },
+ "W07": {
+  "weakening": "any failure satisfies a step that must fail",
+  "failed_cases": {
+   "E02": "PASS",
+   "E03": "PASS",
+   "E04": "PASS",
+   "E05": "PASS",
+   "E06": "PASS",
+   "E07": "PASS",
+   "E08": "PASS"
+  },
+  "stopped": []
+ },
+ "W08": {
+  "weakening": "the message of a step that must fail is not required",
+  "failed_cases": {
+   "E08": "PASS"
+  },
+  "stopped": []
+ },
+ "W09": {
+  "weakening": "a crash may go on to the reading of messages",
+  "failed_cases": {
+   "K08": "REJECTED",
+   "K09": "REJECTED",
+   "K10": "REJECTED",
+   "K11": "REJECTED",
+   "K34": "REJECTED",
+   "Q02": "REJECTED"
+  },
+  "stopped": []
+ },
+ "W10": {
+  "weakening": "the declaration name in a rejection is not compared",
+  "failed_cases": {
+   "K20": "REJECTED",
+   "K21": "REJECTED",
+   "K27": "REJECTED"
+  },
+  "stopped": []
+ },
+ "W11": {
+  "weakening": "Nanoda's assertion counts without a twin",
+  "failed_cases": {
+   "K13": "REJECTED",
+   "K15": "REJECTED",
+   "K16": "REJECTED"
+  },
+  "stopped": []
+ },
+ "W12": {
+  "weakening": "a kernel limit message counts as a rejection",
+  "failed_cases": {
+   "K17": "REJECTED",
+   "K18": "REJECTED",
+   "K19": "REJECTED"
+  },
+  "stopped": []
+ },
+ "W13": {
+  "weakening": "the digest of the checker's input is not compared",
+  "failed_cases": {
+   "K26": "REJECTED",
+   "K35": "REJECTED"
+  },
+  "stopped": []
+ },
+ "W14": {
+  "weakening": "the target's statement is not compared",
+  "failed_cases": {
+   "K37": "ACCEPTED"
+  },
+  "stopped": []
+ },
+ "W15": {
+  "weakening": "a dimension that was not assessed counts as passed",
+  "failed_cases": {
+   "D06": "PASS"
+  },
+  "stopped": []
+ }
+}
